@@ -26,4 +26,4 @@ The twin change logs record real small-bound pitfalls: a short reachability sear
 
 This Wiki's examples intentionally use small, fully specified operations. They are not replacements for each derivation's chosen evidence plan.
 
-Sources: [first explorer](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/explore.py), [twenty-third](derivation_twentythird), [twenty-fourth change log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentyfourth/change_log.md), [twenty-fifth change log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentyfifth/change_log.md).
+Sources: [first explorer](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/explore.py), [twenty-third](derivation_twentythird), [twenty-fourth change log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentyfourth/change_log.md), [twenty-fifth change log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentyfifth/change_log.md).

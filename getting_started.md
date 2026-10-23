@@ -13,7 +13,7 @@ git rev-parse HEAD
 git status --short
 ```
 
-These are operator/documentation commands, not commands for a blind run. A commissioned derivation uses the separate history-free isolation protocol. This Wiki binds source commit `9da20199101160aadf0aa3f66ec51e6652cdc008`; a newer checkout may differ.
+These are operator/documentation commands, not commands for a blind run. A commissioned derivation uses the separate history-free isolation protocol. This Wiki binds source commit `e850806c83696d298db5c1aa9b2af65d886c0e62`; a newer checkout may differ.
 
 ## Python
 

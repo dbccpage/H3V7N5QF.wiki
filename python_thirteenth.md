@@ -1,12 +1,12 @@
 # Python package reference: thirteenth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 This page inventories syntax-level definitions and source documentation. It does not promise a stable external API or identify Python with Lean. Imported/re-exported names may be defined in a parent package; follow those links and the derivation's re-check column.
 
 ## __init__
 
-[code/thirteenth/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/__init__.py)
+[code/thirteenth/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/__init__.py)
 
 ```text
 thirteenth: the seed of `prompt/thirteenth/seed_prompt.md`, coarser writings.
@@ -31,7 +31,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## __main__
 
-[code/thirteenth/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/__main__.py)
+[code/thirteenth/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/__main__.py)
 
 ```text
 `python -m thirteenth`: regenerate the computed files of `evidence/thirteenth/`.
@@ -42,12 +42,12 @@ result with `--out`, byte for byte, in both directions.
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [run_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/__main__.py#L17) | run_ok(run: dict[str, object]) | Every check of one C-C1 exploration passes. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/__main__.py#L37) | main(argv: Sequence[str] \| None=None) | Write (or check) the evidence and print the one-line outcome of every check. |
+| [run_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/__main__.py#L17) | run_ok(run: dict[str, object]) | Every check of one C-C1 exploration passes. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/__main__.py#L37) | main(argv: Sequence[str] \| None=None) | Write (or check) the evidence and print the one-line outcome of every check. |
 
 ## changes
 
-[code/thirteenth/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/changes.py)
+[code/thirteenth/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/changes.py)
 
 ```text
 Changes of the thirteenth seed: the ninth's four kinds, each result with a coarser writing.
@@ -66,11 +66,11 @@ Cited from the ninth derivation (`ninth.changes`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [coarse_of_outcome](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/changes.py#L47) | coarse_of_outcome(state: object, change: Change) | The coarser writing of 'perform(state, change)'. |
+| [coarse_of_outcome](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/changes.py#L47) | coarse_of_outcome(state: object, change: Change) | The coarser writing of 'perform(state, change)'. |
 
 ## coarse
 
-[code/thirteenth/coarse.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py)
+[code/thirteenth/coarse.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py)
 
 ```text
 Coarser writings of the thirteenth seed.
@@ -98,17 +98,17 @@ Cited from the ninth derivation (`ninth.state`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [coarse](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py#L41) | coarse(state: DState) | The coarser writing: one multiplicity, the sum of 'r' and 's'. |
-| [coarse_key](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py#L46) | coarse_key(state: DState) | A compact identifier of the coarser writing, after rewriting of terms. |
-| [determines](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py#L51) | determines(state: DState) | Does the coarser writing have a unique finer preimage?  The splits of a sum 'N' are the pairs '(A, B)' with 'A + B = N' componentwise.  That pair is unique exactly when 'N' is zero, i.e. when nothing is asserted. |
-| [same_coarser](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py#L61) | same_coarser(left: DState, right: DState) | Are 'left' and 'right' the same coarser result (up to rewriting of terms)? |
-| [splits](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py#L66) | splits(state: DState) | How many finer splits of this writing of the terms have this coarser writing.  For each ordered pair the multiplicity 'N = r + s' admits 'N + 1' ways to split between the two relations.  The product is 1 exactly when nothing is asserted. |
-| [add_r_or_s_same_coarser](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py#L79) | add_r_or_s_same_coarser(state: DState, x: int, y: int) | Do adding 'xry' and adding 'xsy' land on the same coarser writing and differ as finer results? |
-| [swap_keeps_coarse](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/coarse.py#L86) | swap_keeps_coarse(state: DState) | Does exchanging the two relations keep the coarser writing? |
+| [coarse](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py#L41) | coarse(state: DState) | The coarser writing: one multiplicity, the sum of 'r' and 's'. |
+| [coarse_key](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py#L46) | coarse_key(state: DState) | A compact identifier of the coarser writing, after rewriting of terms. |
+| [determines](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py#L51) | determines(state: DState) | Does the coarser writing have a unique finer preimage?  The splits of a sum 'N' are the pairs '(A, B)' with 'A + B = N' componentwise.  That pair is unique exactly when 'N' is zero, i.e. when nothing is asserted. |
+| [same_coarser](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py#L61) | same_coarser(left: DState, right: DState) | Are 'left' and 'right' the same coarser result (up to rewriting of terms)? |
+| [splits](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py#L66) | splits(state: DState) | How many finer splits of this writing of the terms have this coarser writing.  For each ordered pair the multiplicity 'N = r + s' admits 'N + 1' ways to split between the two relations.  The product is 1 exactly when nothing is asserted. |
+| [add_r_or_s_same_coarser](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py#L79) | add_r_or_s_same_coarser(state: DState, x: int, y: int) | Do adding 'xry' and adding 'xsy' land on the same coarser writing and differ as finer results? |
+| [swap_keeps_coarse](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/coarse.py#L86) | swap_keeps_coarse(state: DState) | Does exchanging the two relations keep the coarser writing? |
 
 ## cost
 
-[code/thirteenth/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/cost.py)
+[code/thirteenth/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/cost.py)
 
 ```text
 The fewest changes that reach a result, under the thirteenth seed.
@@ -127,11 +127,11 @@ Derived (paper, `lean4/Thirteenth/Compare.lean`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [coarse_cost](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/cost.py#L33) | coarse_cost(expl: CoarseExploration, written: Coarse) | Fewest changes from the empty beginning to 'written' under C-C2, or 'None' if unreached. |
+| [coarse_cost](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/cost.py#L33) | coarse_cost(expl: CoarseExploration, written: Coarse) | Fewest changes from the empty beginning to 'written' under C-C2, or 'None' if unreached. |
 
 ## evidence
 
-[code/thirteenth/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py)
+[code/thirteenth/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py)
 
 ```text
 Writes `evidence/thirteenth/`: every file is a pure function of the code, so it is regenerable.
@@ -153,22 +153,22 @@ Cited from the ninth derivation (`ninth.explore`, `ninth.orbits`, `ninth.cost`,
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L71) | bound, rounds, deep_bound, deep_rounds, two_term_rounds, log_bound, log_rounds, coarse_bound, coarse_rounds, layers_upto, count_upto, count_total_upto; methods: runs | The declared bounds of one evidence run.  Under C-C1 the results of round 'r' are the ninth's, so the bound is on terms and on rounds together as there.  The unchosen coarser reading is explored at 'coarse_bound' terms and 'coarse_rounds' rounds. |
-| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L97) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
-| [compare_with_ninth](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L102) | compare_with_ninth(expl: Exploration) | The thirteenth's results against the ninth's at the same bound and rounds. |
-| [ninth_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L137) | ninth_ok(block: dict[str, object]) | The comparison with the ninth has no disagreement. |
-| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L155) | write_given(out: Path) | 'given.json': the empty beginning, coarser writings of small states, witnesses. |
-| [write_coarses](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L203) | write_coarses(out: Path, expl: Exploration, tag: str) | 'coarses_&lt;tag&gt;.csv' and the coarser check of one exploration. |
-| [coarses_summary](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L228) | coarses_summary(edges: CoarseCheck) | The coarser check as a JSON object.  Disagreement lists empty on correct code. |
-| [coarses_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L255) | coarses_ok(block: dict[str, object]) | The coarser classification of one run has no disagreement. |
-| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L273) | write_run(out: Path, bound: int, rounds: int, plan: Plan, keep_log: bool=False) | One C-C1 exploration: coarser classification and the ninth comparison. |
-| [write_coarse](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L332) | write_coarse(out: Path, bound: int, rounds: int) | The unchosen reading C-C2: coarser results, fewer than the ninth. |
-| [coarse_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L375) | coarse_ok(block: dict[str, object]) | C-C2 has fewer results; cost of a coarser result is the size; two finer collapse. |
-| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/evidence.py#L393) | write_all(out: Path, plan: Plan \| None=None) | Every computed file of 'evidence/thirteenth/'. |
+| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L71) | bound, rounds, deep_bound, deep_rounds, two_term_rounds, log_bound, log_rounds, coarse_bound, coarse_rounds, layers_upto, count_upto, count_total_upto; methods: runs | The declared bounds of one evidence run.  Under C-C1 the results of round 'r' are the ninth's, so the bound is on terms and on rounds together as there.  The unchosen coarser reading is explored at 'coarse_bound' terms and 'coarse_rounds' rounds. |
+| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L97) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
+| [compare_with_ninth](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L102) | compare_with_ninth(expl: Exploration) | The thirteenth's results against the ninth's at the same bound and rounds. |
+| [ninth_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L137) | ninth_ok(block: dict[str, object]) | The comparison with the ninth has no disagreement. |
+| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L155) | write_given(out: Path) | 'given.json': the empty beginning, coarser writings of small states, witnesses. |
+| [write_coarses](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L203) | write_coarses(out: Path, expl: Exploration, tag: str) | 'coarses_&lt;tag&gt;.csv' and the coarser check of one exploration. |
+| [coarses_summary](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L228) | coarses_summary(edges: CoarseCheck) | The coarser check as a JSON object.  Disagreement lists empty on correct code. |
+| [coarses_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L255) | coarses_ok(block: dict[str, object]) | The coarser classification of one run has no disagreement. |
+| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L273) | write_run(out: Path, bound: int, rounds: int, plan: Plan, keep_log: bool=False) | One C-C1 exploration: coarser classification and the ninth comparison. |
+| [write_coarse](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L332) | write_coarse(out: Path, bound: int, rounds: int) | The unchosen reading C-C2: coarser results, fewer than the ninth. |
+| [coarse_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L375) | coarse_ok(block: dict[str, object]) | C-C2 has fewer results; cost of a coarser result is the size; two finer collapse. |
+| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/evidence.py#L393) | write_all(out: Path, plan: Plan \| None=None) | Every computed file of 'evidence/thirteenth/'. |
 
 ## explore
 
-[code/thirteenth/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py)
+[code/thirteenth/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py)
 
 ```text
 Attempting every change of the thirteenth seed, recording coarser writings.
@@ -187,20 +187,20 @@ Cited from the ninth derivation (`ninth.explore`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L51) | state, change, outcome, beyond, xrx, xsx, coarser; methods: | One attempted change of the thirteenth seed: the ninth's record plus the coarser writing of the outcome. |
-| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L63) | attempt(state: DState, change: Change, bound: int) | Attempt 'change' on 'state' and record the coarser writing of the outcome when it stays in bound. |
-| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L73) | start, bound, rounds, depth, new_per_round, attempts_per_round, xrx_per_round, xsx_per_round, frontier, log; methods: last_new_round, awaiting | The ninth's exploration with coarser writings filled on outcomes. |
-| [explore](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L98) | explore(start: DState, bound: int, rounds: int=100, keep_log: bool=False) | The ninth's exploration, coarser writings on every outcome when the log is kept.  Results, rounds and the frontier are the ninth's (C-C1). |
-| [performed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L135) | performed(expl: Exploration) | Every change within the bound on every result whose changes were attempted. |
-| [count_shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L140) | count_shortest_sequences(expl: Exploration) | How many shortest sequences reach each explored result from the start. |
-| [CoarseExploration](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L146) | start, bound, rounds, depth, new_per_round; methods: | Exploration under the unchosen reading C-C2: results are coarser writings. |
-| [coarse_order](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L156) | coarse_order(written: Coarse) | A fixed order on coarser states. |
-| [explore_coarse](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L161) | explore_coarse(bound: int, rounds: int=100) | The ninth's results quotiented by coarser writing, from the empty beginning. |
-| [coarse_performed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/explore.py#L187) | coarse_performed(expl: CoarseExploration) | Every change of a coarser result whose ninth preimage was attempted, read on the coarser writing.  Used only to exercise the C-C2 walk; the depth is already the quotient of the ninth exploration. |
+| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L51) | state, change, outcome, beyond, xrx, xsx, coarser; methods: | One attempted change of the thirteenth seed: the ninth's record plus the coarser writing of the outcome. |
+| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L63) | attempt(state: DState, change: Change, bound: int) | Attempt 'change' on 'state' and record the coarser writing of the outcome when it stays in bound. |
+| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L73) | start, bound, rounds, depth, new_per_round, attempts_per_round, xrx_per_round, xsx_per_round, frontier, log; methods: last_new_round, awaiting | The ninth's exploration with coarser writings filled on outcomes. |
+| [explore](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L98) | explore(start: DState, bound: int, rounds: int=100, keep_log: bool=False) | The ninth's exploration, coarser writings on every outcome when the log is kept.  Results, rounds and the frontier are the ninth's (C-C1). |
+| [performed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L135) | performed(expl: Exploration) | Every change within the bound on every result whose changes were attempted. |
+| [count_shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L140) | count_shortest_sequences(expl: Exploration) | How many shortest sequences reach each explored result from the start. |
+| [CoarseExploration](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L146) | start, bound, rounds, depth, new_per_round; methods: | Exploration under the unchosen reading C-C2: results are coarser writings. |
+| [coarse_order](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L156) | coarse_order(written: Coarse) | A fixed order on coarser states. |
+| [explore_coarse](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L161) | explore_coarse(bound: int, rounds: int=100) | The ninth's results quotiented by coarser writing, from the empty beginning. |
+| [coarse_performed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/explore.py#L187) | coarse_performed(expl: CoarseExploration) | Every change of a coarser result whose ninth preimage was attempted, read on the coarser writing.  Used only to exercise the C-C2 walk; the depth is already the quotient of the ninth exploration. |
 
 ## follows
 
-[code/thirteenth/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py)
+[code/thirteenth/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py)
 
 ```text
 Statements about coarser writings, and witnesses that they do not follow.
@@ -217,17 +217,17 @@ Cited from the ninth derivation (`ninth.follows`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [determines_finer](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py#L59) | determines_finer(state: DState) | The coarser writing determines this finer result. |
-| [unique_split](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py#L64) | unique_split(state: DState) | This writing of the terms has only one finer split of the coarser writing. |
-| [swap_same_coarse](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py#L69) | swap_same_coarse(state: DState) | Exchanging the relations keeps the coarser writing and is a different finer result.  "Different finer result" is difference up to writing ('not same'), not a difference in the written multiplicity tuples: a state and its exchange can have 'r != s' yet be the same result up to renaming the terms. |
-| [both_relations](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py#L79) | both_relations(state: DState) | Something is asserted in each relation. |
-| [CoarseVerdict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py#L93) | name, holds_at, fails_at; methods: follows | Where a coarser statement first holds and first fails among results. |
-| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py#L106) | verdicts(expl: Exploration) | The ninth's state-statements, on this exploration (C-C1: the same results). |
-| [coarse_verdicts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/follows.py#L125) | coarse_verdicts(expl: Exploration) | For each coarser statement, the earliest result where it holds and where it fails. |
+| [determines_finer](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py#L59) | determines_finer(state: DState) | The coarser writing determines this finer result. |
+| [unique_split](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py#L64) | unique_split(state: DState) | This writing of the terms has only one finer split of the coarser writing. |
+| [swap_same_coarse](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py#L69) | swap_same_coarse(state: DState) | Exchanging the relations keeps the coarser writing and is a different finer result.  "Different finer result" is difference up to writing ('not same'), not a difference in the written multiplicity tuples: a state and its exchange can have 'r != s' yet be the same result up to renaming the terms. |
+| [both_relations](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py#L79) | both_relations(state: DState) | Something is asserted in each relation. |
+| [CoarseVerdict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py#L93) | name, holds_at, fails_at; methods: follows | Where a coarser statement first holds and first fails among results. |
+| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py#L106) | verdicts(expl: Exploration) | The ninth's state-statements, on this exploration (C-C1: the same results). |
+| [coarse_verdicts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/follows.py#L125) | coarse_verdicts(expl: Exploration) | For each coarser statement, the earliest result where it holds and where it fails. |
 
 ## invariants
 
-[code/thirteenth/invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/invariants.py)
+[code/thirteenth/invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/invariants.py)
 
 ```text
 Checks that coarser writings behave as declared.
@@ -242,12 +242,12 @@ Derived (paper, `lean4/Thirteenth/`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [CoarseCheck](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/invariants.py#L33) | checked, determines_count, not_determines_count, swap_collapses, add_r_s_same, not_sum, not_size, not_swap, determines_when_asserted, not_determines_when_empty, splits_mismatch, add_r_s_fail; methods: | What 'check_coarses' records.  Disagreement lists are empty on correct code. |
-| [check_coarses](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/invariants.py#L50) | check_coarses(expl: Exploration) | Classify every explored result and record disagreements. |
+| [CoarseCheck](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/invariants.py#L33) | checked, determines_count, not_determines_count, swap_collapses, add_r_s_same, not_sum, not_size, not_swap, determines_when_asserted, not_determines_when_empty, splits_mismatch, add_r_s_fail; methods: | What 'check_coarses' records.  Disagreement lists are empty on correct code. |
+| [check_coarses](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/invariants.py#L50) | check_coarses(expl: Exploration) | Classify every explored result and record disagreements. |
 
 ## leanreport
 
-[code/thirteenth/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/leanreport.py)
+[code/thirteenth/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/leanreport.py)
 
 ```text
 `python -m thirteenth.leanreport`: build `lean4/` and record what the thirteenth library rests on.
@@ -263,12 +263,12 @@ Cited from the first derivation (`xry.leanreport`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [report](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/leanreport.py#L24) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build or the scan fails. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/leanreport.py#L49) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
+| [report](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/leanreport.py#L24) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build or the scan fails. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/leanreport.py#L49) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
 
 ## reach
 
-[code/thirteenth/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/reach.py)
+[code/thirteenth/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/reach.py)
 
 ```text
 Reachability between results of the thirteenth seed.
@@ -286,11 +286,11 @@ Derived
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [coarse_reachable](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/reach.py#L31) | coarse_reachable(expl: CoarseExploration, start: Coarse, end: Coarse) | Is 'end' among the coarser results reached from 'start' in this exploration?  The exploration is from the empty beginning; 'start' must be that beginning for the coarser depths to apply. |
+| [coarse_reachable](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/reach.py#L31) | coarse_reachable(expl: CoarseExploration, start: Coarse, end: Coarse) | Is 'end' among the coarser results reached from 'start' in this exploration?  The exploration is from the empty beginning; 'start' must be that beginning for the coarser depths to apply. |
 
 ## state
 
-[code/thirteenth/state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/thirteenth/state.py)
+[code/thirteenth/state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/thirteenth/state.py)
 
 ```text
 Two-relation states without names, and the unchosen coarser reading (thirteenth seed).

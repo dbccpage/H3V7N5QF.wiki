@@ -1,6 +1,6 @@
 # Derivation index
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 The published source contains 25 derivation families. Each page links the seed/task, exact parent-seed diff, paper, ledger, implementation, evidence, tests, and Lean files. Counts are static source facts, never current pass counts.
 

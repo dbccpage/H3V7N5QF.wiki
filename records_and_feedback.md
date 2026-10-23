@@ -28,4 +28,4 @@ A projection preserving some steps does not imply all steps embed, preserve path
 
 The twenty-third's count record can show whether a result is the one asserting nothing but not which sets of terms keep it distinct. The twins add explicit probes to investigate that limitation. They do not turn every old record into a complete classifier.
 
-Sources: [derivation family guide](derivation_families), [sixteenth paper](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/sixteenth/paper.md), [existing detector rationale](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/ci/OEWAS_GATES.md).
+Sources: [derivation family guide](derivation_families), [sixteenth paper](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/sixteenth/paper.md), [existing detector rationale](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/ci/OEWAS_GATES.md).

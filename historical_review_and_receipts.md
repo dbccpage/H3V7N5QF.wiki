@@ -27,4 +27,4 @@ The current helper still enumerates first-through-twenty-first evidence/report c
 
 H3's packet preserves a “not launched” status from preparation. The current snapshot contains both twin papers, evidence, tests, and formal modules. Read the later reports when describing delivered artifacts. Conversely, their presence is not a fresh independent all-tests pass.
 
-Sources: [review summary](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/review/SUMMARY.md), [review log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/review_log.md), [latest change log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentyfifth/change_log.md).
+Sources: [review summary](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/review/SUMMARY.md), [review log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/review_log.md), [latest change log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentyfifth/change_log.md).

@@ -26,4 +26,4 @@ An empty beginning is introduced explicitly in the seventh and ninth seeds. The 
 
 These are different experiments, not silent reinterpretations of `State.legal`. An implementation can import a parent datatype while proving new results about a different `Step`, `Same`, or reachability relation.
 
-Source: [xry/state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/state.py), [first derivation](derivation_first), [Python xry reference](python_xry).
+Source: [xry/state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/state.py), [first derivation](derivation_first), [Python xry reference](python_xry).

@@ -36,4 +36,4 @@ Later ledgers name earlier results using prefixed IDs such as `23:D4`, `22:D4`, 
 
 The twins explicitly do not use one another as input. They start from the twenty-third and are compared from the operator side. A Wiki can describe both without becoming an input to either completed run.
 
-Sources: [reading-index generator](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/review/inventory.py), [contract](source_contract), [derivation index](derivation_index).
+Sources: [reading-index generator](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/review/inventory.py), [contract](source_contract), [derivation index](derivation_index).

@@ -1,6 +1,6 @@
 # Derivation 12: twelfth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows once identifying keeps a per-relation record**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [ninth](derivation_ninth) |
-| Input seed | [prompt/twelfth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/twelfth/seed_prompt.md) |
-| Task | [prompt/twelfth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/twelfth/prompt.md) |
-| Findings paper | [paper/twelfth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twelfth/paper.md) |
-| Claim ledger | [paper/twelfth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twelfth/claim_ledger.md) |
-| Change history | [paper/twelfth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twelfth/change_log.md) |
+| Input seed | [prompt/twelfth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/twelfth/seed_prompt.md) |
+| Task | [prompt/twelfth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/twelfth/prompt.md) |
+| Findings paper | [paper/twelfth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twelfth/paper.md) |
+| Claim ledger | [paper/twelfth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twelfth/claim_ledger.md) |
+| Change history | [paper/twelfth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twelfth/change_log.md) |
 | Python package | `twelfth`; 12 tracked files |
 | Lean package / library | `lean4` / `Twelfth`; 6 tracked Lean files |
 | Test files / named definitions | 7 / 20; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/twelfth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twelfth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/twelfth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twelfth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. The twelfth seed is the ninth (nothing given, two relations, four kinds,
 >    nothing forbidden) with one passage added: identifying two terms records,
@@ -87,66 +87,66 @@ Python package dependencies found in imports: `ninth`, `xry`. This is syntactic 
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/__init__.py) | twelfth: the seed of 'prompt/twelfth/seed_prompt.md', identification records. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/__main__.py) | 'python -m twelfth': regenerate the computed files of 'evidence/twelfth/'.; Names: run_ok, main |
-| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/changes.py) | Changes of the twelfth seed: the ninth's four kinds, each identification with a record.; Names: record_of_change, recorded_perform |
-| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/cost.py) | The fewest changes that reach a result, under the twelfth seed.; Names: recorded_cost |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/evidence.py) | Writes 'evidence/twelfth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, compare_with_ninth, ninth_ok, write_given, write_records, records_summary, records_ok, write_run, write_recorded, recorded_ok, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/explore.py) | Attempting every change of the twelfth seed, recording identification records.; Names: Attempt, attempt, Exploration, explore, performed, count_shortest_sequences, RecordedExploration, recorded_order, explore_recorded, recorded_performed |
-| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/follows.py) | Statements about identification records, and witnesses that they do not follow.; Names: empty_record, nonempty_record, differs, r_became_one, restored, determined, RecordVerdict, verdicts, record_verdicts, record_of_ident |
-| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/invariants.py) | Checks that identification records behave as declared.; Names: RecordCheck, check_records |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/leanreport.py) | 'python -m twelfth.leanreport': build 'lean4/' and record what the twelfth library rests on.; Names: report, main |
-| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/reach.py) | Reachability between results of the twelfth seed.; Names: recorded_reachable |
-| [record.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/record.py) | Per-relation identification records of the twelfth seed.; Names: RelRecord, empty_rel, IdentRecord, other_relation, zero_relation, record_rel, record_of, record_determined_by_rel, became_one, restores_listed |
-| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twelfth/state.py) | Two-relation states without names, and the unchosen recorded reading (twelfth seed).; Names: Recorded, recorded_start |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/__init__.py) | twelfth: the seed of 'prompt/twelfth/seed_prompt.md', identification records. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/__main__.py) | 'python -m twelfth': regenerate the computed files of 'evidence/twelfth/'.; Names: run_ok, main |
+| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/changes.py) | Changes of the twelfth seed: the ninth's four kinds, each identification with a record.; Names: record_of_change, recorded_perform |
+| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/cost.py) | The fewest changes that reach a result, under the twelfth seed.; Names: recorded_cost |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/evidence.py) | Writes 'evidence/twelfth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, compare_with_ninth, ninth_ok, write_given, write_records, records_summary, records_ok, write_run, write_recorded, recorded_ok, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/explore.py) | Attempting every change of the twelfth seed, recording identification records.; Names: Attempt, attempt, Exploration, explore, performed, count_shortest_sequences, RecordedExploration, recorded_order, explore_recorded, recorded_performed |
+| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/follows.py) | Statements about identification records, and witnesses that they do not follow.; Names: empty_record, nonempty_record, differs, r_became_one, restored, determined, RecordVerdict, verdicts, record_verdicts, record_of_ident |
+| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/invariants.py) | Checks that identification records behave as declared.; Names: RecordCheck, check_records |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/leanreport.py) | 'python -m twelfth.leanreport': build 'lean4/' and record what the twelfth library rests on.; Names: report, main |
+| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/reach.py) | Reachability between results of the twelfth seed.; Names: recorded_reachable |
+| [record.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/record.py) | Per-relation identification records of the twelfth seed.; Names: RelRecord, empty_rel, IdentRecord, other_relation, zero_relation, record_rel, record_of, record_determined_by_rel, became_one, restores_listed |
+| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twelfth/state.py) | Two-relation states without names, and the unchosen recorded reading (twelfth seed).; Names: Recorded, recorded_start |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/generate_twelfth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/generate_twelfth.py)
-- [code/lean_report_twelfth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_twelfth.py)
+- [code/generate_twelfth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/generate_twelfth.py)
+- [code/lean_report_twelfth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_twelfth.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/MANIFEST.sha256)
-- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/attempts_bound2_rounds3.jsonl)
-- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/given.json)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/lean_axioms.txt)
-- [recorded.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/recorded.json)
-- [records_bound2_rounds3.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/records_bound2_rounds3.csv)
-- [records_bound2_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/records_bound2_rounds8.csv)
-- [records_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/records_bound3_rounds5.csv)
-- [records_bound3_rounds6.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/records_bound3_rounds6.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/summary.json)
-- [summary_bound2_rounds3.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/summary_bound2_rounds3.json)
-- [summary_bound2_rounds8.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/summary_bound2_rounds8.json)
-- [summary_bound3_rounds5.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/summary_bound3_rounds5.json)
-- [summary_bound3_rounds6.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twelfth/summary_bound3_rounds6.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/MANIFEST.sha256)
+- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/attempts_bound2_rounds3.jsonl)
+- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/given.json)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/lean_axioms.txt)
+- [recorded.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/recorded.json)
+- [records_bound2_rounds3.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/records_bound2_rounds3.csv)
+- [records_bound2_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/records_bound2_rounds8.csv)
+- [records_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/records_bound3_rounds5.csv)
+- [records_bound3_rounds6.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/records_bound3_rounds6.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/summary.json)
+- [summary_bound2_rounds3.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/summary_bound2_rounds3.json)
+- [summary_bound2_rounds8.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/summary_bound2_rounds8.json)
+- [summary_bound3_rounds5.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/summary_bound3_rounds5.json)
+- [summary_bound3_rounds6.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twelfth/summary_bound3_rounds6.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/Twelfth.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Twelfth.lean)
-- [lean4/Twelfth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Twelfth/Axioms.lean)
-- [lean4/Twelfth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Twelfth/Compare.lean)
-- [lean4/Twelfth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Twelfth/Rename.lean)
-- [lean4/Twelfth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Twelfth/State.lean)
-- [lean4/Twelfth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Twelfth/Step.lean)
+- [lean4/Twelfth.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Twelfth.lean)
+- [lean4/Twelfth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Twelfth/Axioms.lean)
+- [lean4/Twelfth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Twelfth/Compare.lean)
+- [lean4/Twelfth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Twelfth/Rename.lean)
+- [lean4/Twelfth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Twelfth/State.lean)
+- [lean4/Twelfth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Twelfth/Step.lean)
 
 ## Test source files
 
-- [tests/test_twelfth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twelfth_changes.py): 2 statically named test definitions.
-- [tests/test_twelfth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twelfth_evidence.py): 9 statically named test definitions.
-- [tests/test_twelfth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twelfth_explore.py): 2 statically named test definitions.
-- [tests/test_twelfth_follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twelfth_follows.py): 1 statically named test definitions.
-- [tests/test_twelfth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twelfth_launchers.py): 1 statically named test definitions.
-- [tests/test_twelfth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twelfth_leanreport.py): 3 statically named test definitions.
-- [tests/test_twelfth_record.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twelfth_record.py): 2 statically named test definitions.
+- [tests/test_twelfth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twelfth_changes.py): 2 statically named test definitions.
+- [tests/test_twelfth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twelfth_evidence.py): 9 statically named test definitions.
+- [tests/test_twelfth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twelfth_explore.py): 2 statically named test definitions.
+- [tests/test_twelfth_follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twelfth_follows.py): 1 statically named test definitions.
+- [tests/test_twelfth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twelfth_launchers.py): 1 statically named test definitions.
+- [tests/test_twelfth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twelfth_leanreport.py): 3 statically named test definitions.
+- [tests/test_twelfth_record.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twelfth_record.py): 2 statically named test definitions.
 
 ## Further source navigation
 
-- [research/twelfth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/twelfth/reading_the_seed.md)
+- [research/twelfth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/twelfth/reading_the_seed.md)
 
 Related: [Evidence and provenance](evidence_and_provenance), [Lean verification](lean_verification), [Open obligations](limitations_and_open_obligations).

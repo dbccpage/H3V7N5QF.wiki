@@ -35,4 +35,4 @@ The old historical suite enumerates only the first 21 report/evidence families. 
 
 The Wiki reviewed the complete tracked-file structure and selected source semantics, parsed all Python syntax, checked links and examples, and ran named read-only checks. It did not freshly run all tests, measure whole-suite coverage, execute all mutation panels, regenerate every evidence family, or rebuild Lean. See [Review scope](review_scope_and_findings).
 
-Sources: [all ledgers](derivation_index), [twenty-fifth ledger](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentyfifth/claim_ledger.md), [meta correspondence](meta_immune_system).
+Sources: [all ledgers](derivation_index), [twenty-fifth ledger](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentyfifth/claim_ledger.md), [meta correspondence](meta_immune_system).

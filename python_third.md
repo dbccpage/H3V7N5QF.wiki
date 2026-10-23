@@ -1,12 +1,12 @@
 # Python package reference: third
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 This page inventories syntax-level definitions and source documentation. It does not promise a stable external API or identify Python with Lean. Imported/re-exported names may be defined in a parent package; follow those links and the derivation's re-check column.
 
 ## __init__
 
-[code/third/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/__init__.py)
+[code/third/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/__init__.py)
 
 ```text
 third: the seed of `prompt/third/seed_prompt.md`, two kinds of change.
@@ -24,7 +24,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## __main__
 
-[code/third/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/__main__.py)
+[code/third/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/__main__.py)
 
 ```text
 `python -m third`: regenerate the computed files of `evidence/third/`.
@@ -35,15 +35,15 @@ result with `--out`, byte for byte, in both directions.
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [run_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/__main__.py#L19) | run_ok(run: dict[str, object]) | Every check of one exploration passes (an empty comparison does not count). |
-| [reach_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/__main__.py#L42) | reach_ok(reach: dict[str, object]) | Containment agrees with the search on a non-empty set of pairs, one way only, within the second's. |
-| [census_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/__main__.py#L52) | census_ok(census: dict[str, object]) | The counts-only run agrees with the independent count, the cost formula, and the second's. |
-| [shared_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/__main__.py#L61) | shared_ok(summary: dict[str, object]) | The checks that are not tied to one exploration pass. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/__main__.py#L71) | main(argv: Sequence[str] \| None=None) | Write (or check) the evidence and print the one-line outcome of every check. |
+| [run_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/__main__.py#L19) | run_ok(run: dict[str, object]) | Every check of one exploration passes (an empty comparison does not count). |
+| [reach_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/__main__.py#L42) | reach_ok(reach: dict[str, object]) | Containment agrees with the search on a non-empty set of pairs, one way only, within the second's. |
+| [census_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/__main__.py#L52) | census_ok(census: dict[str, object]) | The counts-only run agrees with the independent count, the cost formula, and the second's. |
+| [shared_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/__main__.py#L61) | shared_ok(summary: dict[str, object]) | The checks that are not tied to one exploration pass. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/__main__.py#L71) | main(argv: Sequence[str] \| None=None) | Write (or check) the evidence and print the one-line outcome of every check. |
 
 ## changes
 
-[code/third/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/changes.py)
+[code/third/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/changes.py)
 
 ```text
 Changes of the third seed, obstructions, and the answers that remain.
@@ -87,15 +87,15 @@ Chosen here (readings C5 and C7 of the earlier papers, restricted)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [is_change](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/changes.py#L81) | is_change(change: Change) | Is 'change' a change of the third seed? |
-| [changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/changes.py#L86) | changes(state: State) | Every change of the third seed on 'state': adding a term, then adding an assertion.  Both kinds add one, so "fewest additions first" leaves the seed's own order of kinds.  This is the second derivation's list without its identifications ('tests/test_third_changes.py' checks that). |
-| [attempt_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/changes.py#L104) | attempt_counts(state: State) | How many changes 'state' has, and how many of them are obstructed.  '1 + n² − m' changes (a term; every pair not asserted, 'xrx' included), of which the 'n' additions of some 'xrx' are obstructed. |
-| [perform](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/changes.py#L114) | perform(state: State, change: Change) | The outcome of 'change', legal or not.  Only the two kinds are changes. |
-| [answers](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/changes.py#L121) | answers(state: State, change: Change) | Every answer that remains for an obstructed 'change' on a legal 'state'.  Refusal is always there.  The only obstructed change is adding 'xrx', and its two builds with fewest additions add a term 't' and 'xrt' or 'trx'. "Remove the obstruction" is never among them. |
+| [is_change](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/changes.py#L81) | is_change(change: Change) | Is 'change' a change of the third seed? |
+| [changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/changes.py#L86) | changes(state: State) | Every change of the third seed on 'state': adding a term, then adding an assertion.  Both kinds add one, so "fewest additions first" leaves the seed's own order of kinds.  This is the second derivation's list without its identifications ('tests/test_third_changes.py' checks that). |
+| [attempt_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/changes.py#L104) | attempt_counts(state: State) | How many changes 'state' has, and how many of them are obstructed.  '1 + n² − m' changes (a term; every pair not asserted, 'xrx' included), of which the 'n' additions of some 'xrx' are obstructed. |
+| [perform](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/changes.py#L114) | perform(state: State, change: Change) | The outcome of 'change', legal or not.  Only the two kinds are changes. |
+| [answers](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/changes.py#L121) | answers(state: State, change: Change) | Every answer that remains for an obstructed 'change' on a legal 'state'.  Refusal is always there.  The only obstructed change is adding 'xrx', and its two builds with fewest additions add a term 't' and 'xrt' or 'trx'. "Remove the obstruction" is never among them. |
 
 ## cost
 
-[code/third/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/cost.py)
+[code/third/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/cost.py)
 
 ```text
 The fewest changes that reach a result, in closed form, under the third seed.
@@ -122,7 +122,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## evidence
 
-[code/third/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py)
+[code/third/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py)
 
 ```text
 Writes `evidence/third/`: every file is a pure function of the code, so it is regenerable.
@@ -150,21 +150,21 @@ Cited from the second derivation (`second.evidence`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [attempt_record](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L89) | attempt_record(rec: Attempt, round_: int) | One attempt as the seed asks: the change, the obstruction, the answers.  For an obstructed change the record also declares why "remove the obstruction" is not an answer under this seed. |
-| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L119) | write_given(out: Path) | 'given.json': the alternatives for what is given, and every attempt on them. |
-| [result_rows](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L156) | result_rows(expl: Exploration, bra: bool, sequences: dict[State, int]) | One row per result: additions, round, cost, classes, attempts, sequences, return. |
-| [ChangeCheck](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L201) | checked, round_not_raised_by_one, counts_lowered_by, fewest_classes_lowered_by; methods: | What 'check_changes' found on every unobstructed change within the bound. |
-| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L210) | check_changes(expl: Exploration) | On every unobstructed change within the bound: the round rises by one, no count falls.  Checks that the outcome's round is the state's plus one, that terms and assertions do not decrease while the size rises by one, and that the fewest classes do not decrease. |
-| [same_as_second](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L240) | same_as_second(expl: Exploration, second: Exploration) | Do two explorations agree on results, rounds, attempts and obstructions? |
-| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L256) | write_run(out: Path, sameness: Sameness, bra: bool, plan: Plan) | All files of one exploration; returns its summary. |
-| [write_census](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L376) | write_census(sameness: Sameness, bra: bool, bound: int, rounds: int) | Counts only, at a larger bound: results by terms, completeness, cost formula.  No per-result file is written; the frontier is counted, not exported. The second derivation's exploration without identifications is run at the same bound and compared. |
-| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L405) | write_log(out: Path, sameness: Sameness, bra: bool, plan: Plan) | The full attempt log of a small exploration (bound 'plan.log_bound'). |
-| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L416) | write_reach(out: Path, sameness: Sameness, bra: bool, plan: Plan) | 'reach_bound{B}_{tag}.csv': which result reaches which, by containment and by search.  Every ordered pair is also tested with the second derivation's carrying map: what the third seed reaches the second reaches too, and the pairs the second reaches and the third does not are counted. |
-| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/evidence.py#L474) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
+| [attempt_record](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L89) | attempt_record(rec: Attempt, round_: int) | One attempt as the seed asks: the change, the obstruction, the answers.  For an obstructed change the record also declares why "remove the obstruction" is not an answer under this seed. |
+| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L119) | write_given(out: Path) | 'given.json': the alternatives for what is given, and every attempt on them. |
+| [result_rows](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L156) | result_rows(expl: Exploration, bra: bool, sequences: dict[State, int]) | One row per result: additions, round, cost, classes, attempts, sequences, return. |
+| [ChangeCheck](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L201) | checked, round_not_raised_by_one, counts_lowered_by, fewest_classes_lowered_by; methods: | What 'check_changes' found on every unobstructed change within the bound. |
+| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L210) | check_changes(expl: Exploration) | On every unobstructed change within the bound: the round rises by one, no count falls.  Checks that the outcome's round is the state's plus one, that terms and assertions do not decrease while the size rises by one, and that the fewest classes do not decrease. |
+| [same_as_second](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L240) | same_as_second(expl: Exploration, second: Exploration) | Do two explorations agree on results, rounds, attempts and obstructions? |
+| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L256) | write_run(out: Path, sameness: Sameness, bra: bool, plan: Plan) | All files of one exploration; returns its summary. |
+| [write_census](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L376) | write_census(sameness: Sameness, bra: bool, bound: int, rounds: int) | Counts only, at a larger bound: results by terms, completeness, cost formula.  No per-result file is written; the frontier is counted, not exported. The second derivation's exploration without identifications is run at the same bound and compared. |
+| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L405) | write_log(out: Path, sameness: Sameness, bra: bool, plan: Plan) | The full attempt log of a small exploration (bound 'plan.log_bound'). |
+| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L416) | write_reach(out: Path, sameness: Sameness, bra: bool, plan: Plan) | 'reach_bound{B}_{tag}.csv': which result reaches which, by containment and by search.  Every ordered pair is also tested with the second derivation's carrying map: what the third seed reaches the second reaches too, and the pairs the second reaches and the third does not are counted. |
+| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/evidence.py#L474) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
 
 ## explore
 
-[code/third/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/explore.py)
+[code/third/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/explore.py)
 
 ```text
 Attempting every change of the third seed on every alternative, round by round.
@@ -201,16 +201,16 @@ Derived (paper, `lean4/Third/`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/explore.py#L58) | attempt(state: State, change: Change, bound: int) | Attempt 'change' on the legal 'state' and record what happens. |
-| [explore](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/explore.py#L69) | explore(start: State, bound: int, rounds: int=100, keep_log: bool=False) | Explore from 'start', keeping every result with at most 'bound' terms. |
-| [performed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/explore.py#L120) | performed(expl: Exploration) | Every unobstructed change within the bound on every result whose changes were attempted.  Yields the result, the change, and the outcome (least writing), results in the order of their round and then the fixed order.  A result first reached in the last round has not had its changes attempted (its outcomes are not results of the exploration) and is left out; with 100 rounds no result is left out. |
-| [count_sequences](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/explore.py#L141) | count_sequences(expl: Exploration) | How many sequences of changes reach each explored result from what is given.  A sequence is counted change by change: two changes on one result that differ (as listed) count as two, even when their outcomes are the same result.  The count is exact for every result within the bound, since no sequence has more terms than the result it reaches.  It relies on every change raising the round by one, which is checked here and is a theorem of the paper. |
-| [check_answers](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/explore.py#L160) | check_answers(expl: Exploration) | Check that no answer reaches anything the changes do not.  For every obstructed attempt on every explored result and every answer within the bound: the answer's result is an explored result, reached no later than the round of the state plus the changes the answer performs. |
-| [removal_answers](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/explore.py#L185) | removal_answers(expl: Exploration) | How many recorded answers remove the obstruction (none can, under this seed). |
+| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/explore.py#L58) | attempt(state: State, change: Change, bound: int) | Attempt 'change' on the legal 'state' and record what happens. |
+| [explore](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/explore.py#L69) | explore(start: State, bound: int, rounds: int=100, keep_log: bool=False) | Explore from 'start', keeping every result with at most 'bound' terms. |
+| [performed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/explore.py#L120) | performed(expl: Exploration) | Every unobstructed change within the bound on every result whose changes were attempted.  Yields the result, the change, and the outcome (least writing), results in the order of their round and then the fixed order.  A result first reached in the last round has not had its changes attempted (its outcomes are not results of the exploration) and is left out; with 100 rounds no result is left out. |
+| [count_sequences](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/explore.py#L141) | count_sequences(expl: Exploration) | How many sequences of changes reach each explored result from what is given.  A sequence is counted change by change: two changes on one result that differ (as listed) count as two, even when their outcomes are the same result.  The count is exact for every result within the bound, since no sequence has more terms than the result it reaches.  It relies on every change raising the round by one, which is checked here and is a theorem of the paper. |
+| [check_answers](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/explore.py#L160) | check_answers(expl: Exploration) | Check that no answer reaches anything the changes do not.  For every obstructed attempt on every explored result and every answer within the bound: the answer's result is an explored result, reached no later than the round of the state plus the changes the answer performs. |
+| [removal_answers](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/explore.py#L185) | removal_answers(expl: Exploration) | How many recorded answers remove the obstruction (none can, under this seed). |
 
 ## follows
 
-[code/third/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/follows.py)
+[code/third/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/follows.py)
 
 ```text
 Statements about a state, and witnesses that they do not follow (third seed).
@@ -227,7 +227,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## invariants
 
-[code/third/invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/invariants.py)
+[code/third/invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/invariants.py)
 
 ```text
 What no change of the third seed lowers.
@@ -251,11 +251,11 @@ Computed
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [never_decreases](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/invariants.py#L28) | never_decreases(state: State, out: State) | Terms and assertions did not decrease from 'state' to 'out', and the size rose by one. |
+| [never_decreases](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/invariants.py#L28) | never_decreases(state: State, out: State) | Terms and assertions did not decrease from 'state' to 'out', and the size rose by one. |
 
 ## leanreport
 
-[code/third/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/leanreport.py)
+[code/third/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/leanreport.py)
 
 ```text
 `python -m third.leanreport`: build `lean4/` and record what the third library rests on.
@@ -273,12 +273,12 @@ Cited from the first derivation (`xry.leanreport`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [report](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/leanreport.py#L26) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build or the scan fails. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/leanreport.py#L51) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
+| [report](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/leanreport.py#L26) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build or the scan fails. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/leanreport.py#L51) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
 
 ## orbits
 
-[code/third/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/orbits.py)
+[code/third/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/orbits.py)
 
 ```text
 Counting the results of the third seed without listing them.
@@ -300,7 +300,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## reach
 
-[code/third/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/reach.py)
+[code/third/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/reach.py)
 
 ```text
 Reachability between results under the third seed: containment.
@@ -331,8 +331,8 @@ Computed
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [contains](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/reach.py#L39) | contains(s: State, t: State) | Is 's' contained in 't' as written: terms, assertions and names in place? |
-| [embeds](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/reach.py#L46) | embeds(q: Sequence[int], s: State, t: State) | Does 'q' embed 's' in 't': one-to-one, carrying assertions and names? |
-| [embedding](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/reach.py#L51) | embedding(s: State, t: State) | A one-to-one map of the terms of 's' into those of 't' embedding 's' in 't', or 'None'.  Backtracking over the terms of 's' in order; the names are placed first. |
-| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/reach.py#L101) | reachable(s: State, t: State) | Is 't' reachable from 's' by changes of the third seed? |
-| [reachable_by_search](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/third/reach.py#L106) | reachable_by_search(s: State, bound: int) | Every result (least writing) reached from 's' within 'bound' terms. |
+| [contains](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/reach.py#L39) | contains(s: State, t: State) | Is 's' contained in 't' as written: terms, assertions and names in place? |
+| [embeds](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/reach.py#L46) | embeds(q: Sequence[int], s: State, t: State) | Does 'q' embed 's' in 't': one-to-one, carrying assertions and names? |
+| [embedding](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/reach.py#L51) | embedding(s: State, t: State) | A one-to-one map of the terms of 's' into those of 't' embedding 's' in 't', or 'None'.  Backtracking over the terms of 's' in order; the names are placed first. |
+| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/reach.py#L101) | reachable(s: State, t: State) | Is 't' reachable from 's' by changes of the third seed? |
+| [reachable_by_search](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/third/reach.py#L106) | reachable_by_search(s: State, bound: int) | Every result (least writing) reached from 's' within 'bound' terms. |

@@ -1,6 +1,6 @@
 # Fenced meta review and proposals
 
-The source [meta boundary](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/README.md) is explicit: analysis of completed derivations, comparisons, and proposed seeds are not input to a clean-room run and authorize no paper claim. A future seed needs a separate commission and its own re-checks.
+The source [meta boundary](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/README.md) is explicit: analysis of completed derivations, comparisons, and proposed seeds are not input to a clean-room run and authorize no paper claim. A future seed needs a separate commission and its own re-checks.
 
 ## Four areas
 

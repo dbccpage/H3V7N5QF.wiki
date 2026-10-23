@@ -1,12 +1,12 @@
 # Python package reference: twentysecond
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 This page inventories syntax-level definitions and source documentation. It does not promise a stable external API or identify Python with Lean. Imported/re-exported names may be defined in a parent package; follow those links and the derivation's re-check column.
 
 ## __init__
 
-[code/twentysecond/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/__init__.py)
+[code/twentysecond/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/__init__.py)
 
 ```text
 The twenty-second derivation: the ninth seed with pairs asserted together made one result.
@@ -24,7 +24,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## __main__
 
-[code/twentysecond/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/__main__.py)
+[code/twentysecond/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/__main__.py)
 
 ```text
 `python -m twentysecond`: write `evidence/twentysecond/`, or check that it regenerates.
@@ -35,11 +35,11 @@ result with `--out`, byte for byte, in both directions.
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/__main__.py#L17) | main(argv: Sequence[str] \| None=None, plan: Plan \| None=None) | See implementation. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/__main__.py#L17) | main(argv: Sequence[str] \| None=None, plan: Plan \| None=None) | See implementation. |
 
 ## changes
 
-[code/twentysecond/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py)
+[code/twentysecond/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py)
 
 ```text
 Changes of the twenty-second seed: the ninth's four kinds, attempted on results.
@@ -80,18 +80,18 @@ Derived (paper; `lean4_core/Twentysecond/Record.lean`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [result_changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L64) | result_changes(state: DState) | The changes attempted for the result of 'state': those of its plain state, fewest additions first. |
-| [attempt_count](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L69) | attempt_count(state: DState) | 'C(n, 2) + d + 1 + 2n²', 'd' the pairs asserted in the plain state (the ninth's count, read there). |
-| [merge_loss](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L75) | merge_loss(state: DState, u: int, v: int) | Half the recorded assertions an identification of 'u &lt; v' takes out: 'Σ (Σ\|e\| − \|Σe\|) / 2' over merged pairs. |
-| [removal_move](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L87) | removal_move(state: DState, rel: str, x: int, y: int) | How removing 'x rel y' (from a state asserting it) moves the recorded assertions of the result. |
-| [pad](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L94) | pad(state: DState, x: int, y: int) | 'state' with one more 'xry' and one more 'xsy': the same result, another state of it. |
-| [add_r_then_s](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L104) | add_r_then_s(state: DState, x: int, y: int) | Two additions in a row: 'xry', then 'xsy' (the pair that undoes the first). |
-| [padded_removals](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L109) | padded_removals(state: DState) | Removals from states of the result that are not plain: at every pair, pad it, then remove either relation there. |
-| [predicted_move](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/changes.py#L120) | predicted_move(state: DState, change: Change) | (terms, assertions) by which 'change' moves what is recorded for the result of 'state'. |
+| [result_changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L64) | result_changes(state: DState) | The changes attempted for the result of 'state': those of its plain state, fewest additions first. |
+| [attempt_count](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L69) | attempt_count(state: DState) | 'C(n, 2) + d + 1 + 2n²', 'd' the pairs asserted in the plain state (the ninth's count, read there). |
+| [merge_loss](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L75) | merge_loss(state: DState, u: int, v: int) | Half the recorded assertions an identification of 'u &lt; v' takes out: 'Σ (Σ\|e\| − \|Σe\|) / 2' over merged pairs. |
+| [removal_move](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L87) | removal_move(state: DState, rel: str, x: int, y: int) | How removing 'x rel y' (from a state asserting it) moves the recorded assertions of the result. |
+| [pad](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L94) | pad(state: DState, x: int, y: int) | 'state' with one more 'xry' and one more 'xsy': the same result, another state of it. |
+| [add_r_then_s](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L104) | add_r_then_s(state: DState, x: int, y: int) | Two additions in a row: 'xry', then 'xsy' (the pair that undoes the first). |
+| [padded_removals](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L109) | padded_removals(state: DState) | Removals from states of the result that are not plain: at every pair, pad it, then remove either relation there. |
+| [predicted_move](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/changes.py#L120) | predicted_move(state: DState, change: Change) | (terms, assertions) by which 'change' moves what is recorded for the result of 'state'. |
 
 ## embed
 
-[code/twentysecond/embed.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/embed.py)
+[code/twentysecond/embed.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/embed.py)
 
 ```text
 The seventh's states in, the map back, and the ninth's results merged.
@@ -119,14 +119,14 @@ Cited from the seventh and ninth derivations and re-checked (computed again)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [embed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/embed.py#L34) | embed(part: MState) | The result of a seventh state read as asserting nothing with 's'. |
-| [read_back](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/embed.py#L39) | read_back(state: DState) | The seventh result a result comes from: its plain state's 'r' part, or 'None' if it asserts something with 's'. |
-| [smallest_none](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/embed.py#L47) | smallest_none(expl: Exploration) | The first result, in round then fixed order, that the map back answers "none" on. |
-| [ninth_image](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/embed.py#L55) | ninth_image(state: DState) | The result here of a ninth state (its plain state's least writing). |
+| [embed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/embed.py#L34) | embed(part: MState) | The result of a seventh state read as asserting nothing with 's'. |
+| [read_back](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/embed.py#L39) | read_back(state: DState) | The seventh result a result comes from: its plain state's 'r' part, or 'None' if it asserts something with 's'. |
+| [smallest_none](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/embed.py#L47) | smallest_none(expl: Exploration) | The first result, in round then fixed order, that the map back answers "none" on. |
+| [ninth_image](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/embed.py#L55) | ninth_image(state: DState) | The result here of a ninth state (its plain state's least writing). |
 
 ## evidence
 
-[code/twentysecond/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py)
+[code/twentysecond/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py)
 
 ```text
 Writes `evidence/twentysecond/`: every file is a pure function of the code, so it is regenerable.
@@ -158,29 +158,29 @@ Cited from the seventh and ninth derivations and re-checked (computed again)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L102) | bound, rounds, ninth_rounds, deep_bound, deep_rounds, deep_ninth_rounds, two_term_rounds, two_term_ninth_rounds, log_bound, log_rounds, reach_bound, reach_rounds, same_bound, same_total, readings_bound, readings_rounds, layers_upto, count_upto, count_total_upto, closed_form_upto; methods: runs | The declared bounds of one evidence run.  Three explorations of this seed ('runs'), each bounded in terms and in rounds; beside each, the seventh's exploration at the same bounds and the ninth's at the same bound on terms with its own rounds ('ninth_rounds', at most the run's: every ninth result of round 'k' costs at most 'k' here).  A full attempt log at ('log_bound', 'log_rounds'); reachability among the results of ('reach_bound', 'reach_rounds'); the generated sameness checked on every state of at most 'same_bound' terms and 'same_total' assertions per relation; the unchosen readings at 'readings_bound' terms. |
-| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L146) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
-| [JointCheck](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L152) | round_not_cost, cost_raised_by_more_than_one, record_move_mismatch, removal_outside, undo_failed, raising_not_addition, count_mismatch, two_term_mismatch, one_term_not_one_sequence, exchange_mismatch, seventh_mismatch, read_back_mismatch, ninth_mismatch, reach_mismatch, sameness_mismatch, readings_mismatch; methods: clean, as_dict | Every disagreement found by the differential checks; all lists empty on correct code. |
-| [one_term_asa](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L185) | one_term_asa() | The one-term result asserting 'asa' once. |
-| [check_results](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L193) | check_results(expl: Exploration, sequences: dict[DState, int], check: JointCheck) | Rounds against the cost formula, counts against the orbit count and the two-term closed form, one-term sequences, the exchange, and undoing, on every explored result. |
-| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L230) | check_changes(expl: Exploration, check: JointCheck) | On every change within the bound: the cost rises by at most one, the recorded counts move as the rule says, a change raising the round is an addition; and removals from states that are not plain land on an outcome of the plain state's changes (reading C-X).  Returns counts for the summary. |
-| [compare_with_seventh](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L275) | compare_with_seventh(expl: Exploration, sequences: dict[DState, int], check: JointCheck) | The seventh's results, read here, against the results whose plain state asserts nothing with 's'. |
-| [compare_with_ninth](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L301) | compare_with_ninth(expl: Exploration, ninth_rounds: int, check: JointCheck) | The ninth's results at the same bound on terms, 'ninth_rounds' rounds, merged into this seed's results. |
-| [check_sameness](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L337) | check_sameness(bound: int, total: int, check: JointCheck) | The equivalence the changed sentence generates, found by joining states directly, against 'same'.  Every state with at most 'bound' terms and at most 'total' assertions in each relation is joined to each rewriting of it and to itself with one more pair asserted together (when that stays within 'total'); the resulting classes must be exactly those of 'same'. |
-| [check_readings](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L399) | check_readings(bound: int, rounds: int, check: JointCheck) | The unchosen readings C-J2 and C-J3 at a small bound: rounds against their cost formulas, counts against their closed form and orbit count, and the C-X witness of C-J3. |
-| [check_reach](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L442) | check_reach(expl: Exploration, check: JointCheck) | The reachability criterion against a search along the changes, on every ordered pair of results. |
-| [audit](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L470) | audit(bound: int, rounds: int, ninth_rounds: int, same_bound: int=1, same_total: int=2) | Every differential check at small bounds, writing nothing: the mutation gate's assay. |
-| [attempt_record](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L488) | attempt_record(rec: Attempt, round_: int) | One attempt: the change, the state it reaches, and that state's result with what it records. |
-| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L507) | write_given(out: Path) | 'given.json': the empty beginning, and the witnesses the paper cites. |
-| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L601) | write_run(out: Path, bound: int, rounds: int, ninth_rounds: int, plan: Plan, check: JointCheck) | All files of one exploration; returns its summary and fills 'check'. |
-| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L734) | write_reach(out: Path, plan: Plan, check: JointCheck) | 'reach_{tag}.csv': what each result reaches, by the criterion and by search. |
-| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L754) | write_log(out: Path, plan: Plan) | The full attempt log of a small exploration. |
-| [write_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L764) | write_counts(out: Path, plan: Plan) | 'counts.csv': results by terms and recorded assertions, by orbit count and closed form. |
-| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/evidence.py#L787) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
+| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L102) | bound, rounds, ninth_rounds, deep_bound, deep_rounds, deep_ninth_rounds, two_term_rounds, two_term_ninth_rounds, log_bound, log_rounds, reach_bound, reach_rounds, same_bound, same_total, readings_bound, readings_rounds, layers_upto, count_upto, count_total_upto, closed_form_upto; methods: runs | The declared bounds of one evidence run.  Three explorations of this seed ('runs'), each bounded in terms and in rounds; beside each, the seventh's exploration at the same bounds and the ninth's at the same bound on terms with its own rounds ('ninth_rounds', at most the run's: every ninth result of round 'k' costs at most 'k' here).  A full attempt log at ('log_bound', 'log_rounds'); reachability among the results of ('reach_bound', 'reach_rounds'); the generated sameness checked on every state of at most 'same_bound' terms and 'same_total' assertions per relation; the unchosen readings at 'readings_bound' terms. |
+| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L146) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
+| [JointCheck](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L152) | round_not_cost, cost_raised_by_more_than_one, record_move_mismatch, removal_outside, undo_failed, raising_not_addition, count_mismatch, two_term_mismatch, one_term_not_one_sequence, exchange_mismatch, seventh_mismatch, read_back_mismatch, ninth_mismatch, reach_mismatch, sameness_mismatch, readings_mismatch; methods: clean, as_dict | Every disagreement found by the differential checks; all lists empty on correct code. |
+| [one_term_asa](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L185) | one_term_asa() | The one-term result asserting 'asa' once. |
+| [check_results](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L193) | check_results(expl: Exploration, sequences: dict[DState, int], check: JointCheck) | Rounds against the cost formula, counts against the orbit count and the two-term closed form, one-term sequences, the exchange, and undoing, on every explored result. |
+| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L230) | check_changes(expl: Exploration, check: JointCheck) | On every change within the bound: the cost rises by at most one, the recorded counts move as the rule says, a change raising the round is an addition; and removals from states that are not plain land on an outcome of the plain state's changes (reading C-X).  Returns counts for the summary. |
+| [compare_with_seventh](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L275) | compare_with_seventh(expl: Exploration, sequences: dict[DState, int], check: JointCheck) | The seventh's results, read here, against the results whose plain state asserts nothing with 's'. |
+| [compare_with_ninth](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L301) | compare_with_ninth(expl: Exploration, ninth_rounds: int, check: JointCheck) | The ninth's results at the same bound on terms, 'ninth_rounds' rounds, merged into this seed's results. |
+| [check_sameness](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L337) | check_sameness(bound: int, total: int, check: JointCheck) | The equivalence the changed sentence generates, found by joining states directly, against 'same'.  Every state with at most 'bound' terms and at most 'total' assertions in each relation is joined to each rewriting of it and to itself with one more pair asserted together (when that stays within 'total'); the resulting classes must be exactly those of 'same'. |
+| [check_readings](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L399) | check_readings(bound: int, rounds: int, check: JointCheck) | The unchosen readings C-J2 and C-J3 at a small bound: rounds against their cost formulas, counts against their closed form and orbit count, and the C-X witness of C-J3. |
+| [check_reach](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L442) | check_reach(expl: Exploration, check: JointCheck) | The reachability criterion against a search along the changes, on every ordered pair of results. |
+| [audit](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L470) | audit(bound: int, rounds: int, ninth_rounds: int, same_bound: int=1, same_total: int=2) | Every differential check at small bounds, writing nothing: the mutation gate's assay. |
+| [attempt_record](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L488) | attempt_record(rec: Attempt, round_: int) | One attempt: the change, the state it reaches, and that state's result with what it records. |
+| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L507) | write_given(out: Path) | 'given.json': the empty beginning, and the witnesses the paper cites. |
+| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L601) | write_run(out: Path, bound: int, rounds: int, ninth_rounds: int, plan: Plan, check: JointCheck) | All files of one exploration; returns its summary and fills 'check'. |
+| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L734) | write_reach(out: Path, plan: Plan, check: JointCheck) | 'reach_{tag}.csv': what each result reaches, by the criterion and by search. |
+| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L754) | write_log(out: Path, plan: Plan) | The full attempt log of a small exploration. |
+| [write_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L764) | write_counts(out: Path, plan: Plan) | 'counts.csv': results by terms and recorded assertions, by orbit count and closed form. |
+| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/evidence.py#L787) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
 
 ## explore
 
-[code/twentysecond/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py)
+[code/twentysecond/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py)
 
 ```text
 Attempting every change of the twenty-second seed on results, round by round, from the empty state.
@@ -212,18 +212,18 @@ Derived (paper; `lean4_core/Twentysecond/Cost.lean`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [order](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L48) | order(state: DState) | A fixed order on states, for reproducible output. |
-| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L54) | state, change, raw, outcome, beyond; methods: | One attempted change on a result: the change, the state it reaches, and that state's result.  'outcome' is 'None' for an outcome beyond the bound on terms ('beyond'). |
-| [Exit](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L68) | state, change; methods: | A frontier entry: an attempt that leaves the bound on terms (always "add a term"). |
-| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L76) | start, bound, rounds, depth, new_per_round, attempts_per_round, frontier, log; methods: last_new_round, awaiting | Everything recorded by 'explore'. |
-| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L99) | attempt(state: DState, change: Change, bound: int) | Attempt 'change' on the result 'state' and record what happens.  Every change is performed. |
-| [explore](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L107) | explore(start: DState, bound: int, rounds: int=100, keep_log: bool=False) | Explore results from 'start' for 'rounds' rounds, keeping every result with at most 'bound' terms. |
-| [performed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L153) | performed(expl: Exploration) | Every change within the bound on every result whose changes were attempted.  Yields the result, the change, the outcome state, and its result. |
-| [count_shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/explore.py#L168) | count_shortest_sequences(expl: Exploration) | How many shortest sequences of changes reach each explored result from the start.  A sequence is counted change by change on the results' plain states; only additions that raise the round by one are followed (a shortest sequence has no other change: 'lean4_core/Twentysecond/Cost.lean', 'shortest_additions').  Exact within the bound: every state along a shortest sequence is plain and has no more terms than its end. |
+| [order](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L48) | order(state: DState) | A fixed order on states, for reproducible output. |
+| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L54) | state, change, raw, outcome, beyond; methods: | One attempted change on a result: the change, the state it reaches, and that state's result.  'outcome' is 'None' for an outcome beyond the bound on terms ('beyond'). |
+| [Exit](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L68) | state, change; methods: | A frontier entry: an attempt that leaves the bound on terms (always "add a term"). |
+| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L76) | start, bound, rounds, depth, new_per_round, attempts_per_round, frontier, log; methods: last_new_round, awaiting | Everything recorded by 'explore'. |
+| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L99) | attempt(state: DState, change: Change, bound: int) | Attempt 'change' on the result 'state' and record what happens.  Every change is performed. |
+| [explore](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L107) | explore(start: DState, bound: int, rounds: int=100, keep_log: bool=False) | Explore results from 'start' for 'rounds' rounds, keeping every result with at most 'bound' terms. |
+| [performed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L153) | performed(expl: Exploration) | Every change within the bound on every result whose changes were attempted.  Yields the result, the change, the outcome state, and its result. |
+| [count_shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/explore.py#L168) | count_shortest_sequences(expl: Exploration) | How many shortest sequences of changes reach each explored result from the start.  A sequence is counted change by change on the results' plain states; only additions that raise the round by one are followed (a shortest sequence has no other change: 'lean4_core/Twentysecond/Cost.lean', 'shortest_additions').  Exact within the bound: every state along a shortest sequence is plain and has no more terms than its end. |
 
 ## follows
 
-[code/twentysecond/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/follows.py)
+[code/twentysecond/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/follows.py)
 
 ```text
 What does not follow: the ninth's statements about a result, read on its plain state.
@@ -241,13 +241,13 @@ again)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [Verdict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/follows.py#L27) | statement, wording, holds_at, holds_round, fails_at, fails_round; methods: in_every_result, in_no_result, independent | Where a statement first holds and first fails among the explored results. |
-| [verdict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/follows.py#L53) | verdict(expl: Exploration, statement: Statement8) | Earliest results (round, then fixed order) where 'statement' holds / fails. |
-| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/follows.py#L72) | verdicts(expl: Exploration) | Verdicts for every statement tested. |
+| [Verdict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/follows.py#L27) | statement, wording, holds_at, holds_round, fails_at, fails_round; methods: in_every_result, in_no_result, independent | Where a statement first holds and first fails among the explored results. |
+| [verdict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/follows.py#L53) | verdict(expl: Exploration, statement: Statement8) | Earliest results (round, then fixed order) where 'statement' holds / fails. |
+| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/follows.py#L72) | verdicts(expl: Exploration) | Verdicts for every statement tested. |
 
 ## leanreport
 
-[code/twentysecond/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/leanreport.py)
+[code/twentysecond/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/leanreport.py)
 
 ```text
 Build `lean4_core/` (library `Twentysecond`) and record the axioms of every cited theorem.
@@ -267,13 +267,13 @@ Cited from the first derivation (`xry.leanreport`) and re-checked (no change)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [outside_allowed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/leanreport.py#L32) | outside_allowed(axioms: str) | Every line of '#print axioms' output that is not a report within 'ALLOWED_AXIOMS'. |
-| [report](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/leanreport.py#L49) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build, the scan or the axioms fail. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/leanreport.py#L75) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
+| [outside_allowed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/leanreport.py#L32) | outside_allowed(axioms: str) | Every line of '#print axioms' output that is not a report within 'ALLOWED_AXIOMS'. |
+| [report](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/leanreport.py#L49) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build, the scan or the axioms fail. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/leanreport.py#L75) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
 
 ## orbits
 
-[code/twentysecond/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py)
+[code/twentysecond/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py)
 
 ```text
 Counting the results of the twenty-second seed without listing them.
@@ -310,18 +310,18 @@ Cited from the first derivation (`xry.orbits`) and re-checked (no change)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [all_pair_cycles](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L51) | all_pair_cycles(parts: tuple[int, ...]) | Cycle lengths (with multiplicity) of all 'n²' ordered pairs under a rewriting of cycle type 'parts'. |
-| [count_results](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L73) | count_results(n: int, degree: int) | Results with 'n' terms by recorded assertions 't = Σ \|excess\|', 't = 0..degree'. |
-| [layer_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L92) | layer_counts(upto: int) | How many results need exactly 'k' changes, for 'k = 0..upto', with no bound on terms. |
-| [counts_within](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L101) | counts_within(bound: int, rounds: int) | The results within 'bound' terms and 'rounds' rounds, by "terms/assertions" (non-zero counts only). |
-| [one_term_count](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L111) | one_term_count(t: int) | Results with one term recording 't' assertions: 'e(0, 0) = ±t'. |
-| [two_term_count](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L118) | two_term_count(t: int) | Results with two terms recording 't' assertions, in closed form. |
-| [two_term_count_by_parts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L127) | two_term_count_by_parts(t: int) | The same count by how many of the four excesses are non-zero (the step of the proof). |
-| [two_term_round_count](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/orbits.py#L138) | two_term_round_count(r: int) | Results of round 'r' with at most two terms, in closed form. |
+| [all_pair_cycles](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L51) | all_pair_cycles(parts: tuple[int, ...]) | Cycle lengths (with multiplicity) of all 'n²' ordered pairs under a rewriting of cycle type 'parts'. |
+| [count_results](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L73) | count_results(n: int, degree: int) | Results with 'n' terms by recorded assertions 't = Σ \|excess\|', 't = 0..degree'. |
+| [layer_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L92) | layer_counts(upto: int) | How many results need exactly 'k' changes, for 'k = 0..upto', with no bound on terms. |
+| [counts_within](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L101) | counts_within(bound: int, rounds: int) | The results within 'bound' terms and 'rounds' rounds, by "terms/assertions" (non-zero counts only). |
+| [one_term_count](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L111) | one_term_count(t: int) | Results with one term recording 't' assertions: 'e(0, 0) = ±t'. |
+| [two_term_count](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L118) | two_term_count(t: int) | Results with two terms recording 't' assertions, in closed form. |
+| [two_term_count_by_parts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L127) | two_term_count_by_parts(t: int) | The same count by how many of the four excesses are non-zero (the step of the proof). |
+| [two_term_round_count](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/orbits.py#L138) | two_term_round_count(r: int) | Results of round 'r' with at most two terms, in closed form. |
 
 ## reach
 
-[code/twentysecond/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/reach.py)
+[code/twentysecond/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/reach.py)
 
 ```text
 Reachability between results under the twenty-second seed.
@@ -343,13 +343,13 @@ Cited from the ninth derivation (`ninth.reach`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/reach.py#L27) | reachable(s: DState, t: DState) | Is the result 't' reachable from the result 's'?  Exactly when 't' has a term or 's' is empty. |
-| [reach_graph](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/reach.py#L32) | reach_graph(expl: Exploration) | The explored results one change away from each explored result (its changes performed, whatever its round). |
-| [reachable_in_graph](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/reach.py#L46) | reachable_in_graph(graph: dict[DState, tuple[DState, ...]], s: DState) | Every result reached from 's' along the graph, 's' included. |
+| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/reach.py#L27) | reachable(s: DState, t: DState) | Is the result 't' reachable from the result 's'?  Exactly when 't' has a term or 's' is empty. |
+| [reach_graph](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/reach.py#L32) | reach_graph(expl: Exploration) | The explored results one change away from each explored result (its changes performed, whatever its round). |
+| [reachable_in_graph](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/reach.py#L46) | reachable_in_graph(graph: dict[DState, tuple[DState, ...]], s: DState) | Every result reached from 's' along the graph, 's' included. |
 
 ## readings
 
-[code/twentysecond/readings.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py)
+[code/twentysecond/readings.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py)
 
 ```text
 The unchosen readings C-J2 and C-J3 of the changed sentence, computed at a small bound.
@@ -386,20 +386,20 @@ C-J3 (only two different terms: `xrx` and `xsx` are not merged)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [key_j2](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L58) | key_j2(state: DState) | The result of a state under C-J2: its terms and 'Σ M_r − Σ M_s'. |
-| [rep_j2](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L63) | rep_j2(n: int, d: int) | A state of the C-J2 result '(n, d)' asserting a pair in both relations (when it has a term). |
-| [cost_j2](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L74) | cost_j2(key: tuple[int, int]) | 'n + \|D\|'. |
-| [explore_j2](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L79) | explore_j2(bound: int, rounds: int) | Results under C-J2 within 'bound' terms and 'rounds' rounds, with their rounds. |
-| [round_count_j2](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L99) | round_count_j2(r: int, bound: int) | Results of round 'r' within 'bound' terms under C-J2, in closed form. |
-| [reduce_j3](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L106) | reduce_j3(state: DState) | Off the diagonal, the pairs asserted in both relations taken out; on it, nothing taken out. |
-| [cost_j3](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L121) | cost_j3(state: DState) | The size of the reduced state: terms, 'Σ \|excess\|' off the diagonal, both multiplicities on it. |
-| [explore_j3](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L126) | explore_j3(bound: int, rounds: int) | Results under C-J3 (changes of the reduced state, C-X′) within 'bound' terms and 'rounds' rounds. |
-| [count_j3](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L146) | count_j3(n: int, degree: int) | Results under C-J3 with 'n' terms by cost minus terms, '0..degree', by orbit counting. |
-| [padding_witness](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/readings.py#L172) | padding_witness(k: int) | Under C-J3 and C-X: a state of the two-term result asserting nothing, and its identification.  Returns the padded state (two terms, 'k' copies of '0r1' and of '0s1'), the reduced result of identifying its two terms (one term, 'ara' and 'asa' 'k' times each), and that result's cost under C-X′. |
+| [key_j2](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L58) | key_j2(state: DState) | The result of a state under C-J2: its terms and 'Σ M_r − Σ M_s'. |
+| [rep_j2](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L63) | rep_j2(n: int, d: int) | A state of the C-J2 result '(n, d)' asserting a pair in both relations (when it has a term). |
+| [cost_j2](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L74) | cost_j2(key: tuple[int, int]) | 'n + \|D\|'. |
+| [explore_j2](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L79) | explore_j2(bound: int, rounds: int) | Results under C-J2 within 'bound' terms and 'rounds' rounds, with their rounds. |
+| [round_count_j2](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L99) | round_count_j2(r: int, bound: int) | Results of round 'r' within 'bound' terms under C-J2, in closed form. |
+| [reduce_j3](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L106) | reduce_j3(state: DState) | Off the diagonal, the pairs asserted in both relations taken out; on it, nothing taken out. |
+| [cost_j3](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L121) | cost_j3(state: DState) | The size of the reduced state: terms, 'Σ \|excess\|' off the diagonal, both multiplicities on it. |
+| [explore_j3](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L126) | explore_j3(bound: int, rounds: int) | Results under C-J3 (changes of the reduced state, C-X′) within 'bound' terms and 'rounds' rounds. |
+| [count_j3](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L146) | count_j3(n: int, degree: int) | Results under C-J3 with 'n' terms by cost minus terms, '0..degree', by orbit counting. |
+| [padding_witness](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/readings.py#L172) | padding_witness(k: int) | Under C-J3 and C-X: a state of the two-term result asserting nothing, and its identification.  Returns the padded state (two terms, 'k' copies of '0r1' and of '0s1'), the reduced result of identifying its two terms (one term, 'ara' and 'asa' 'k' times each), and that result's cost under C-X′. |
 
 ## state
 
-[code/twentysecond/state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py)
+[code/twentysecond/state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py)
 
 ```text
 States, the excess, the plain state and the result (twenty-second seed).
@@ -437,13 +437,13 @@ Chosen here (reading C-R)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [excess](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L60) | excess(state: DState, x: int, y: int) | 'M_r(x, y) − M_s(x, y)': how many more times 'xry' is asserted than 'xsy'. |
-| [common](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L66) | common(state: DState) | At every ordered pair, how many times it is asserted in both relations: 'min(M_r, M_s)'. |
-| [together_count](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L71) | together_count(state: DState) | How many pairs asserted together the state holds (each an 'xry' with its 'xsy'). |
-| [plain](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L76) | plain(state: DState) | The plain state: every pair asserted together taken out, so no pair is asserted in both relations. |
-| [is_plain](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L83) | is_plain(state: DState) | Is no pair asserted in both relations? |
-| [result_of](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L88) | result_of(state: DState) | The result of 'state': the least writing of its plain state (equal exactly for same results). |
-| [same](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L93) | same(s: DState, t: DState) | Are 's' and 't' the same result (rewriting, and pairs asserted together)? |
-| [recorded](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L98) | recorded(state: DState) | What is recorded for the result of 'state': its terms, its assertions in 'r', in 's' (plain state). |
-| [cost](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L104) | cost(state: DState) | 'n + Σ \|excess\|': the terms plus the assertions of the plain state. |
-| [written](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentysecond/state.py#L110) | written(state: DState) | The state written in the seed's notation; the empty state in words. |
+| [excess](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L60) | excess(state: DState, x: int, y: int) | 'M_r(x, y) − M_s(x, y)': how many more times 'xry' is asserted than 'xsy'. |
+| [common](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L66) | common(state: DState) | At every ordered pair, how many times it is asserted in both relations: 'min(M_r, M_s)'. |
+| [together_count](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L71) | together_count(state: DState) | How many pairs asserted together the state holds (each an 'xry' with its 'xsy'). |
+| [plain](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L76) | plain(state: DState) | The plain state: every pair asserted together taken out, so no pair is asserted in both relations. |
+| [is_plain](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L83) | is_plain(state: DState) | Is no pair asserted in both relations? |
+| [result_of](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L88) | result_of(state: DState) | The result of 'state': the least writing of its plain state (equal exactly for same results). |
+| [same](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L93) | same(s: DState, t: DState) | Are 's' and 't' the same result (rewriting, and pairs asserted together)? |
+| [recorded](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L98) | recorded(state: DState) | What is recorded for the result of 'state': its terms, its assertions in 'r', in 's' (plain state). |
+| [cost](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L104) | cost(state: DState) | 'n + Σ \|excess\|': the terms plus the assertions of the plain state. |
+| [written](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentysecond/state.py#L110) | written(state: DState) | The state written in the seed's notation; the empty state in words. |

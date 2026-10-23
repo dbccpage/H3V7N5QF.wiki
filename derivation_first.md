@@ -1,6 +1,6 @@
 # Derivation 1: first
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows from `arb`, no `xrx`, and four kinds of change**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | none; first seed |
-| Input seed | [prompt/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/seed_prompt.md) |
-| Task | [prompt/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/prompt.md) |
-| Findings paper | [paper/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/paper.md) |
-| Claim ledger | [paper/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/claim_ledger.md) |
-| Change history | [paper/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/change_log.md) |
+| Input seed | [prompt/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/seed_prompt.md) |
+| Task | [prompt/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/prompt.md) |
+| Findings paper | [paper/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/paper.md) |
+| Claim ledger | [paper/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/claim_ledger.md) |
+| Change history | [paper/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/change_log.md) |
 | Python package | `xry`; 11 tracked files |
 | Lean package / library | `lean4` / `H3V7N5QF`; 7 tracked Lean files |
 | Test files / named definitions | 14 / 116; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. `a` and `b` are two terms (derived). Whether `bra` is asserted is
 >    independent of what is given (derived: two legal models). On the given terms
@@ -79,86 +79,86 @@ Python package dependencies found in imports: none on other local derivation pac
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/__init__.py) | xry: terms, assertions 'xry', changes, obstructions, and their exploration. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/__main__.py) | 'python -m xry': regenerate the computed files of 'evidence/'.; Names: run_ok, shared_ok, main |
-| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/changes.py) | Changes, obstructions, and the ways an obstructed change can be answered.; Names: Kind, Change, changes, identification_map, perform, obstruction, AnswerKind, Answer, answers, one_term_builds, is_build_of |
-| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/cost.py) | The fewest changes that reach a result, in closed form.; Names: given_size, destroyed, cost_anchored, has_two_way, cost_free, cost_free_by_placement, cost |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/evidence.py) | Writes 'evidence/': every file is a pure function of the code, so it is regenerable.; Names: Plan, alternative, states_on_given_terms, attempt_record, write_given, result_rows, added_rows, frontier_rows, write_run, write_log, write_counts, check_free_cost, compare_evidence, write_manifest, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/explore.py) | Attempting every change on every alternative, round by round.; Names: order, Attempt, Exit, Exploration, attempt, explore, AnswerCheck, check_answers, rigid |
-| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/follows.py) | Statements about a state, and witnesses that they do not follow.; Names: bra_asserted, arb_asserted, names_apart, both_ways_always, both_ways_never, passes_on, any_two_related, every_term_first, every_term_mentioned, exactly_two_terms, something_asserted, at_least_one_term, no_xrx, Verdict, verdict, verdicts |
-| [gate.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/gate.py) | 'python -m xry.gate coverage.json': line and branch coverage, and evidence fully covered.; Names: rates, uncovered_evidence, main |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/leanreport.py) | 'python -m xry.leanreport': build 'lean4/' and record what its theorems rest on.; Names: run, nonstandard, forbidden, report, main |
-| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/orbits.py) | Counting legal states up to sameness without listing them.; Names: partitions, class_size, pair_cycles, expand, count_free, count_one_way, count_named, count_states, layer_counts |
-| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/xry/state.py) | States and sameness.; Names: Sameness, letter, State, rewrite, canonical, same, given, added |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/__init__.py) | xry: terms, assertions 'xry', changes, obstructions, and their exploration. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/__main__.py) | 'python -m xry': regenerate the computed files of 'evidence/'.; Names: run_ok, shared_ok, main |
+| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/changes.py) | Changes, obstructions, and the ways an obstructed change can be answered.; Names: Kind, Change, changes, identification_map, perform, obstruction, AnswerKind, Answer, answers, one_term_builds, is_build_of |
+| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/cost.py) | The fewest changes that reach a result, in closed form.; Names: given_size, destroyed, cost_anchored, has_two_way, cost_free, cost_free_by_placement, cost |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/evidence.py) | Writes 'evidence/': every file is a pure function of the code, so it is regenerable.; Names: Plan, alternative, states_on_given_terms, attempt_record, write_given, result_rows, added_rows, frontier_rows, write_run, write_log, write_counts, check_free_cost, compare_evidence, write_manifest, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/explore.py) | Attempting every change on every alternative, round by round.; Names: order, Attempt, Exit, Exploration, attempt, explore, AnswerCheck, check_answers, rigid |
+| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/follows.py) | Statements about a state, and witnesses that they do not follow.; Names: bra_asserted, arb_asserted, names_apart, both_ways_always, both_ways_never, passes_on, any_two_related, every_term_first, every_term_mentioned, exactly_two_terms, something_asserted, at_least_one_term, no_xrx, Verdict, verdict, verdicts |
+| [gate.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/gate.py) | 'python -m xry.gate coverage.json': line and branch coverage, and evidence fully covered.; Names: rates, uncovered_evidence, main |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/leanreport.py) | 'python -m xry.leanreport': build 'lean4/' and record what its theorems rest on.; Names: run, nonstandard, forbidden, report, main |
+| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/orbits.py) | Counting legal states up to sameness without listing them.; Names: partitions, class_size, pair_cycles, expand, count_free, count_one_way, count_named, count_states, layer_counts |
+| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/xry/state.py) | States and sameness.; Names: Sameness, letter, State, rewrite, canonical, same, given, added |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/generate.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/generate.py)
-- [code/lean_report.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report.py)
+- [code/generate.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/generate.py)
+- [code/lean_report.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report.py)
 - The package also provides `python -m xry`; see its `__main__.py`.
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/MANIFEST.sha256)
-- [added_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/added_anchored_with_bra.csv)
-- [added_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/added_anchored_without_bra.csv)
-- [added_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/added_free_with_bra.csv)
-- [added_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/added_free_without_bra.csv)
-- [attempts_bound3_anchored_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/attempts_bound3_anchored_with_bra.jsonl)
-- [attempts_bound3_anchored_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/attempts_bound3_anchored_without_bra.jsonl)
-- [attempts_bound3_free_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/attempts_bound3_free_with_bra.jsonl)
-- [attempts_bound3_free_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/attempts_bound3_free_without_bra.jsonl)
-- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/counts.csv)
-- [follows_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/follows_anchored_with_bra.csv)
-- [follows_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/follows_anchored_without_bra.csv)
-- [follows_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/follows_free_with_bra.csv)
-- [follows_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/follows_free_without_bra.csv)
-- [frontier_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/frontier_anchored_with_bra.csv)
-- [frontier_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/frontier_anchored_without_bra.csv)
-- [frontier_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/frontier_free_with_bra.csv)
-- [frontier_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/frontier_free_without_bra.csv)
-- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/given.json)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/lean_axioms.txt)
-- [results_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/results_anchored_with_bra.csv)
-- [results_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/results_anchored_without_bra.csv)
-- [results_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/results_free_with_bra.csv)
-- [results_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/results_free_without_bra.csv)
-- [rounds_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/rounds_anchored_with_bra.csv)
-- [rounds_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/rounds_anchored_without_bra.csv)
-- [rounds_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/rounds_free_with_bra.csv)
-- [rounds_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/rounds_free_without_bra.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/summary.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/MANIFEST.sha256)
+- [added_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/added_anchored_with_bra.csv)
+- [added_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/added_anchored_without_bra.csv)
+- [added_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/added_free_with_bra.csv)
+- [added_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/added_free_without_bra.csv)
+- [attempts_bound3_anchored_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/attempts_bound3_anchored_with_bra.jsonl)
+- [attempts_bound3_anchored_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/attempts_bound3_anchored_without_bra.jsonl)
+- [attempts_bound3_free_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/attempts_bound3_free_with_bra.jsonl)
+- [attempts_bound3_free_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/attempts_bound3_free_without_bra.jsonl)
+- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/counts.csv)
+- [follows_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/follows_anchored_with_bra.csv)
+- [follows_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/follows_anchored_without_bra.csv)
+- [follows_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/follows_free_with_bra.csv)
+- [follows_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/follows_free_without_bra.csv)
+- [frontier_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/frontier_anchored_with_bra.csv)
+- [frontier_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/frontier_anchored_without_bra.csv)
+- [frontier_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/frontier_free_with_bra.csv)
+- [frontier_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/frontier_free_without_bra.csv)
+- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/given.json)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/lean_axioms.txt)
+- [results_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/results_anchored_with_bra.csv)
+- [results_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/results_anchored_without_bra.csv)
+- [results_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/results_free_with_bra.csv)
+- [results_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/results_free_without_bra.csv)
+- [rounds_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/rounds_anchored_with_bra.csv)
+- [rounds_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/rounds_anchored_without_bra.csv)
+- [rounds_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/rounds_free_with_bra.csv)
+- [rounds_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/rounds_free_without_bra.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/summary.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/H3V7N5QF.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/H3V7N5QF.lean)
-- [lean4/H3V7N5QF/Answers.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/H3V7N5QF/Answers.lean)
-- [lean4/H3V7N5QF/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/H3V7N5QF/Axioms.lean)
-- [lean4/H3V7N5QF/Basic.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/H3V7N5QF/Basic.lean)
-- [lean4/H3V7N5QF/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/H3V7N5QF/Cost.lean)
-- [lean4/H3V7N5QF/Finite.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/H3V7N5QF/Finite.lean)
-- [lean4/H3V7N5QF/Paths.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/H3V7N5QF/Paths.lean)
+- [lean4/H3V7N5QF.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/H3V7N5QF.lean)
+- [lean4/H3V7N5QF/Answers.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/H3V7N5QF/Answers.lean)
+- [lean4/H3V7N5QF/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/H3V7N5QF/Axioms.lean)
+- [lean4/H3V7N5QF/Basic.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/H3V7N5QF/Basic.lean)
+- [lean4/H3V7N5QF/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/H3V7N5QF/Cost.lean)
+- [lean4/H3V7N5QF/Finite.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/H3V7N5QF/Finite.lean)
+- [lean4/H3V7N5QF/Paths.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/H3V7N5QF/Paths.lean)
 
 ## Test source files
 
-- [tests/test_axiom_citations.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_axiom_citations.py): 3 statically named test definitions.
-- [tests/test_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_changes.py): 12 statically named test definitions.
-- [tests/test_cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_cost.py): 5 statically named test definitions.
-- [tests/test_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_evidence.py): 14 statically named test definitions.
-- [tests/test_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_explore.py): 11 statically named test definitions.
-- [tests/test_follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_follows.py): 5 statically named test definitions.
-- [tests/test_gate.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_gate.py): 8 statically named test definitions.
-- [tests/test_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_launchers.py): 1 statically named test definitions.
-- [tests/test_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_leanreport.py): 7 statically named test definitions.
-- [tests/test_mutation_bite.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_mutation_bite.py): 6 statically named test definitions.
-- [tests/test_oewas_gates.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_oewas_gates.py): 10 statically named test definitions.
-- [tests/test_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_orbits.py): 6 statically named test definitions.
-- [tests/test_prose_watchlist.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_prose_watchlist.py): 18 statically named test definitions.
-- [tests/test_state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_state.py): 10 statically named test definitions.
+- [tests/test_axiom_citations.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_axiom_citations.py): 3 statically named test definitions.
+- [tests/test_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_changes.py): 12 statically named test definitions.
+- [tests/test_cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_cost.py): 5 statically named test definitions.
+- [tests/test_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_evidence.py): 14 statically named test definitions.
+- [tests/test_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_explore.py): 11 statically named test definitions.
+- [tests/test_follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_follows.py): 5 statically named test definitions.
+- [tests/test_gate.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_gate.py): 8 statically named test definitions.
+- [tests/test_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_launchers.py): 1 statically named test definitions.
+- [tests/test_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_leanreport.py): 7 statically named test definitions.
+- [tests/test_mutation_bite.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_mutation_bite.py): 6 statically named test definitions.
+- [tests/test_oewas_gates.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_oewas_gates.py): 10 statically named test definitions.
+- [tests/test_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_orbits.py): 6 statically named test definitions.
+- [tests/test_prose_watchlist.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_prose_watchlist.py): 18 statically named test definitions.
+- [tests/test_state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_state.py): 10 statically named test definitions.
 
 ## Further source navigation
 

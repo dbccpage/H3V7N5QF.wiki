@@ -1,12 +1,12 @@
 # Python package reference: twentyfifth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 This page inventories syntax-level definitions and source documentation. It does not promise a stable external API or identify Python with Lean. Imported/re-exported names may be defined in a parent package; follow those links and the derivation's re-check column.
 
 ## __init__
 
-[code/twentyfifth/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/__init__.py)
+[code/twentyfifth/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/__init__.py)
 
 ```text
 The twenty-fifth derivation: the twenty-third seed with filling three terms made a change.
@@ -28,7 +28,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## __main__
 
-[code/twentyfifth/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/__main__.py)
+[code/twentyfifth/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/__main__.py)
 
 ```text
 `python -m twentyfifth`: write `evidence/twentyfifth/`, or check that it regenerates.
@@ -39,11 +39,11 @@ result with `--out`, byte for byte, in both directions.
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/__main__.py#L17) | main(argv: Sequence[str] \| None=None, plan: Plan \| None=None) | See implementation. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/__main__.py#L17) | main(argv: Sequence[str] \| None=None, plan: Plan \| None=None) | See implementation. |
 
 ## cost
 
-[code/twentyfifth/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/cost.py)
+[code/twentyfifth/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/cost.py)
 
 ```text
 The fewest changes to a result, and what is recorded for it.
@@ -72,12 +72,12 @@ Chosen here (reading C-R)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [cost](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/cost.py#L36) | cost(fs: FState) | The fewest changes from the empty state to the result of 'fs'. |
-| [record](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/cost.py#L41) | record(fs: FState) | What the result of 'fs' adds to what is given: terms, assertions in 'r', in 's' (the twenty-third's). |
+| [cost](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/cost.py#L36) | cost(fs: FState) | The fewest changes from the empty state to the result of 'fs'. |
+| [record](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/cost.py#L41) | record(fs: FState) | What the result of 'fs' adds to what is given: terms, assertions in 'r', in 's' (the twenty-third's). |
 
 ## embed
 
-[code/twentyfifth/embed.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py)
+[code/twentyfifth/embed.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py)
 
 ```text
 The twenty-third mapped in, the map back, and what forgetting the filled triples loses.
@@ -102,17 +102,17 @@ Derived (paper, D10; `lean4_core/Twentyfifth/Map.lean`, `Rename.lean`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [read_back](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py#L43) | read_back(fs: FState) | The map back: the twenty-third result of a result with nothing filled; 'None' ("none") otherwise. |
-| [read_back_of_mark](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py#L50) | read_back_of_mark(mark: Mark) | The map back read from a result's mark: its excess table when nothing is filled. |
-| [smallest_none](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py#L56) | smallest_none(grouped: Grouped) | The first result, in round then fixed order, that the map back answers "none" on. |
-| [EmbedReport](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py#L65) | twentythird_results, results_with_nothing_filled, missing_here, extra_here, rounds_differing, returned_the_original; methods: | The twenty-third's results against the results here with nothing filled. |
-| [compare_twentythird](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py#L76) | compare_twentythird(grouped: Grouped, grouped23: Grouped23) | The twenty-third's exploration at the same bound, mapped in, against the results with nothing filled. |
-| [seventh_pairs_merged](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py#L95) | seventh_pairs_merged() | The seventh's pair and the first seed's pair, embedded with nothing filled: one result each? |
-| [forget_fibres](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/embed.py#L105) | forget_fibres(grouped: Grouped) | For every twenty-third result reached, how many results here forget their filled triples onto it. |
+| [read_back](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py#L43) | read_back(fs: FState) | The map back: the twenty-third result of a result with nothing filled; 'None' ("none") otherwise. |
+| [read_back_of_mark](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py#L50) | read_back_of_mark(mark: Mark) | The map back read from a result's mark: its excess table when nothing is filled. |
+| [smallest_none](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py#L56) | smallest_none(grouped: Grouped) | The first result, in round then fixed order, that the map back answers "none" on. |
+| [EmbedReport](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py#L65) | twentythird_results, results_with_nothing_filled, missing_here, extra_here, rounds_differing, returned_the_original; methods: | The twenty-third's results against the results here with nothing filled. |
+| [compare_twentythird](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py#L76) | compare_twentythird(grouped: Grouped, grouped23: Grouped23) | The twenty-third's exploration at the same bound, mapped in, against the results with nothing filled. |
+| [seventh_pairs_merged](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py#L95) | seventh_pairs_merged() | The seventh's pair and the first seed's pair, embedded with nothing filled: one result each? |
+| [forget_fibres](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/embed.py#L105) | forget_fibres(grouped: Grouped) | For every twenty-third result reached, how many results here forget their filled triples onto it. |
 
 ## evidence
 
-[code/twentyfifth/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py)
+[code/twentyfifth/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py)
 
 ```text
 Writes `evidence/twentyfifth/`: every file is a pure function of the code, so it is regenerable.
@@ -138,33 +138,33 @@ Cited from the twenty-third derivation and re-checked (computed again)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L93) | bound, rounds, deep_bound, deep_rounds, two_term_rounds, log_bound, log_rounds, reach_bound, reach_rounds, readings_bound, readings_rounds, decide_terms, search_terms, unseen_terms, unseen_full_upto, keeping_terms, count_runs; methods: runs | The declared bounds of one evidence run.  Three explorations ('runs': terms and rounds); a full attempt log at ('log_bound', 'log_rounds'); reachability among the results of ('reach_bound', 'reach_rounds'); the unchosen readings at ('readings_bound', 'readings_rounds'); the sets of triples that decide, up to rewriting, with at most 'decide_terms' terms, searched over small excess tables with at most 'search_terms'; the sets of terms keeping a result from nothing found by reading every set of terms with at most 'keeping_terms'. |
-| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L128) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
-| [FillingCheck](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L134) | round_not_cost, plain_mismatch, count_mismatch, two_term_mismatch, record_mismatch, told_mismatch, blind_mismatch, keeping_mismatch, whether_mismatch, decide_mismatch, change_mismatch, embed_mismatch, read_back_mismatch, reach_mismatch, exchange_mismatch, readings_mismatch; methods: clean, as_dict | Every disagreement found by the differential checks; all lists empty on correct code. |
-| [mark_text](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L163) | mark_text(mark: Mark) | A result's mark, written: its terms, its normal excess table, its filled triples. |
-| [psi](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L173) | psi(fs: FState) | The twenty-second's cost of the assertions ('phi') plus the filled triples. |
-| [nothing_mark](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L178) | nothing_mark(fs: FState) | The mark of the result asserting nothing on 'fs''s terms with its filled triples. |
-| [check_results](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L187) | check_results(grouped: Grouped, check: FillingCheck, keeping_terms: int) | Every result: its round against its cost; its balance record on every state of it; told against the two records compared; blind against its description and against filling every triple; its least keeping sets by sums and by reading every set of terms; the exchange.  Returns counts of why results are not told. |
-| [check_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L224) | check_counts(grouped: Grouped, check: FillingCheck) | The explored results by terms, assertions and filled triples against the independent count; the results with at most two terms against the twenty-third's closed form. |
-| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L248) | check_changes(grouped: Grouped, check: FillingCheck) | Every change of every explored state: the round of a state is 'phi' plus its filled triples; a filling raises the cost of the result by exactly one; a change from a state asserting the fewest raises it by at most one; no change returns a state to its own result.  Returns how each kind moves the cost. |
-| [check_embed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L269) | check_embed(grouped: Grouped, check: FillingCheck) | The twenty-third's exploration at the same bound, mapped in with nothing filled, against the results here with nothing filled; the seventh's and the first's pairs stay merged; forgetting the filled triples. |
-| [check_read_back](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L290) | check_read_back(grouped: Grouped, check: FillingCheck) | The map back from a result's state against the map back from its mark; the first result answered "none". |
-| [check_reach](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L308) | check_reach(grouped: Grouped, check: FillingCheck) | The reachability criterion against a search along the changes, on every ordered pair of results. |
-| [check_decide](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L369) | check_decide(plan: Plan, check: FillingCheck) | The sets of three terms, up to rewriting, with at most 'decide_terms' terms: the rank condition against a witness (verified) and, up to 'search_terms' terms, against a search over small excess tables. |
-| [unseen_rows](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L405) | unseen_rows(plan: Plan) | For every set of filled triples (each way round) up to rewriting with at most 'unseen_terms' terms: how many independent directions of the results it never tells (the excess tables modulo raising, less the rank of its sums around). |
-| [check_readings](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L440) | check_readings(plan: Plan, check: FillingCheck) | Every reading at the small bound: its rounds against its cost formula; C-I2 and fillings last against the chosen reading; the chosen reading against the main exploration; C-F2 against the twenty-third; C-I3's cost and reachability failures. |
-| [audit](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L484) | audit(bound: int=3, rounds: int=6, small: Plan \| None=None) | Every differential check at small bounds, writing nothing: the mutation gate's assay. |
-| [check_whether](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L503) | check_whether(grouped: Grouped, check: FillingCheck) | The twenty-third's question, on the results with nothing filled: the record shows whether a result is the one asserting nothing (no assertion recorded exactly then); which records are shared by results kept by sets of terms of different sizes. |
-| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L536) | write_given(out: Path) | 'given.json': the empty beginning, and the witnesses the paper cites. |
-| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L627) | write_run(out: Path, bound: int, rounds: int, plan: Plan, check: FillingCheck) | All files of one exploration; returns its summary and fills 'check'. |
-| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L767) | write_reach(out: Path, plan: Plan, check: FillingCheck) | 'reach_{tag}.csv': what each result reaches, by the criterion and by search. |
-| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L779) | write_log(out: Path, plan: Plan) | The full attempt log of a small exploration: each outcome state and its result. |
-| [write_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L799) | write_counts(out: Path, plan: Plan) | 'counts.csv': results by terms, assertions and filled triples, by the independent count. |
-| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/evidence.py#L812) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
+| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L93) | bound, rounds, deep_bound, deep_rounds, two_term_rounds, log_bound, log_rounds, reach_bound, reach_rounds, readings_bound, readings_rounds, decide_terms, search_terms, unseen_terms, unseen_full_upto, keeping_terms, count_runs; methods: runs | The declared bounds of one evidence run.  Three explorations ('runs': terms and rounds); a full attempt log at ('log_bound', 'log_rounds'); reachability among the results of ('reach_bound', 'reach_rounds'); the unchosen readings at ('readings_bound', 'readings_rounds'); the sets of triples that decide, up to rewriting, with at most 'decide_terms' terms, searched over small excess tables with at most 'search_terms'; the sets of terms keeping a result from nothing found by reading every set of terms with at most 'keeping_terms'. |
+| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L128) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
+| [FillingCheck](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L134) | round_not_cost, plain_mismatch, count_mismatch, two_term_mismatch, record_mismatch, told_mismatch, blind_mismatch, keeping_mismatch, whether_mismatch, decide_mismatch, change_mismatch, embed_mismatch, read_back_mismatch, reach_mismatch, exchange_mismatch, readings_mismatch; methods: clean, as_dict | Every disagreement found by the differential checks; all lists empty on correct code. |
+| [mark_text](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L163) | mark_text(mark: Mark) | A result's mark, written: its terms, its normal excess table, its filled triples. |
+| [psi](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L173) | psi(fs: FState) | The twenty-second's cost of the assertions ('phi') plus the filled triples. |
+| [nothing_mark](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L178) | nothing_mark(fs: FState) | The mark of the result asserting nothing on 'fs''s terms with its filled triples. |
+| [check_results](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L187) | check_results(grouped: Grouped, check: FillingCheck, keeping_terms: int) | Every result: its round against its cost; its balance record on every state of it; told against the two records compared; blind against its description and against filling every triple; its least keeping sets by sums and by reading every set of terms; the exchange.  Returns counts of why results are not told. |
+| [check_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L224) | check_counts(grouped: Grouped, check: FillingCheck) | The explored results by terms, assertions and filled triples against the independent count; the results with at most two terms against the twenty-third's closed form. |
+| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L248) | check_changes(grouped: Grouped, check: FillingCheck) | Every change of every explored state: the round of a state is 'phi' plus its filled triples; a filling raises the cost of the result by exactly one; a change from a state asserting the fewest raises it by at most one; no change returns a state to its own result.  Returns how each kind moves the cost. |
+| [check_embed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L269) | check_embed(grouped: Grouped, check: FillingCheck) | The twenty-third's exploration at the same bound, mapped in with nothing filled, against the results here with nothing filled; the seventh's and the first's pairs stay merged; forgetting the filled triples. |
+| [check_read_back](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L290) | check_read_back(grouped: Grouped, check: FillingCheck) | The map back from a result's state against the map back from its mark; the first result answered "none". |
+| [check_reach](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L308) | check_reach(grouped: Grouped, check: FillingCheck) | The reachability criterion against a search along the changes, on every ordered pair of results. |
+| [check_decide](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L369) | check_decide(plan: Plan, check: FillingCheck) | The sets of three terms, up to rewriting, with at most 'decide_terms' terms: the rank condition against a witness (verified) and, up to 'search_terms' terms, against a search over small excess tables. |
+| [unseen_rows](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L405) | unseen_rows(plan: Plan) | For every set of filled triples (each way round) up to rewriting with at most 'unseen_terms' terms: how many independent directions of the results it never tells (the excess tables modulo raising, less the rank of its sums around). |
+| [check_readings](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L440) | check_readings(plan: Plan, check: FillingCheck) | Every reading at the small bound: its rounds against its cost formula; C-I2 and fillings last against the chosen reading; the chosen reading against the main exploration; C-F2 against the twenty-third; C-I3's cost and reachability failures. |
+| [audit](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L484) | audit(bound: int=3, rounds: int=6, small: Plan \| None=None) | Every differential check at small bounds, writing nothing: the mutation gate's assay. |
+| [check_whether](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L503) | check_whether(grouped: Grouped, check: FillingCheck) | The twenty-third's question, on the results with nothing filled: the record shows whether a result is the one asserting nothing (no assertion recorded exactly then); which records are shared by results kept by sets of terms of different sizes. |
+| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L536) | write_given(out: Path) | 'given.json': the empty beginning, and the witnesses the paper cites. |
+| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L627) | write_run(out: Path, bound: int, rounds: int, plan: Plan, check: FillingCheck) | All files of one exploration; returns its summary and fills 'check'. |
+| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L767) | write_reach(out: Path, plan: Plan, check: FillingCheck) | 'reach_{tag}.csv': what each result reaches, by the criterion and by search. |
+| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L779) | write_log(out: Path, plan: Plan) | The full attempt log of a small exploration: each outcome state and its result. |
+| [write_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L799) | write_counts(out: Path, plan: Plan) | 'counts.csv': results by terms, assertions and filled triples, by the independent count. |
+| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/evidence.py#L812) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
 
 ## explore
 
-[code/twentyfifth/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py)
+[code/twentyfifth/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py)
 
 ```text
 Changes performed on states, the results formed afterwards (the twenty-third's reading C-E, with fillings).
@@ -196,19 +196,19 @@ Derived (paper, D5 and K2)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [order](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L48) | order(fs: FState) | A fixed order on states, for reproducible output. |
-| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L54) | state, change, raw, outcome, beyond; methods: | One attempted change: the state, the change, the state it reaches, and that state as explored. |
-| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L65) | bound, rounds, depth, new_per_round, frontier, log; methods: | Everything recorded by 'explore_states'. |
-| [explore_states](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L76) | explore_states(bound: int, rounds: int, keep_log: bool=False) | The states reached from the empty state, round by round, within 'bound' terms and 'rounds' rounds. |
-| [Grouped](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L110) | states, round_of, members; methods: fewest_members, representative, ordered_marks, bound, rounds | The exploration of states, and the results formed from it. |
-| [group](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L141) | group(states: Exploration) | Form the results from the states an exploration reached. |
-| [explore](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L151) | explore(bound: int, rounds: int, keep_log: bool=False) | The exploration of states from the empty state, then the results formed. |
-| [performed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L156) | performed(expl: Exploration) | Every change within the bound of every state whose changes were attempted: the state, the change, the outcome, and the outcome as explored (plain, least writing). |
-| [shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/explore.py#L170) | shortest_sequences(grouped: Grouped) | Shortest sequences of changes to each result: counted along additions and fillings that raise the round by one, on the explored states, then added over the result's states asserting the fewest. |
+| [order](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L48) | order(fs: FState) | A fixed order on states, for reproducible output. |
+| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L54) | state, change, raw, outcome, beyond; methods: | One attempted change: the state, the change, the state it reaches, and that state as explored. |
+| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L65) | bound, rounds, depth, new_per_round, frontier, log; methods: | Everything recorded by 'explore_states'. |
+| [explore_states](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L76) | explore_states(bound: int, rounds: int, keep_log: bool=False) | The states reached from the empty state, round by round, within 'bound' terms and 'rounds' rounds. |
+| [Grouped](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L110) | states, round_of, members; methods: fewest_members, representative, ordered_marks, bound, rounds | The exploration of states, and the results formed from it. |
+| [group](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L141) | group(states: Exploration) | Form the results from the states an exploration reached. |
+| [explore](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L151) | explore(bound: int, rounds: int, keep_log: bool=False) | The exploration of states from the empty state, then the results formed. |
+| [performed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L156) | performed(expl: Exploration) | Every change within the bound of every state whose changes were attempted: the state, the change, the outcome, and the outcome as explored (plain, least writing). |
+| [shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/explore.py#L170) | shortest_sequences(grouped: Grouped) | Shortest sequences of changes to each result: counted along additions and fillings that raise the round by one, on the explored states, then added over the result's states asserting the fewest. |
 
 ## follows
 
-[code/twentyfifth/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py)
+[code/twentyfifth/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py)
 
 ```text
 What does not follow: the earlier statements and this seed's, read on the states of a result.
@@ -230,18 +230,18 @@ Defined here
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [some_triple_filled](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L35) | some_triple_filled(fs: FState) | Some three terms are filled. |
-| [every_filled_triple_balances](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L40) | every_filled_triple_balances(fs: FState) | Every filled triple balances: filled triples that do not balance do not tell the result from nothing. |
-| [no_filling_tells_it](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L45) | no_filling_tells_it(fs: FState) | Every sum around three different terms is zero both ways round: no filling could tell the result. |
-| [unchanged_by_exchange_with_fillings](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L50) | unchanged_by_exchange_with_fillings(fs: FState) | Exchanging the two relations, the filled triples kept, gives the same result. |
-| [Verdict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L65) | statement, wording, holds_at, fails_at, depends_at, results_where_it_depends; methods: in_every_result, independent | Where a statement first holds, fails, and depends on the state, among the explored results. |
-| [verdict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L86) | verdict(grouped: Grouped, statement: Callable[[FState], bool], name: str, wording: str) | Read 'statement' on every state asserting the fewest of every explored result. |
-| [on_state](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L104) | on_state(statement: Callable[[DState], bool]) | A statement about the assertions, read on a state with filled triples. |
-| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/follows.py#L113) | verdicts(grouped: Grouped) | Verdicts for every statement tested: the earlier ones on the assertions, then this seed's. |
+| [some_triple_filled](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L35) | some_triple_filled(fs: FState) | Some three terms are filled. |
+| [every_filled_triple_balances](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L40) | every_filled_triple_balances(fs: FState) | Every filled triple balances: filled triples that do not balance do not tell the result from nothing. |
+| [no_filling_tells_it](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L45) | no_filling_tells_it(fs: FState) | Every sum around three different terms is zero both ways round: no filling could tell the result. |
+| [unchanged_by_exchange_with_fillings](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L50) | unchanged_by_exchange_with_fillings(fs: FState) | Exchanging the two relations, the filled triples kept, gives the same result. |
+| [Verdict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L65) | statement, wording, holds_at, fails_at, depends_at, results_where_it_depends; methods: in_every_result, independent | Where a statement first holds, fails, and depends on the state, among the explored results. |
+| [verdict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L86) | verdict(grouped: Grouped, statement: Callable[[FState], bool], name: str, wording: str) | Read 'statement' on every state asserting the fewest of every explored result. |
+| [on_state](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L104) | on_state(statement: Callable[[DState], bool]) | A statement about the assertions, read on a state with filled triples. |
+| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/follows.py#L113) | verdicts(grouped: Grouped) | Verdicts for every statement tested: the earlier ones on the assertions, then this seed's. |
 
 ## leanreport
 
-[code/twentyfifth/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/leanreport.py)
+[code/twentyfifth/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/leanreport.py)
 
 ```text
 Build `lean4_core/` (library `Twentyfifth`) and record the axioms of every theorem it proves.
@@ -263,12 +263,12 @@ re-checked (no change)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [report](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/leanreport.py#L33) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build, the scan or the axioms fail. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/leanreport.py#L59) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
+| [report](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/leanreport.py#L33) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build, the scan or the axioms fail. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/leanreport.py#L59) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
 
 ## orbits
 
-[code/twentyfifth/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/orbits.py)
+[code/twentyfifth/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/orbits.py)
 
 ```text
 Counting the results of the twenty-fifth seed without the exploration.
@@ -295,14 +295,14 @@ and re-checked (computed again)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [classes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/orbits.py#L37) | classes(n: int, weight: int) | The twenty-third results with 'n' terms and fewest at most 'weight': mark, fewest, a table of that weight. |
-| [stabilizer](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/orbits.py#L48) | stabilizer(n: int, table: Table) | The rewritings of the terms that keep the twenty-third result of 'table'. |
-| [fill_orbits](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/orbits.py#L54) | fill_orbits(n: int, group: list[tuple[int, ...]], most: int) | Orbits of the sets of 'f' filled triples, 'f = 0 … most', under the rewritings 'group'. |
-| [counts_within](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/orbits.py#L81) | counts_within(bound: int, rounds: int) | The results within 'bound' terms and 'rounds' rounds, by "terms/assertions/filled" (non-zero only). |
+| [classes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/orbits.py#L37) | classes(n: int, weight: int) | The twenty-third results with 'n' terms and fewest at most 'weight': mark, fewest, a table of that weight. |
+| [stabilizer](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/orbits.py#L48) | stabilizer(n: int, table: Table) | The rewritings of the terms that keep the twenty-third result of 'table'. |
+| [fill_orbits](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/orbits.py#L54) | fill_orbits(n: int, group: list[tuple[int, ...]], most: int) | Orbits of the sets of 'f' filled triples, 'f = 0 … most', under the rewritings 'group'. |
+| [counts_within](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/orbits.py#L81) | counts_within(bound: int, rounds: int) | The results within 'bound' terms and 'rounds' rounds, by "terms/assertions/filled" (non-zero only). |
 
 ## reach
 
-[code/twentyfifth/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/reach.py)
+[code/twentyfifth/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/reach.py)
 
 ```text
 Reachability between results under the twenty-fifth seed.
@@ -325,13 +325,13 @@ Chosen here
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/reach.py#L27) | reachable(s: FState, t: FState) | Does the result of 's' reach the result of 't'?  Exactly when 't' has a term or 's' is empty. |
-| [search_graph](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/reach.py#L32) | search_graph(grouped: Grouped) | The explored states one change away from each explored state (every change performed, the last round's included). |
-| [reached_by_search](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/reach.py#L50) | reached_by_search(grouped: Grouped, graph: dict[FState, tuple[FState, ...]], mark: Mark) | The results reached from any state of the result 'mark', along the explored states, itself included. |
+| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/reach.py#L27) | reachable(s: FState, t: FState) | Does the result of 's' reach the result of 't'?  Exactly when 't' has a term or 's' is empty. |
+| [search_graph](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/reach.py#L32) | search_graph(grouped: Grouped) | The explored states one change away from each explored state (every change performed, the last round's included). |
+| [reached_by_search](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/reach.py#L50) | reached_by_search(grouped: Grouped, graph: dict[FState, tuple[FState, ...]], mark: Mark) | The results reached from any state of the result 'mark', along the explored states, itself included. |
 
 ## readings
 
-[code/twentyfifth/readings.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/readings.py)
+[code/twentyfifth/readings.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/readings.py)
 
 ```text
 The unchosen readings of filling and balance, explored at a small bound.
@@ -366,15 +366,15 @@ Derived (paper, D14)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [Reading](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/readings.py#L62) | name, way_round, along, counted, identify, fills_last, fill_changes_state; methods: | One reading of filling and balance. |
-| [balances_under](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/readings.py#L111) | balances_under(reading: Reading, state: DState, t: Trip) | Does the filled triple 't' balance under the reading? |
-| [ReadingRun](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/readings.py#L204) | reading, bound, rounds, depth, round_of, first; methods: cost, per_round, told | One reading explored: the states reached, the results formed, their rounds and first states. |
-| [explore_reading](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/readings.py#L229) | explore_reading(reading: Reading, bound: int, rounds: int) | The states reached from the empty state under the reading, and the results formed afterwards. |
-| [i3_reach_failures](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/readings.py#L256) | i3_reach_failures(run: ReadingRun) | Under C-I3, from every result with a filled triple: how many such results reach a result with none (along the explored states), and how many there are. |
+| [Reading](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/readings.py#L62) | name, way_round, along, counted, identify, fills_last, fill_changes_state; methods: | One reading of filling and balance. |
+| [balances_under](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/readings.py#L111) | balances_under(reading: Reading, state: DState, t: Trip) | Does the filled triple 't' balance under the reading? |
+| [ReadingRun](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/readings.py#L204) | reading, bound, rounds, depth, round_of, first; methods: cost, per_round, told | One reading explored: the states reached, the results formed, their rounds and first states. |
+| [explore_reading](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/readings.py#L229) | explore_reading(reading: Reading, bound: int, rounds: int) | The states reached from the empty state under the reading, and the results formed afterwards. |
+| [i3_reach_failures](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/readings.py#L256) | i3_reach_failures(run: ReadingRun) | Under C-I3, from every result with a filled triple: how many such results reach a result with none (along the explored states), and how many there are. |
 
 ## state
 
-[code/twentyfifth/state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py)
+[code/twentyfifth/state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py)
 
 ```text
 Filled triples, the states that carry them, the five kinds of change, and the balance record.
@@ -421,33 +421,33 @@ Chosen here (readings of the paper)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [way_round](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L93) | way_round(x: int, y: int, z: int) | The triple gone round 'x → y → z → x', written from its least term. |
-| [oriented_triples](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L102) | oriented_triples(n: int) | Every filled triple possible on 'n' terms: each three terms, both ways round, in order. |
-| [FState](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L112) | state, filled; methods: n, key | A state of the seed: the two relations' multiplicities, and the filled triples (sorted, each once). |
-| [empty25](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L141) | empty25() | The beginning: no terms, nothing asserted, nothing filled. |
-| [embed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L146) | embed(state: DState) | A state of the twenty-third seed read as a state of this seed with nothing filled. |
-| [written25](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L151) | written25(fs: FState) | The state in the seed's notation, its filled triples after it ('filled abc' goes a → b → c → a). |
-| [Filling](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L161) | x, y, z; methods: written | The fifth kind of change: filling the three different terms 'x', 'y', 'z', gone round in that order. |
-| [is_addition](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L178) | is_addition(change: Change25) | Does the change add a term or an assertion?  (A filling adds neither.) |
-| [carry](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L183) | carry(n: int, filled: Iterable[Triple], u: int, v: int) | The filled triples after identifying the terms 'u &lt; v' of 'n' (reading C-I1). |
-| [changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L194) | changes(fs: FState) | Every change of the state, fewest additions first (reading C-A).  Identifications, removals in 'r', in 's' (the ninth's), then every triple not yet filled, then a term, then the additions in 'r', in 's'. |
-| [perform](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L208) | perform(fs: FState, change: Change25) | The outcome of a change. |
-| [plain_state](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L221) | plain_state(fs: FState) | The same result's state with every pair asserted together taken out (the filled triples kept). |
-| [rename_triples](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L226) | rename_triples(filled: Iterable[Triple], p: Sequence[int]) | The filled triples with term 't' written as 'p[t]'. |
-| [rewrite25](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L231) | rewrite25(fs: FState, p: Sequence[int]) | The state with term 't' written as 'p[t]', in both relations and in the filled triples. |
-| [canonical_state](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L247) | canonical_state(fs: FState) | The least writing of the state (its multiplicities and filled triples together). |
-| [result_mark](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L272) | result_mark(fs: FState) | The mark of the result of 'fs': equal exactly for two states that are one result. |
-| [forget_marks](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L293) | forget_marks() | Empty the caches of least writings and marks; returns how many entries they held. |
-| [align](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L301) | align(fs: FState, target: FState) | A rewriting of 'fs' that is the same result as 'target' at 'target''s writing. |
-| [balances](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L312) | balances(fs: FState, t: Triple) | Going round 't', as many assertions written with 'r' as with 's' (each counted as often as asserted). |
-| [balance_record](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L318) | balance_record(fs: FState) | Which filled triples balance: every filled triple with its verdict. |
-| [unbalanced](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L323) | unbalanced(fs: FState) | The filled triples that do not balance. |
-| [nothing_with](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L328) | nothing_with(fs: FState) | The result asserting nothing on the same terms, with the same filled triples. |
-| [swap25](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/state.py#L334) | swap25(fs: FState) | The two relations exchanged; the filled triples kept. |
+| [way_round](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L93) | way_round(x: int, y: int, z: int) | The triple gone round 'x → y → z → x', written from its least term. |
+| [oriented_triples](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L102) | oriented_triples(n: int) | Every filled triple possible on 'n' terms: each three terms, both ways round, in order. |
+| [FState](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L112) | state, filled; methods: n, key | A state of the seed: the two relations' multiplicities, and the filled triples (sorted, each once). |
+| [empty25](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L141) | empty25() | The beginning: no terms, nothing asserted, nothing filled. |
+| [embed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L146) | embed(state: DState) | A state of the twenty-third seed read as a state of this seed with nothing filled. |
+| [written25](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L151) | written25(fs: FState) | The state in the seed's notation, its filled triples after it ('filled abc' goes a → b → c → a). |
+| [Filling](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L161) | x, y, z; methods: written | The fifth kind of change: filling the three different terms 'x', 'y', 'z', gone round in that order. |
+| [is_addition](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L178) | is_addition(change: Change25) | Does the change add a term or an assertion?  (A filling adds neither.) |
+| [carry](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L183) | carry(n: int, filled: Iterable[Triple], u: int, v: int) | The filled triples after identifying the terms 'u &lt; v' of 'n' (reading C-I1). |
+| [changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L194) | changes(fs: FState) | Every change of the state, fewest additions first (reading C-A).  Identifications, removals in 'r', in 's' (the ninth's), then every triple not yet filled, then a term, then the additions in 'r', in 's'. |
+| [perform](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L208) | perform(fs: FState, change: Change25) | The outcome of a change. |
+| [plain_state](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L221) | plain_state(fs: FState) | The same result's state with every pair asserted together taken out (the filled triples kept). |
+| [rename_triples](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L226) | rename_triples(filled: Iterable[Triple], p: Sequence[int]) | The filled triples with term 't' written as 'p[t]'. |
+| [rewrite25](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L231) | rewrite25(fs: FState, p: Sequence[int]) | The state with term 't' written as 'p[t]', in both relations and in the filled triples. |
+| [canonical_state](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L247) | canonical_state(fs: FState) | The least writing of the state (its multiplicities and filled triples together). |
+| [result_mark](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L272) | result_mark(fs: FState) | The mark of the result of 'fs': equal exactly for two states that are one result. |
+| [forget_marks](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L293) | forget_marks() | Empty the caches of least writings and marks; returns how many entries they held. |
+| [align](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L301) | align(fs: FState, target: FState) | A rewriting of 'fs' that is the same result as 'target' at 'target''s writing. |
+| [balances](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L312) | balances(fs: FState, t: Triple) | Going round 't', as many assertions written with 'r' as with 's' (each counted as often as asserted). |
+| [balance_record](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L318) | balance_record(fs: FState) | Which filled triples balance: every filled triple with its verdict. |
+| [unbalanced](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L323) | unbalanced(fs: FState) | The filled triples that do not balance. |
+| [nothing_with](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L328) | nothing_with(fs: FState) | The result asserting nothing on the same terms, with the same filled triples. |
+| [swap25](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/state.py#L334) | swap25(fs: FState) | The two relations exchanged; the filled triples kept. |
 
 ## told
 
-[code/twentyfifth/told.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py)
+[code/twentyfifth/told.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py)
 
 ```text
 Which results filled triples that do not balance tell from a result asserting nothing, and which they cannot.
@@ -483,15 +483,15 @@ Derived (paper, D3–D6; `lean4_core/Twentyfifth/Balance.lean`, `Blind.lean`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [told](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L59) | told(fs: FState) | Is some filled triple not balanced? |
-| [record_differs_from_nothing](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L64) | record_differs_from_nothing(fs: FState) | Does the record of which filled triples balance differ from that of the result asserting nothing on the same terms with the same filled triples? |
-| [blind](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L74) | blind(state: DState) | Every sum around three different terms, both ways round, zero: no filling tells the result. |
-| [blind_by_description](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L84) | blind_by_description(state: DState) | Blind, read from what it forces on the two-way sums, and the sums around one way round. |
-| [why_not_told](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L100) | why_not_told(fs: FState) | Why a result is not told: it asserts nothing, nothing is filled, it differs from nothing only at loops, it is blind, or its sums around are not zero only off the filled triples.  'told' for a told result. |
-| [restrict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L118) | restrict(state: DState, terms: Sequence[int]) | The state read on some of its terms alone (their assertions among themselves), terms renumbered in order. |
-| [keeping_sets](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L127) | keeping_sets(state: DState) | The least sets of terms keeping the result from being the one asserting nothing, read from its sums. |
-| [keeping_sets_by_restriction](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L143) | keeping_sets_by_restriction(state: DState, most: int \| None=None) | The same sets found by reading the result on every set of terms (up to 'most' terms) and keeping the least ones whose reading is not the result asserting nothing. |
-| [rank](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L158) | rank(rows: Sequence[Sequence[int]]) | The rank of whole-number rows over the fractions (exact). |
-| [antisymmetric_rows](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L176) | antisymmetric_rows(n: int, triples: Iterable[Triple]) | The sums around the triples, read on excesses with every two-way sum zero (one value per pair 'x &lt; y'). |
-| [decides](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L192) | decides(n: int, triples: Iterable[Triple]) | With every loop and two-way sum zero, does balancing these triples force the result asserting nothing? |
-| [undecided_witness](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentyfifth/told.py#L226) | undecided_witness(n: int, triples: Sequence[Triple]) | A whole-number excess table with every loop and two-way sum zero, balancing every triple given, that is not the result asserting nothing; 'None' when there is none (the triples decide). |
+| [told](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L59) | told(fs: FState) | Is some filled triple not balanced? |
+| [record_differs_from_nothing](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L64) | record_differs_from_nothing(fs: FState) | Does the record of which filled triples balance differ from that of the result asserting nothing on the same terms with the same filled triples? |
+| [blind](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L74) | blind(state: DState) | Every sum around three different terms, both ways round, zero: no filling tells the result. |
+| [blind_by_description](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L84) | blind_by_description(state: DState) | Blind, read from what it forces on the two-way sums, and the sums around one way round. |
+| [why_not_told](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L100) | why_not_told(fs: FState) | Why a result is not told: it asserts nothing, nothing is filled, it differs from nothing only at loops, it is blind, or its sums around are not zero only off the filled triples.  'told' for a told result. |
+| [restrict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L118) | restrict(state: DState, terms: Sequence[int]) | The state read on some of its terms alone (their assertions among themselves), terms renumbered in order. |
+| [keeping_sets](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L127) | keeping_sets(state: DState) | The least sets of terms keeping the result from being the one asserting nothing, read from its sums. |
+| [keeping_sets_by_restriction](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L143) | keeping_sets_by_restriction(state: DState, most: int \| None=None) | The same sets found by reading the result on every set of terms (up to 'most' terms) and keeping the least ones whose reading is not the result asserting nothing. |
+| [rank](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L158) | rank(rows: Sequence[Sequence[int]]) | The rank of whole-number rows over the fractions (exact). |
+| [antisymmetric_rows](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L176) | antisymmetric_rows(n: int, triples: Iterable[Triple]) | The sums around the triples, read on excesses with every two-way sum zero (one value per pair 'x &lt; y'). |
+| [decides](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L192) | decides(n: int, triples: Iterable[Triple]) | With every loop and two-way sum zero, does balancing these triples force the result asserting nothing? |
+| [undecided_witness](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentyfifth/told.py#L226) | undecided_witness(n: int, triples: Sequence[Triple]) | A whole-number excess table with every loop and two-way sum zero, balancing every triple given, that is not the result asserting nothing; 'None' when there is none (the triples decide). |

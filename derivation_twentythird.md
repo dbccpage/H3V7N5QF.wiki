@@ -1,6 +1,6 @@
 # Derivation 23: twentythird
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **Two relations, nothing given, pairs asserted together taken out, and raising: what follows**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [twentysecond](derivation_twentysecond) |
-| Input seed | [prompt/twentythird/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/twentythird/seed_prompt.md) |
-| Task | [prompt/twentythird/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/twentythird/prompt.md) |
-| Findings paper | [paper/twentythird/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentythird/paper.md) |
-| Claim ledger | [paper/twentythird/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentythird/claim_ledger.md) |
-| Change history | [paper/twentythird/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentythird/change_log.md) |
+| Input seed | [prompt/twentythird/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/twentythird/seed_prompt.md) |
+| Task | [prompt/twentythird/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/twentythird/prompt.md) |
+| Findings paper | [paper/twentythird/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentythird/paper.md) |
+| Claim ledger | [paper/twentythird/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentythird/claim_ledger.md) |
+| Change history | [paper/twentythird/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentythird/change_log.md) |
 | Python package | `twentythird`; 12 tracked files |
 | Lean package / library | `lean4_core` / `Twentythird`; 10 tracked Lean files |
 | Test files / named definitions | 5 / 40; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/twentythird/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/twentythird/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/twentythird/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/twentythird/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. **The seed** is the twenty-second's with its sameness sentence extended —
 >    two results that differ only by raising terms are also the same result — and
@@ -140,82 +140,82 @@ Python package dependencies found in imports: `fourth`, `ninth`, `seventh`, `twe
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/__init__.py) | The twenty-third derivation: the twenty-second seed with raising a term made part of sameness. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/__main__.py) | 'python -m twentythird': write 'evidence/twentythird/', or check that it regenerates.; Names: main |
-| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/cost.py) | The fewest changes to a result, and the states of a result asserting the fewest.; Names: table_weight, masks, raise_set, descend, fewest, cost, record, set_moves_least, single_moves_least, together_free_of_opposites, least_tables, fewest_states, lower_bound, cost_closed, search_box, search_fewest |
-| [embed.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/embed.py) | The earlier seeds mapped in, what the merge loses, and the map back.; Names: seventh_pair, first_pair, read_back, read_back_direct, smallest_none, returns_on_mapped, Merges, seventh_merges, order_part, canonical_seventh |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/evidence.py) | Writes 'evidence/twentythird/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, RaisingCheck, key_text, outcome_key, check_results, check_changes, check_respect, compare_with_plain, compare_with_ninth, compare_with_seventh, check_read_back, check_reach, check_sameness, check_readings, audit, four_term_witness, write_given, write_run, write_reach, write_log, write_counts, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/explore.py) | Changes performed on states, the results formed afterwards (reading C-E).; Names: Grouped, group_depths, group, explore, shortest_sequences |
-| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/follows.py) | What does not follow: the earlier statements, read on the states of a result asserting the fewest.; Names: nothing_asserted_up_to_raising, unchanged_by_exchange_here, Verdict, verdict, one_state_asserting_the_fewest, verdicts |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/leanreport.py) | Build 'lean4_core/' (library 'Twentythird') and record the axioms of every cited theorem.; Names: report, main |
-| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/orbits.py) | Counting the results of the twenty-third seed without the exploration.; Names: one_term_count, two_term_count, two_term_count_by_points, two_term_round_count, three_term_counts, tables, off_diagonal_tables, listing_counts, counts_within, layer_counts |
-| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/reach.py) | Reachability between results under the twenty-third seed.; Names: reachable, search_graph, reached_by_search |
-| [readings.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/readings.py) | The unchosen readings, and the sameness the seed's clauses generate, found by search.; Names: raise_all, box_states, steps_h1, generated_classes, key_j3, cost_j3, explore_j3 |
-| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/twentythird/state.py) | Raising, the results of the twenty-third seed, and the sums that tell them apart.; Names: excess_table, plain_of, raise_term, raise_terms, shifted, normal_table, rewrite_table, result_key, align, forget_keys, same, nothing_key, two_way, around, total_excess, nothing_certificate, is_nothing, sum_profile |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/__init__.py) | The twenty-third derivation: the twenty-second seed with raising a term made part of sameness. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/__main__.py) | 'python -m twentythird': write 'evidence/twentythird/', or check that it regenerates.; Names: main |
+| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/cost.py) | The fewest changes to a result, and the states of a result asserting the fewest.; Names: table_weight, masks, raise_set, descend, fewest, cost, record, set_moves_least, single_moves_least, together_free_of_opposites, least_tables, fewest_states, lower_bound, cost_closed, search_box, search_fewest |
+| [embed.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/embed.py) | The earlier seeds mapped in, what the merge loses, and the map back.; Names: seventh_pair, first_pair, read_back, read_back_direct, smallest_none, returns_on_mapped, Merges, seventh_merges, order_part, canonical_seventh |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/evidence.py) | Writes 'evidence/twentythird/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, RaisingCheck, key_text, outcome_key, check_results, check_changes, check_respect, compare_with_plain, compare_with_ninth, compare_with_seventh, check_read_back, check_reach, check_sameness, check_readings, audit, four_term_witness, write_given, write_run, write_reach, write_log, write_counts, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/explore.py) | Changes performed on states, the results formed afterwards (reading C-E).; Names: Grouped, group_depths, group, explore, shortest_sequences |
+| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/follows.py) | What does not follow: the earlier statements, read on the states of a result asserting the fewest.; Names: nothing_asserted_up_to_raising, unchanged_by_exchange_here, Verdict, verdict, one_state_asserting_the_fewest, verdicts |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/leanreport.py) | Build 'lean4_core/' (library 'Twentythird') and record the axioms of every cited theorem.; Names: report, main |
+| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/orbits.py) | Counting the results of the twenty-third seed without the exploration.; Names: one_term_count, two_term_count, two_term_count_by_points, two_term_round_count, three_term_counts, tables, off_diagonal_tables, listing_counts, counts_within, layer_counts |
+| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/reach.py) | Reachability between results under the twenty-third seed.; Names: reachable, search_graph, reached_by_search |
+| [readings.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/readings.py) | The unchosen readings, and the sameness the seed's clauses generate, found by search.; Names: raise_all, box_states, steps_h1, generated_classes, key_j3, cost_j3, explore_j3 |
+| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/twentythird/state.py) | Raising, the results of the twenty-third seed, and the sums that tell them apart.; Names: excess_table, plain_of, raise_term, raise_terms, shifted, normal_table, rewrite_table, result_key, align, forget_keys, same, nothing_key, two_way, around, total_excess, nothing_certificate, is_nothing, sum_profile |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/lean_report_twentythird.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_twentythird.py)
-- [code/run_twentythird.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/run_twentythird.py)
+- [code/lean_report_twentythird.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_twentythird.py)
+- [code/run_twentythird.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/run_twentythird.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/MANIFEST.sha256)
-- [added_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/added_bound2_rounds24.csv)
-- [added_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/added_bound3_rounds10.csv)
-- [added_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/added_bound5_rounds8.csv)
-- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/attempts_bound2_rounds3.jsonl)
-- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/counts.csv)
-- [follows_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/follows_bound2_rounds24.csv)
-- [follows_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/follows_bound3_rounds10.csv)
-- [follows_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/follows_bound5_rounds8.csv)
-- [frontier_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/frontier_bound2_rounds24.csv)
-- [frontier_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/frontier_bound3_rounds10.csv)
-- [frontier_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/frontier_bound5_rounds8.csv)
-- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/given.json)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/lean_axioms.txt)
-- [reach_bound3_rounds4.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/reach_bound3_rounds4.csv)
-- [readings.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/readings.json)
-- [results_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/results_bound2_rounds24.csv)
-- [results_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/results_bound3_rounds10.csv)
-- [results_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/results_bound5_rounds8.csv)
-- [rounds_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/rounds_bound2_rounds24.csv)
-- [rounds_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/rounds_bound3_rounds10.csv)
-- [rounds_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/rounds_bound5_rounds8.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/twentythird/summary.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/MANIFEST.sha256)
+- [added_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/added_bound2_rounds24.csv)
+- [added_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/added_bound3_rounds10.csv)
+- [added_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/added_bound5_rounds8.csv)
+- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/attempts_bound2_rounds3.jsonl)
+- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/counts.csv)
+- [follows_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/follows_bound2_rounds24.csv)
+- [follows_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/follows_bound3_rounds10.csv)
+- [follows_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/follows_bound5_rounds8.csv)
+- [frontier_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/frontier_bound2_rounds24.csv)
+- [frontier_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/frontier_bound3_rounds10.csv)
+- [frontier_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/frontier_bound5_rounds8.csv)
+- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/given.json)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/lean_axioms.txt)
+- [reach_bound3_rounds4.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/reach_bound3_rounds4.csv)
+- [readings.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/readings.json)
+- [results_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/results_bound2_rounds24.csv)
+- [results_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/results_bound3_rounds10.csv)
+- [results_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/results_bound5_rounds8.csv)
+- [rounds_bound2_rounds24.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/rounds_bound2_rounds24.csv)
+- [rounds_bound3_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/rounds_bound3_rounds10.csv)
+- [rounds_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/rounds_bound5_rounds8.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/twentythird/summary.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4_core/Twentythird.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird.lean)
-- [lean4_core/Twentythird/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Axioms.lean)
-- [lean4_core/Twentythird/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Cost.lean)
-- [lean4_core/Twentythird/Fewest.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Fewest.lean)
-- [lean4_core/Twentythird/Map.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Map.lean)
-- [lean4_core/Twentythird/Nothing.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Nothing.lean)
-- [lean4_core/Twentythird/Raise.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Raise.lean)
-- [lean4_core/Twentythird/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Reach.lean)
-- [lean4_core/Twentythird/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Rename.lean)
-- [lean4_core/Twentythird/Same.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4_core/Twentythird/Same.lean)
+- [lean4_core/Twentythird.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird.lean)
+- [lean4_core/Twentythird/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Axioms.lean)
+- [lean4_core/Twentythird/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Cost.lean)
+- [lean4_core/Twentythird/Fewest.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Fewest.lean)
+- [lean4_core/Twentythird/Map.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Map.lean)
+- [lean4_core/Twentythird/Nothing.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Nothing.lean)
+- [lean4_core/Twentythird/Raise.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Raise.lean)
+- [lean4_core/Twentythird/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Reach.lean)
+- [lean4_core/Twentythird/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Rename.lean)
+- [lean4_core/Twentythird/Same.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4_core/Twentythird/Same.lean)
 
 ## Test source files
 
-- [tests/test_twentythird_embed_reach_readings.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twentythird_embed_reach_readings.py): 5 statically named test definitions.
-- [tests/test_twentythird_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twentythird_evidence.py): 15 statically named test definitions.
-- [tests/test_twentythird_explore_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twentythird_explore_orbits.py): 4 statically named test definitions.
-- [tests/test_twentythird_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twentythird_launchers.py): 7 statically named test definitions.
-- [tests/test_twentythird_state_cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_twentythird_state_cost.py): 9 statically named test definitions.
+- [tests/test_twentythird_embed_reach_readings.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twentythird_embed_reach_readings.py): 5 statically named test definitions.
+- [tests/test_twentythird_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twentythird_evidence.py): 15 statically named test definitions.
+- [tests/test_twentythird_explore_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twentythird_explore_orbits.py): 4 statically named test definitions.
+- [tests/test_twentythird_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twentythird_launchers.py): 7 statically named test definitions.
+- [tests/test_twentythird_state_cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_twentythird_state_cost.py): 9 statically named test definitions.
 
 ## Further source navigation
 
-- [research/twentythird/check_earlier.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/twentythird/check_earlier.py)
-- [research/twentythird/make_axioms_file.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/twentythird/make_axioms_file.py)
-- [research/twentythird/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/twentythird/reading_the_seed.md)
-- [research/twentythird/scratch_check.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/twentythird/scratch_check.py)
-- [research/twentythird/try_audit.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/twentythird/try_audit.py)
-- [research/twentythird/try_counts.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/twentythird/try_counts.py)
+- [research/twentythird/check_earlier.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/twentythird/check_earlier.py)
+- [research/twentythird/make_axioms_file.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/twentythird/make_axioms_file.py)
+- [research/twentythird/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/twentythird/reading_the_seed.md)
+- [research/twentythird/scratch_check.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/twentythird/scratch_check.py)
+- [research/twentythird/try_audit.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/twentythird/try_audit.py)
+- [research/twentythird/try_counts.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/twentythird/try_counts.py)
 
 Related: [Evidence and provenance](evidence_and_provenance), [Lean verification](lean_verification), [Open obligations](limitations_and_open_obligations).

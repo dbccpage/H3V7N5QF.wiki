@@ -27,4 +27,4 @@ For example, paired assertions can cancel at the level of results without being 
 
 Repository metadata names the Calculus of Finite Obstruction, Witnessed Difference Program, and Projection Obstruction. Those umbrella names do not identify this change alphabet with Genesis's admission events. The fenced comparison record explicitly distinguishes the alphabets. Operator-targeted climbing also makes no claim to have independently reached an outside structure.
 
-Sources: [first paper](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/paper.md), [current contract](source_contract), [meta boundary](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/README.md).
+Sources: [first paper](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/paper.md), [current contract](source_contract), [meta boundary](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/README.md).

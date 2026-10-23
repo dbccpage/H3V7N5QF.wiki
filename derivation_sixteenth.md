@@ -1,6 +1,6 @@
 # Derivation 16: sixteenth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows once a recorded leftover feeds back into the state**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [fourteenth](derivation_fourteenth) |
-| Input seed | [prompt/sixteenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/sixteenth/seed_prompt.md) |
-| Task | [prompt/sixteenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/sixteenth/prompt.md) |
-| Findings paper | [paper/sixteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/sixteenth/paper.md) |
-| Claim ledger | [paper/sixteenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/sixteenth/claim_ledger.md) |
-| Change history | [paper/sixteenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/sixteenth/change_log.md) |
+| Input seed | [prompt/sixteenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/sixteenth/seed_prompt.md) |
+| Task | [prompt/sixteenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/sixteenth/prompt.md) |
+| Findings paper | [paper/sixteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/sixteenth/paper.md) |
+| Claim ledger | [paper/sixteenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/sixteenth/claim_ledger.md) |
+| Change history | [paper/sixteenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/sixteenth/change_log.md) |
 | Python package | `sixteenth`; 13 tracked files |
 | Lean package / library | `lean4` / `Sixteenth`; 7 tracked Lean files |
 | Test files / named definitions | 9 / 47; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/sixteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/sixteenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/sixteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/sixteenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. The sixteenth seed is the fourteenth with one sentence changed: a recorded
 >    leftover `xℓy` may be admitted, adding the assertion `xry` or the assertion
@@ -124,76 +124,76 @@ Python package dependencies found in imports: `eighth`, `fifth`, `fourteenth`, `
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/__init__.py) | sixteenth: the seed of 'prompt/sixteenth/seed_prompt.md', a recorded leftover that feeds back. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/__main__.py) | 'python -m sixteenth': regenerate the computed files of 'evidence/sixteenth/'.; Names: run_ok, reach_ok, counts_ok, given_ok, alternatives_ok, main |
-| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/changes.py) | Changes of the sixteenth seed: the ninth's four kinds on a state with a record, and the admission.; Names: Change16, is_addition16, is_admission, is_direct_addition, raises_potential, admissions_of, changes16, first_changes16, attempt_counts16, perform16 |
-| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/cost.py) | The fewest changes that reach a result, and what no change lowers, under the sixteenth seed.; Names: potential, cost16, cost_ninth, mass, diag_mass, raises_by_one, lowers_by_one |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/evidence.py) | Writes 'evidence/sixteenth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, attempt_record, write_given, result_rows, frontier_rows, compare_with_ninth, ninth_ok, record_summary, records_ok, write_run, write_log, write_reach, write_counts, write_alternatives, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/explore.py) | Attempting every change of the sixteenth seed from the empty state, round by round.; Names: order16, Attempt16, Exit16, Exploration16, attempt16, explore16, performed16, count_shortest_sequences16, sequences_exact16, cycle16, returns_in_two |
-| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/follows.py) | Statements about a state with a record, and about a change, with witnesses that they do not follow.; Names: on_state, nothing_recorded, something_recorded, some_recorded_pair_asserted, every_recorded_pair_unasserted, Verdict16, verdicts16, is_admission, leaves_admissible, ChangeVerdict, change_verdicts |
-| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/invariants.py) | Checks that the feedback behaves as declared, on every change within a bound.; Names: RecordCheck, check_records |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/leanreport.py) | 'python -m sixteenth.leanreport': build 'lean4/' and record what the sixteenth library rests on.; Names: report, main |
-| [leftover.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/leftover.py) | Leftover writings under the sixteenth seed: the fourteenth's, and which of them may be admitted.; Names: leftover_of16, admissible, admissions_of_writing, unadmitted_is_assertion |
-| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/orbits.py) | Counting the results of the sixteenth seed without listing them.; Names: count_results16, ninth_part, product_count16, layer_counts16, counts_within16, one_term_round_count, two_term_round_count16 |
-| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/reach.py) | Reachability between results under the sixteenth seed: the mass is carried, never lost.; Names: mass_ok, carrying_maps, carries, reachable16, reachable_ninth, mutual16, reachable_by_search16, reach_graph16, reachable_in_graph16 |
-| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/sixteenth/state.py) | States of the sixteenth seed: a two-relation state together with its record of unadmitted leftovers.; Names: Reading, RState, empty16, of_ninth, to_ninth, written16, rewrite16, canonical16, same16, forget_canonical_forms16, swap16, add_term16, add_assertion16, remove16, admit16, identify16, has_term16 |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/__init__.py) | sixteenth: the seed of 'prompt/sixteenth/seed_prompt.md', a recorded leftover that feeds back. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/__main__.py) | 'python -m sixteenth': regenerate the computed files of 'evidence/sixteenth/'.; Names: run_ok, reach_ok, counts_ok, given_ok, alternatives_ok, main |
+| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/changes.py) | Changes of the sixteenth seed: the ninth's four kinds on a state with a record, and the admission.; Names: Change16, is_addition16, is_admission, is_direct_addition, raises_potential, admissions_of, changes16, first_changes16, attempt_counts16, perform16 |
+| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/cost.py) | The fewest changes that reach a result, and what no change lowers, under the sixteenth seed.; Names: potential, cost16, cost_ninth, mass, diag_mass, raises_by_one, lowers_by_one |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/evidence.py) | Writes 'evidence/sixteenth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, attempt_record, write_given, result_rows, frontier_rows, compare_with_ninth, ninth_ok, record_summary, records_ok, write_run, write_log, write_reach, write_counts, write_alternatives, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/explore.py) | Attempting every change of the sixteenth seed from the empty state, round by round.; Names: order16, Attempt16, Exit16, Exploration16, attempt16, explore16, performed16, count_shortest_sequences16, sequences_exact16, cycle16, returns_in_two |
+| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/follows.py) | Statements about a state with a record, and about a change, with witnesses that they do not follow.; Names: on_state, nothing_recorded, something_recorded, some_recorded_pair_asserted, every_recorded_pair_unasserted, Verdict16, verdicts16, is_admission, leaves_admissible, ChangeVerdict, change_verdicts |
+| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/invariants.py) | Checks that the feedback behaves as declared, on every change within a bound.; Names: RecordCheck, check_records |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/leanreport.py) | 'python -m sixteenth.leanreport': build 'lean4/' and record what the sixteenth library rests on.; Names: report, main |
+| [leftover.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/leftover.py) | Leftover writings under the sixteenth seed: the fourteenth's, and which of them may be admitted.; Names: leftover_of16, admissible, admissions_of_writing, unadmitted_is_assertion |
+| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/orbits.py) | Counting the results of the sixteenth seed without listing them.; Names: count_results16, ninth_part, product_count16, layer_counts16, counts_within16, one_term_round_count, two_term_round_count16 |
+| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/reach.py) | Reachability between results under the sixteenth seed: the mass is carried, never lost.; Names: mass_ok, carrying_maps, carries, reachable16, reachable_ninth, mutual16, reachable_by_search16, reach_graph16, reachable_in_graph16 |
+| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/sixteenth/state.py) | States of the sixteenth seed: a two-relation state together with its record of unadmitted leftovers.; Names: Reading, RState, empty16, of_ninth, to_ninth, written16, rewrite16, canonical16, same16, forget_canonical_forms16, swap16, add_term16, add_assertion16, remove16, admit16, identify16, has_term16 |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/generate_sixteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/generate_sixteenth.py)
-- [code/lean_report_sixteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_sixteenth.py)
+- [code/generate_sixteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/generate_sixteenth.py)
+- [code/lean_report_sixteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_sixteenth.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/MANIFEST.sha256)
-- [alternatives.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/alternatives.json)
-- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/attempts_bound2_rounds3.jsonl)
-- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/counts.csv)
-- [follows_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/follows_bound2_rounds10.csv)
-- [follows_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/follows_bound3_rounds8.csv)
-- [follows_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/follows_bound4_rounds7.csv)
-- [frontier_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/frontier_bound2_rounds10.csv)
-- [frontier_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/frontier_bound3_rounds8.csv)
-- [frontier_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/frontier_bound4_rounds7.csv)
-- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/given.json)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/lean_axioms.txt)
-- [reach_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/reach_bound3_rounds5.csv)
-- [results_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/results_bound2_rounds10.csv)
-- [results_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/results_bound3_rounds8.csv)
-- [results_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/results_bound4_rounds7.csv)
-- [rounds_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/rounds_bound2_rounds10.csv)
-- [rounds_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/rounds_bound3_rounds8.csv)
-- [rounds_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/rounds_bound4_rounds7.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/sixteenth/summary.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/MANIFEST.sha256)
+- [alternatives.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/alternatives.json)
+- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/attempts_bound2_rounds3.jsonl)
+- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/counts.csv)
+- [follows_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/follows_bound2_rounds10.csv)
+- [follows_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/follows_bound3_rounds8.csv)
+- [follows_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/follows_bound4_rounds7.csv)
+- [frontier_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/frontier_bound2_rounds10.csv)
+- [frontier_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/frontier_bound3_rounds8.csv)
+- [frontier_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/frontier_bound4_rounds7.csv)
+- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/given.json)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/lean_axioms.txt)
+- [reach_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/reach_bound3_rounds5.csv)
+- [results_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/results_bound2_rounds10.csv)
+- [results_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/results_bound3_rounds8.csv)
+- [results_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/results_bound4_rounds7.csv)
+- [rounds_bound2_rounds10.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/rounds_bound2_rounds10.csv)
+- [rounds_bound3_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/rounds_bound3_rounds8.csv)
+- [rounds_bound4_rounds7.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/rounds_bound4_rounds7.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/sixteenth/summary.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/Sixteenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Sixteenth.lean)
-- [lean4/Sixteenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Sixteenth/Axioms.lean)
-- [lean4/Sixteenth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Sixteenth/Compare.lean)
-- [lean4/Sixteenth/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Sixteenth/Cost.lean)
-- [lean4/Sixteenth/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Sixteenth/Reach.lean)
-- [lean4/Sixteenth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Sixteenth/State.lean)
-- [lean4/Sixteenth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Sixteenth/Step.lean)
+- [lean4/Sixteenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Sixteenth.lean)
+- [lean4/Sixteenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Sixteenth/Axioms.lean)
+- [lean4/Sixteenth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Sixteenth/Compare.lean)
+- [lean4/Sixteenth/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Sixteenth/Cost.lean)
+- [lean4/Sixteenth/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Sixteenth/Reach.lean)
+- [lean4/Sixteenth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Sixteenth/State.lean)
+- [lean4/Sixteenth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Sixteenth/Step.lean)
 
 ## Test source files
 
-- [tests/test_sixteenth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_changes.py): 4 statically named test definitions.
-- [tests/test_sixteenth_cost_reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_cost_reach.py): 3 statically named test definitions.
-- [tests/test_sixteenth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_evidence.py): 16 statically named test definitions.
-- [tests/test_sixteenth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_explore.py): 6 statically named test definitions.
-- [tests/test_sixteenth_follows_invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_follows_invariants.py): 3 statically named test definitions.
-- [tests/test_sixteenth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_launchers.py): 1 statically named test definitions.
-- [tests/test_sixteenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_leanreport.py): 3 statically named test definitions.
-- [tests/test_sixteenth_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_orbits.py): 3 statically named test definitions.
-- [tests/test_sixteenth_state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_sixteenth_state.py): 8 statically named test definitions.
+- [tests/test_sixteenth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_changes.py): 4 statically named test definitions.
+- [tests/test_sixteenth_cost_reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_cost_reach.py): 3 statically named test definitions.
+- [tests/test_sixteenth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_evidence.py): 16 statically named test definitions.
+- [tests/test_sixteenth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_explore.py): 6 statically named test definitions.
+- [tests/test_sixteenth_follows_invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_follows_invariants.py): 3 statically named test definitions.
+- [tests/test_sixteenth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_launchers.py): 1 statically named test definitions.
+- [tests/test_sixteenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_leanreport.py): 3 statically named test definitions.
+- [tests/test_sixteenth_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_orbits.py): 3 statically named test definitions.
+- [tests/test_sixteenth_state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_sixteenth_state.py): 8 statically named test definitions.
 
 ## Further source navigation
 
-- [research/sixteenth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/sixteenth/reading_the_seed.md)
+- [research/sixteenth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/sixteenth/reading_the_seed.md)
 
 Related: [Evidence and provenance](evidence_and_provenance), [Lean verification](lean_verification), [Open obligations](limitations_and_open_obligations).

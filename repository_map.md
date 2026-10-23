@@ -1,10 +1,10 @@
 # Repository map
 
-Complete tracked-file population at `9da20199101160aadf0aa3f66ec51e6652cdc008`: **1,897 files**. Every path is linked in an area inventory below. Inventory completion is not a new semantic audit or execution pass.
+Complete tracked-file population at `e850806c83696d298db5c1aa9b2af65d886c0e62`: **1,901 files**. Every path is linked in an area inventory below. Inventory completion is not a new semantic audit or execution pass.
 
 | Area | Files | Purpose | Complete file index |
 | --- | ---: | --- | --- |
-| Root | 7 | Contract, toolchain, Python configuration, license | [Root](files_root) |
+| Root | 8 | Contract, toolchain, Python configuration, license | [Root](files_root) |
 | `.claude/` | 1 | Derivation session isolation configuration | [Settings](files_claude) |
 | `.github/` | 1 | Narrow next-ten proposal workflow | [Workflow](files_github) |
 | `prompt/` | 50 | Task and seed for all 25 derivations | [Inputs](files_prompt) |
@@ -16,7 +16,7 @@ Complete tracked-file population at `9da20199101160aadf0aa3f66ec51e6652cdc008`: 
 | `paper/` | 75 | Paper, ledger, and change log for every derivation | [Papers](files_paper) |
 | `research/` | 56 | Reading notes, probes, and scratch tools | [Research](files_research) |
 | `ci/` | 7 | Existing narrow detectors and watchlist | [Detectors](files_ci) |
-| `meta/` | 384 | Fenced reviews, proposals, climbing packets, receipts | [Meta](files_meta) |
+| `meta/` | 387 | Fenced reviews, proposals, climbing packets, receipts | [Meta](files_meta) |
 
 ## The six-surface family
 
@@ -30,6 +30,6 @@ This repository has no `docs/index/topics.md` and no source `docs/` directory. S
 
 ## Counts and populations
 
-Across the entire repository are 567 Python files and 191 `.lean` files. These include meta prototypes and research probes, not only product/formal-package roots. There are 167 root test files and 972 statically named test definitions; parametrized collection and historical passes are different counts. All three tracked toolchain pins are Lean 4.33.1.
+Across the entire repository are 569 Python files and 191 `.lean` files. These include meta prototypes and research probes, not only product/formal-package roots. There are 167 root test files and 972 statically named test definitions; parametrized collection and historical passes are different counts. All three tracked toolchain pins are Lean 4.33.1.
 
-The root does not currently provide a README. This Wiki's Home offers a practical entry point without altering the source snapshot or claiming that navigation repairs mathematical obligations.
+The root now provides a README (PR #56), including the programme map and verification guidance. The Wiki adds detailed navigation; neither entry point closes mathematical obligations. PR #59 corrected the future proposal template's dead index reference without rewriting preserved prompts.

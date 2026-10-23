@@ -28,14 +28,14 @@ These are existing source tools, not new Wiki gates. Generation, full tests, cov
 
 Build `lean4/` and `lean4_core/` with the pinned 4.33.1 command. Run each relevant generator in its documented check mode, then each required report writer under controlled custody. Report writers can refresh tracked output. Inspect the final diff instead of assuming every verification command is read-only.
 
-## Historical suite helper is not the current full census
+## Current suite helper and preserved historical recipe
 
-`meta/review/run_full_suite.py` composes commands from `run_baseline.py` and adds the citation gate when present. Its enumerated evidence/report ordinals end at **twenty-first**, and its build command names `lean4/`, not `lean4_core/`. Running it unchanged does not establish a current all-25 evidence/report/build pass.
+After [PR #58](https://github.com/dbccpage/H3V7N5QF/pull/58), `meta/review/run_full_suite.py` extends the historical recipe with every current evidence/report launcher: **25 evidence checks, 25 axiom reports, both Lean roots**, and the existing citation check. Build commands read each package's pinned toolchain. No check, threshold, or development gate was added.
 
-This is a documentation finding, not a source repair. A properly scoped current receipt must explicitly name the later four derivations and core package. Do not relabel an old 51/52-command receipt as a current 25-family result.
+`run_baseline.py` remains the historical 21-family, one-build recipe. Old 51/52-command receipts remain historical. Eight focused command-plan/integration regressions passed for the repair, with heavy children mocked; that is not a new all-25 execution receipt. Use a fresh output directory for a real replay and inspect all child exit codes and final Git status.
 
 ## Hosted workflow scope
 
-This repo contains `.github/workflows/next-ten.yml`: a path-filtered next-ten proposal workflow using Python 3.12 and a Lean action. It is **not** the original Genesis repo's twelve-family local-only contract, and it is not comprehensive hosted coverage of all 25 derivations. This Wiki changes no workflow and makes no claim about live hosted run status.
+This repo contains `.github/workflows/next-ten.yml`: a path-filtered next-ten proposal workflow using Python 3.12 and a Lean action. It is **not** the original Genesis repo's twelve-family local-only contract, and it is not comprehensive hosted coverage of all 25 derivations. The [PR #59 run](https://github.com/dbccpage/H3V7N5QF/actions/runs/39910601467) passed package checks, Python tests/types/evidence, the Lean action, and each proposal Lean derivation at head `554d7b2`. No workflow was changed. This is a retained run result, not a new run for this Wiki update.
 
-Sources: [source checks](files_ci), [Python configuration](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/pyproject.toml), [historical command list](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/review/run_baseline.py), [workflow](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/.github/workflows/next-ten.yml).
+Sources: [source checks](files_ci), [Python configuration](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/pyproject.toml), [historical command list](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/review/run_baseline.py), [workflow](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/.github/workflows/next-ten.yml).

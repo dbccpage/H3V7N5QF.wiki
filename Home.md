@@ -2,7 +2,7 @@
 
 Genesis Ongoing (`H3V7N5QF`) is a sequence of **25 explicit seed-based derivations**. Each asks what follows, what does not, and what changes when a sentence, a permitted change, a reading of sameness, or a recorded observation changes. The repository keeps typed Python models, bounded explorations, Lean formalizations, reproducible evidence, papers, and claim ledgers.
 
-This Wiki explains the published record. It is not a new blind derivation, a continuation request, or certification of every mathematical claim. Source snapshot: [`9da20199101160aadf0aa3f66ec51e6652cdc008`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23.
+This Wiki explains the published record. It is not a new blind derivation, a continuation request, or certification of every mathematical claim. Source snapshot: [`e850806c83696d298db5c1aa9b2af65d886c0e62`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23.
 
 ## Choose a reading route
 
@@ -38,7 +38,7 @@ Seed parentage, Python imports, and Lean imports are different relationships. A 
 
 - [Derivation index](derivation_index): source-backed references for all 25 families, including exact seed diffs and explicit open/formal-limitation rows.
 - [Python reference index](python_reference_index): every derivation package, its definitions, fields, and source documentation.
-- [Repository map](repository_map): complete navigation across all **1,897 tracked files**.
+- [Repository map](repository_map): complete navigation across all **1,901 tracked files**.
 - [Exploration and frontier](exploration_and_frontiers), [costs](costs_and_potentials), and [evidence regeneration](evidence_generation): practical interpretation of computed outputs.
 - [Historical review](historical_review_and_receipts), [troubleshooting](troubleshooting), and [FAQ](faq).
 

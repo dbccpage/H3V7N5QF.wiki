@@ -1,12 +1,12 @@
 # Python package reference: seventh
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 This page inventories syntax-level definitions and source documentation. It does not promise a stable external API or identify Python with Lean. Imported/re-exported names may be defined in a parent package; follow those links and the derivation's re-check column.
 
 ## __init__
 
-[code/seventh/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/__init__.py)
+[code/seventh/__init__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/__init__.py)
 
 ```text
 seventh: the seed of `prompt/seventh/seed_prompt.md`, four kinds of change from nothing.
@@ -28,7 +28,7 @@ No public top-level function or class is defined in this module; inspect imports
 
 ## __main__
 
-[code/seventh/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/__main__.py)
+[code/seventh/__main__.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/__main__.py)
 
 ```text
 `python -m seventh`: regenerate the computed files of `evidence/seventh/`.
@@ -39,15 +39,15 @@ result with `--out`, byte for byte, in both directions.
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [run_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/__main__.py#L17) | run_ok(run: dict[str, object]) | Every check of one exploration passes (an empty comparison does not count). |
-| [reach_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/__main__.py#L47) | reach_ok(reach: dict[str, object]) | The criterion agrees with the search on a non-empty set of pairs, and with the sixth's on results with a term. |
-| [census_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/__main__.py#L59) | census_ok(census: dict[str, object]) | The counts-only run agrees with the independent count, the cost formula, and the sixth's. |
-| [shared_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/__main__.py#L70) | shared_ok(summary: dict[str, object]) | The checks that are not tied to one exploration pass. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/__main__.py#L83) | main(argv: Sequence[str] \| None=None) | Write (or check) the evidence and print the one-line outcome of every check. |
+| [run_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/__main__.py#L17) | run_ok(run: dict[str, object]) | Every check of one exploration passes (an empty comparison does not count). |
+| [reach_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/__main__.py#L47) | reach_ok(reach: dict[str, object]) | The criterion agrees with the search on a non-empty set of pairs, and with the sixth's on results with a term. |
+| [census_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/__main__.py#L59) | census_ok(census: dict[str, object]) | The counts-only run agrees with the independent count, the cost formula, and the sixth's. |
+| [shared_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/__main__.py#L70) | shared_ok(summary: dict[str, object]) | The checks that are not tied to one exploration pass. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/__main__.py#L83) | main(argv: Sequence[str] \| None=None) | Write (or check) the evidence and print the one-line outcome of every check. |
 
 ## changes
 
-[code/seventh/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/changes.py)
+[code/seventh/changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/changes.py)
 
 ```text
 Changes of the seventh seed: the sixth's four kinds, from a state that may be empty.
@@ -87,13 +87,13 @@ Chosen here (reading C5‴ of the sixth paper, restated)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [is_addition](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/changes.py#L60) | is_addition(change: Change) | Does 'change' add a term or an assertion? |
-| [first_changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/changes.py#L65) | first_changes() | The changes of the empty state: adding a term, and nothing else. |
-| [attempt_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/changes.py#L70) | attempt_counts(state: MState) | How many changes 'state' has, and how many of them are additions.  'C(n, 2) + d + 1 + n²' changes ('d' asserted pairs, diagonal included), '1 + n²' of them additions.  The empty state has one change, an addition. |
+| [is_addition](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/changes.py#L60) | is_addition(change: Change) | Does 'change' add a term or an assertion? |
+| [first_changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/changes.py#L65) | first_changes() | The changes of the empty state: adding a term, and nothing else. |
+| [attempt_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/changes.py#L70) | attempt_counts(state: MState) | How many changes 'state' has, and how many of them are additions.  'C(n, 2) + d + 1 + n²' changes ('d' asserted pairs, diagonal included), '1 + n²' of them additions.  The empty state has one change, an addition. |
 
 ## cost
 
-[code/seventh/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/cost.py)
+[code/seventh/cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/cost.py)
 
 ```text
 The fewest changes that reach a result, in closed form, under the seventh seed.
@@ -128,13 +128,13 @@ re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [cost](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/cost.py#L44) | cost(state: MState) | Fewest changes from what is given (the empty state) to 'state': its size. |
-| [cost_sixth](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/cost.py#L51) | cost_sixth(state: MState, bra: bool) | The sixth seed's fewest changes to a state with a term (any rewriting), cited for the comparison.  'size − size(given) + 2·lost_free', the sixth's own formula; it has no value on the empty state, which the sixth seed never reaches. |
-| [raises_by_one](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/cost.py#L63) | raises_by_one(state: MState, change: Change) | Does 'change' raise the cost by exactly one?  Exactly when it is an addition.  A removal or an identification lowers the size by one; 'state' is only there to keep the shape of the earlier derivations' rule. |
+| [cost](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/cost.py#L44) | cost(state: MState) | Fewest changes from what is given (the empty state) to 'state': its size. |
+| [cost_sixth](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/cost.py#L51) | cost_sixth(state: MState, bra: bool) | The sixth seed's fewest changes to a state with a term (any rewriting), cited for the comparison.  'size − size(given) + 2·lost_free', the sixth's own formula; it has no value on the empty state, which the sixth seed never reaches. |
+| [raises_by_one](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/cost.py#L63) | raises_by_one(state: MState, change: Change) | Does 'change' raise the cost by exactly one?  Exactly when it is an addition.  A removal or an identification lowers the size by one; 'state' is only there to keep the shape of the earlier derivations' rule. |
 
 ## evidence
 
-[code/seventh/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py)
+[code/seventh/evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py)
 
 ```text
 Writes `evidence/seventh/`: every file is a pure function of the code, so it is regenerable.
@@ -171,29 +171,29 @@ afresh.
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L98) | bound, rounds, census_bound, census_rounds, deep_bound, deep_rounds, two_term_rounds, log_bound, log_rounds, reach_bound, reach_rounds, reach_extra, layers_upto, count_upto, count_total_upto; methods: runs | The declared bounds of one evidence run.  Every exploration is bounded in terms and in rounds (the results within a bound on terms are infinite, as under the fourth to sixth seeds).  One beginning and one reading, so three explorations in all: the main one ('bound' terms, 'rounds' rounds), a deeper one with fewer terms ('deep_bound', 'deep_rounds'), and one with two terms and 'two_term_rounds' rounds.  'census_bound', 'census_rounds' give a larger run at which only counts are recorded; 'census_bound = 0' turns it off. Reachability is tested among the results of ('reach_bound', 'reach_rounds') along the changes among the results of ('reach_bound', 'reach_rounds + reach_extra').  The sixth derivation's explorations run beside each run with four rounds fewer, so that every sixth result lies w |
-| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L141) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
-| [attempt_record](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L146) | attempt_record(rec: Attempt, round_: int) | One attempt as the seed asks: the change and its outcome.  'makes_some_xrx_asserted' says whether the outcome asserts some 'xrx' while the state asserts none (what the fifth seed would have obstructed; a property of the outcome here, as under the sixth). |
-| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L172) | write_given(out: Path) | 'given.json': the empty beginning, its one change, what it reaches, and the sixth's beginnings seen from here. |
-| [result_rows](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L211) | result_rows(expl: Exploration, sequences: dict[MState, int]) | One row per result. |
-| [added_rows](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L280) | added_rows(expl: Exploration) | Results grouped by (terms added, assertions added), fewest additions first. |
-| [frontier_rows](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L289) | frontier_rows(expl: Exploration) | One row per frontier state, with how many of its attempts leave the bound on terms. |
-| [ChangeCheck](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L298) | checked, cost_raised_by_more_than_one, size_not_moved_by_one, cost_rule_disagreements, term_lost, lowering, round_raised, round_kept, round_lowered, xrx_made; methods: | What 'check_changes' found on every change within the bound. |
-| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L313) | check_changes(expl: Exploration) | On every change within the bound: the cost rises by at most one, and more.  Checks that the outcome's cost is at most the state's plus one; that the size moves by exactly one; that the rule saying which changes raise the cost by exactly one (the additions) agrees with the outcome; that a state with a term leaves a state with a term; and counts the changes on which the earlier derivations' kept counts and properties fall, the changes whose outcome is of a lower, the same, or the next round, and the changes that make some 'xrx' asserted. |
-| [one_term_sequences](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L358) | one_term_sequences(expl: Exploration, sequences: dict[MState, int]) | Every result with one term is reached by exactly one shortest sequence (add a term, then 'ara'). |
-| [compare_with_sixth](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L363) | compare_with_sixth(expl: Exploration, bra: bool) | The seventh's results with a term against the sixth derivation's exploration.  The sixth's explorations (from 'arb' alone or with 'bra', under any rewriting and with the names kept) are run at the seventh's bound on terms with 'SIXTH_ROUNDS_FEWER' rounds fewer, so every sixth result lies within the seventh's rounds.  Under any rewriting: the seventh's results with a term whose sixth-seed cost is within the sixth's rounds must be exactly the sixth's results, each at the round its sixth-seed cost gives. With the names kept: the sixth's results with their names forgotten must all be results of the seventh, and every result of the seventh with a term and size at most the sixth's rounds minus the largest destroyed givens (one without 'bra', two with) must be among them. |
-| [sixth_ok](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L402) | sixth_ok(block: dict[str, object]) | Every comparison with the sixth derivation passes. |
-| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L421) | write_run(out: Path, bound: int, rounds: int, plan: Plan) | All files of one exploration ('bound' terms, 'rounds' rounds); returns its summary. |
-| [write_census](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L554) | write_census(bound: int, rounds: int) | Counts only, at a larger bound: results, completeness, cost formula, the sixth's.  No per-result file is written; the frontier is counted, not exported. |
-| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L582) | write_log(out: Path, plan: Plan) | The full attempt log of a small exploration ('plan.log_bound' terms, 'plan.log_rounds' rounds). |
-| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L594) | write_reach(out: Path, plan: Plan) | 'reach_{tag}.csv': what each result reaches, by the has-a-term criterion and by search.  The results are those of ('reach_bound', 'reach_rounds'); the search follows the changes among the results of ('reach_bound', 'reach_rounds + reach_extra'), enough for every sequence the paper's proof of the criterion uses.  Every ordered pair is tested both ways; the file has one row per result with the counts, and the totals are in the summary, with the comparison with the sixth derivation's criterion on the pairs of results with a term. |
-| [write_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L696) | write_counts(out: Path, plan: Plan) | 'counts.csv': results by terms and total multiplicity, by independent count.  All results (every well-formed state, the empty one included) up to rewriting, beside the number of them asserting no 'xrx' (the fifth and sixth derivations' count) and, with two terms, the closed form.  The sixth derivation's counts by destroyed givens (either beginning, either reading) must add up to these counts for every 'n ≥ 1'. |
-| [count_results_no_xrx](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L734) | count_results_no_xrx(n: int, degree: int) | Results with 'n' terms asserting no 'xrx', by total multiplicity (the sixth's capped count). |
-| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/evidence.py#L739) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
+| [Plan](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L98) | bound, rounds, census_bound, census_rounds, deep_bound, deep_rounds, two_term_rounds, log_bound, log_rounds, reach_bound, reach_rounds, reach_extra, layers_upto, count_upto, count_total_upto; methods: runs | The declared bounds of one evidence run.  Every exploration is bounded in terms and in rounds (the results within a bound on terms are infinite, as under the fourth to sixth seeds).  One beginning and one reading, so three explorations in all: the main one ('bound' terms, 'rounds' rounds), a deeper one with fewer terms ('deep_bound', 'deep_rounds'), and one with two terms and 'two_term_rounds' rounds.  'census_bound', 'census_rounds' give a larger run at which only counts are recorded; 'census_bound = 0' turns it off. Reachability is tested among the results of ('reach_bound', 'reach_rounds') along the changes among the results of ('reach_bound', 'reach_rounds + reach_extra').  The sixth derivation's explorations run beside each run with four rounds fewer, so that every sixth result lies w |
+| [run_tag](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L141) | run_tag(bound: int, rounds: int) | The file-name tag of one exploration. |
+| [attempt_record](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L146) | attempt_record(rec: Attempt, round_: int) | One attempt as the seed asks: the change and its outcome.  'makes_some_xrx_asserted' says whether the outcome asserts some 'xrx' while the state asserts none (what the fifth seed would have obstructed; a property of the outcome here, as under the sixth). |
+| [write_given](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L172) | write_given(out: Path) | 'given.json': the empty beginning, its one change, what it reaches, and the sixth's beginnings seen from here. |
+| [result_rows](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L211) | result_rows(expl: Exploration, sequences: dict[MState, int]) | One row per result. |
+| [added_rows](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L280) | added_rows(expl: Exploration) | Results grouped by (terms added, assertions added), fewest additions first. |
+| [frontier_rows](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L289) | frontier_rows(expl: Exploration) | One row per frontier state, with how many of its attempts leave the bound on terms. |
+| [ChangeCheck](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L298) | checked, cost_raised_by_more_than_one, size_not_moved_by_one, cost_rule_disagreements, term_lost, lowering, round_raised, round_kept, round_lowered, xrx_made; methods: | What 'check_changes' found on every change within the bound. |
+| [check_changes](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L313) | check_changes(expl: Exploration) | On every change within the bound: the cost rises by at most one, and more.  Checks that the outcome's cost is at most the state's plus one; that the size moves by exactly one; that the rule saying which changes raise the cost by exactly one (the additions) agrees with the outcome; that a state with a term leaves a state with a term; and counts the changes on which the earlier derivations' kept counts and properties fall, the changes whose outcome is of a lower, the same, or the next round, and the changes that make some 'xrx' asserted. |
+| [one_term_sequences](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L358) | one_term_sequences(expl: Exploration, sequences: dict[MState, int]) | Every result with one term is reached by exactly one shortest sequence (add a term, then 'ara'). |
+| [compare_with_sixth](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L363) | compare_with_sixth(expl: Exploration, bra: bool) | The seventh's results with a term against the sixth derivation's exploration.  The sixth's explorations (from 'arb' alone or with 'bra', under any rewriting and with the names kept) are run at the seventh's bound on terms with 'SIXTH_ROUNDS_FEWER' rounds fewer, so every sixth result lies within the seventh's rounds.  Under any rewriting: the seventh's results with a term whose sixth-seed cost is within the sixth's rounds must be exactly the sixth's results, each at the round its sixth-seed cost gives. With the names kept: the sixth's results with their names forgotten must all be results of the seventh, and every result of the seventh with a term and size at most the sixth's rounds minus the largest destroyed givens (one without 'bra', two with) must be among them. |
+| [sixth_ok](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L402) | sixth_ok(block: dict[str, object]) | Every comparison with the sixth derivation passes. |
+| [write_run](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L421) | write_run(out: Path, bound: int, rounds: int, plan: Plan) | All files of one exploration ('bound' terms, 'rounds' rounds); returns its summary. |
+| [write_census](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L554) | write_census(bound: int, rounds: int) | Counts only, at a larger bound: results, completeness, cost formula, the sixth's.  No per-result file is written; the frontier is counted, not exported. |
+| [write_log](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L582) | write_log(out: Path, plan: Plan) | The full attempt log of a small exploration ('plan.log_bound' terms, 'plan.log_rounds' rounds). |
+| [write_reach](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L594) | write_reach(out: Path, plan: Plan) | 'reach_{tag}.csv': what each result reaches, by the has-a-term criterion and by search.  The results are those of ('reach_bound', 'reach_rounds'); the search follows the changes among the results of ('reach_bound', 'reach_rounds + reach_extra'), enough for every sequence the paper's proof of the criterion uses.  Every ordered pair is tested both ways; the file has one row per result with the counts, and the totals are in the summary, with the comparison with the sixth derivation's criterion on the pairs of results with a term. |
+| [write_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L696) | write_counts(out: Path, plan: Plan) | 'counts.csv': results by terms and total multiplicity, by independent count.  All results (every well-formed state, the empty one included) up to rewriting, beside the number of them asserting no 'xrx' (the fifth and sixth derivations' count) and, with two terms, the closed form.  The sixth derivation's counts by destroyed givens (either beginning, either reading) must add up to these counts for every 'n ≥ 1'. |
+| [count_results_no_xrx](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L734) | count_results_no_xrx(n: int, degree: int) | Results with 'n' terms asserting no 'xrx', by total multiplicity (the sixth's capped count). |
+| [write_all](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/evidence.py#L739) | write_all(out: Path, plan: Plan) | Write every computed evidence file into 'out'; return the summary. |
 
 ## explore
 
-[code/seventh/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py)
+[code/seventh/explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py)
 
 ```text
 Attempting every change of the seventh seed from the empty state, round by round.
@@ -227,19 +227,19 @@ Derived (paper, `lean4/Seventh/Cost.lean`)
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [order](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L54) | order(state: MState) | A fixed order on states, for reproducible output. |
-| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L60) | state, change, outcome, beyond, xrx; methods: | One attempted change: the change, its outcome, and whether it makes some 'xrx' asserted.  'outcome' is the result (least writing) of the change within the bound; it is 'None' for an outcome beyond the bound ('beyond').  'xrx' says whether the outcome asserts some 'xrx' while the state asserts none. |
-| [Exit](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L76) | state, change; methods: | A frontier entry: an attempt that leaves the bound on terms (always "add a term"). |
-| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L84) | start, bound, rounds, depth, new_per_round, attempts_per_round, xrx_per_round, frontier, log; methods: last_new_round, awaiting | Everything recorded by 'explore'. |
-| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L108) | attempt(state: MState, change: Change, bound: int) | Attempt 'change' on 'state' and record what happens.  Every change is performed. |
-| [explore](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L117) | explore(start: MState, bound: int, rounds: int=100, keep_log: bool=False) | Explore from 'start' for 'rounds' rounds, keeping every result with at most 'bound' terms.  Round 'r' attempts every change on every result first reached in round 'r − 1'; the results first reached in round 'rounds' are kept but their changes are not attempted.  Any well-formed state without names may start, the empty state included. |
-| [performed](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L175) | performed(expl: Exploration) | Every change within the bound on every result whose changes were attempted.  Yields the result, the change, and the outcome (least writing), results in the order of their round and then the fixed order.  A result first reached in the last round has not had its changes attempted and is left out.  The outcome may be a result of an earlier round, of the same round, or of the next. |
-| [count_shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L194) | count_shortest_sequences(expl: Exploration) | How many shortest sequences of changes reach each explored result from the start.  A sequence is counted change by change: two changes on one result that differ (as listed) count as two, even when their outcomes are the same result.  Only the changes that raise the round by one are followed (a shortest sequence has no other); the count is exact for every result within the bound ('sequences_exact', a theorem of the paper).  Every outcome within the bound must be a result of a round at most one higher (the round of a result is its size, which rises by at most one), which is checked here; and every change that raises the round must be an addition, which is checked here too. |
-| [sequences_exact](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/explore.py#L219) | sequences_exact(expl: Exploration, state: MState) | Is the count of shortest sequences to 'state' exact within the bound on terms?  Always, for a result within the bound: a shortest sequence is additions only, so no state along it has more terms than the result. |
+| [order](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L54) | order(state: MState) | A fixed order on states, for reproducible output. |
+| [Attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L60) | state, change, outcome, beyond, xrx; methods: | One attempted change: the change, its outcome, and whether it makes some 'xrx' asserted.  'outcome' is the result (least writing) of the change within the bound; it is 'None' for an outcome beyond the bound ('beyond').  'xrx' says whether the outcome asserts some 'xrx' while the state asserts none. |
+| [Exit](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L76) | state, change; methods: | A frontier entry: an attempt that leaves the bound on terms (always "add a term"). |
+| [Exploration](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L84) | start, bound, rounds, depth, new_per_round, attempts_per_round, xrx_per_round, frontier, log; methods: last_new_round, awaiting | Everything recorded by 'explore'. |
+| [attempt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L108) | attempt(state: MState, change: Change, bound: int) | Attempt 'change' on 'state' and record what happens.  Every change is performed. |
+| [explore](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L117) | explore(start: MState, bound: int, rounds: int=100, keep_log: bool=False) | Explore from 'start' for 'rounds' rounds, keeping every result with at most 'bound' terms.  Round 'r' attempts every change on every result first reached in round 'r − 1'; the results first reached in round 'rounds' are kept but their changes are not attempted.  Any well-formed state without names may start, the empty state included. |
+| [performed](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L175) | performed(expl: Exploration) | Every change within the bound on every result whose changes were attempted.  Yields the result, the change, and the outcome (least writing), results in the order of their round and then the fixed order.  A result first reached in the last round has not had its changes attempted and is left out.  The outcome may be a result of an earlier round, of the same round, or of the next. |
+| [count_shortest_sequences](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L194) | count_shortest_sequences(expl: Exploration) | How many shortest sequences of changes reach each explored result from the start.  A sequence is counted change by change: two changes on one result that differ (as listed) count as two, even when their outcomes are the same result.  Only the changes that raise the round by one are followed (a shortest sequence has no other); the count is exact for every result within the bound ('sequences_exact', a theorem of the paper).  Every outcome within the bound must be a result of a round at most one higher (the round of a result is its size, which rises by at most one), which is checked here; and every change that raises the round must be an addition, which is checked here too. |
+| [sequences_exact](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/explore.py#L219) | sequences_exact(expl: Exploration, state: MState) | Is the count of shortest sequences to 'state' exact within the bound on terms?  Always, for a result within the bound: a shortest sequence is additions only, so no state along it has more terms than the result. |
 
 ## follows
 
-[code/seventh/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/follows.py)
+[code/seventh/follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/follows.py)
 
 ```text
 Statements about a counted state, and witnesses that they do not follow (seventh seed).
@@ -264,14 +264,14 @@ Cited from the fourth, fifth and sixth derivations (`fourth.follows`,
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [nothing_at_all](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/follows.py#L48) | nothing_at_all(state: MState) | There are no terms and nothing is asserted. |
-| [Verdict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/follows.py#L61) | statement, wording, in_given, holds_at, holds_round, fails_at, fails_round; methods: follows_within_bound, independent | Where a statement first holds and first fails in an exploration. |
-| [verdict](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/follows.py#L83) | verdict(expl: Exploration, statement: Callable[[MState], bool]) | Earliest results (round, then fixed order) where 'statement' holds / fails. |
-| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/follows.py#L103) | verdicts(expl: Exploration) | Verdicts for every statement tested. |
+| [nothing_at_all](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/follows.py#L48) | nothing_at_all(state: MState) | There are no terms and nothing is asserted. |
+| [Verdict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/follows.py#L61) | statement, wording, in_given, holds_at, holds_round, fails_at, fails_round; methods: follows_within_bound, independent | Where a statement first holds and first fails in an exploration. |
+| [verdict](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/follows.py#L83) | verdict(expl: Exploration, statement: Callable[[MState], bool]) | Earliest results (round, then fixed order) where 'statement' holds / fails. |
+| [verdicts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/follows.py#L103) | verdicts(expl: Exploration) | Verdicts for every statement tested. |
 
 ## invariants
 
-[code/seventh/invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/invariants.py)
+[code/seventh/invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/invariants.py)
 
 ```text
 What a change of the seventh seed keeps, and what it does not keep.
@@ -297,13 +297,13 @@ Cited from the fourth derivation (`fourth.invariants`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [size_moves_by_one](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/invariants.py#L31) | size_moves_by_one(state: MState, out: MState) | Is the size of 'out' exactly one above or one below the size of 'state'? |
-| [term_stays](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/invariants.py#L36) | term_stays(state: MState, out: MState) | If 'state' has a term, does 'out' have one? |
-| [lowered](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/invariants.py#L41) | lowered(state: MState, out: MState) | Which of the earlier derivations' kept counts and properties 'out' has below 'state'. |
+| [size_moves_by_one](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/invariants.py#L31) | size_moves_by_one(state: MState, out: MState) | Is the size of 'out' exactly one above or one below the size of 'state'? |
+| [term_stays](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/invariants.py#L36) | term_stays(state: MState, out: MState) | If 'state' has a term, does 'out' have one? |
+| [lowered](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/invariants.py#L41) | lowered(state: MState, out: MState) | Which of the earlier derivations' kept counts and properties 'out' has below 'state'. |
 
 ## leanreport
 
-[code/seventh/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/leanreport.py)
+[code/seventh/leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/leanreport.py)
 
 ```text
 `python -m seventh.leanreport`: build `lean4/` and record what the seventh library rests on.
@@ -321,12 +321,12 @@ Cited from the first derivation (`xry.leanreport`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [report](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/leanreport.py#L26) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build or the scan fails. |
-| [main](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/leanreport.py#L51) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
+| [report](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/leanreport.py#L26) | report(lean_dir: Path, runner: Runner=run) | The text of 'lean_axioms.txt'.  Raises if the build or the scan fails. |
+| [main](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/leanreport.py#L51) | main(argv: Sequence[str] \| None=None, runner: Runner=run) | Write the report and refresh the manifest. |
 
 ## orbits
 
-[code/seventh/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/orbits.py)
+[code/seventh/orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/orbits.py)
 
 ```text
 Counting the results of the seventh seed without listing them.
@@ -358,15 +358,15 @@ Cited from the first derivation (`xry.orbits`) and re-checked
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [count_results](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/orbits.py#L37) | count_results(n: int, degree: int) | Results with 'n' terms by total multiplicity '0..degree', up to rewriting. |
-| [layer_counts](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/orbits.py#L44) | layer_counts(upto: int) | How many results need exactly 'k' changes, for 'k = 0..upto', with no bound on terms.  A result of round 'k' has size 'k': at most 'k' terms and total multiplicity at most 'k'. |
-| [counts_within](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/orbits.py#L58) | counts_within(bound: int, rounds: int) | The results within 'bound' terms and 'rounds' rounds, by "terms/total" (non-zero counts only). |
-| [two_term_count](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/orbits.py#L68) | two_term_count(t: int) | Results with exactly two terms and total multiplicity 't', in closed form. |
-| [two_term_round_count](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/orbits.py#L76) | two_term_round_count(r: int) | Results of round 'r' with at most two terms, in closed form. |
+| [count_results](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/orbits.py#L37) | count_results(n: int, degree: int) | Results with 'n' terms by total multiplicity '0..degree', up to rewriting. |
+| [layer_counts](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/orbits.py#L44) | layer_counts(upto: int) | How many results need exactly 'k' changes, for 'k = 0..upto', with no bound on terms.  A result of round 'k' has size 'k': at most 'k' terms and total multiplicity at most 'k'. |
+| [counts_within](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/orbits.py#L58) | counts_within(bound: int, rounds: int) | The results within 'bound' terms and 'rounds' rounds, by "terms/total" (non-zero counts only). |
+| [two_term_count](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/orbits.py#L68) | two_term_count(t: int) | Results with exactly two terms and total multiplicity 't', in closed form. |
+| [two_term_round_count](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/orbits.py#L76) | two_term_round_count(r: int) | Results of round 'r' with at most two terms, in closed form. |
 
 ## reach
 
-[code/seventh/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/reach.py)
+[code/seventh/reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/reach.py)
 
 ```text
 Reachability between results under the seventh seed: a term decides.
@@ -400,15 +400,15 @@ Computed
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/reach.py#L41) | reachable(s: MState, t: MState) | Is 't' reachable from 's' by changes of the seventh seed (both well formed, no names)? |
-| [mutual](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/reach.py#L48) | mutual(s: MState, t: MState) | Do 's' and 't' reach each other? |
-| [reachable_by_search](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/reach.py#L53) | reachable_by_search(s: MState, bound: int, rounds: int) | Every result (least writing) reached from 's' within 'bound' terms and 'rounds' changes. |
-| [reach_graph](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/reach.py#L73) | reach_graph(expl: Exploration) | The changes among the results of 'expl', as a graph.  Every result (the last round's included) gets every change whose outcome is a result of the exploration; outcomes outside it are dropped, so every path in the graph is a sequence of changes. |
-| [reachable_in_graph](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/reach.py#L95) | reachable_in_graph(graph: dict[MState, tuple[MState, ...]], s: MState) | Every node of 'graph' reached from 's' along its edges ('s' included). |
+| [reachable](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/reach.py#L41) | reachable(s: MState, t: MState) | Is 't' reachable from 's' by changes of the seventh seed (both well formed, no names)? |
+| [mutual](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/reach.py#L48) | mutual(s: MState, t: MState) | Do 's' and 't' reach each other? |
+| [reachable_by_search](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/reach.py#L53) | reachable_by_search(s: MState, bound: int, rounds: int) | Every result (least writing) reached from 's' within 'bound' terms and 'rounds' changes. |
+| [reach_graph](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/reach.py#L73) | reach_graph(expl: Exploration) | The changes among the results of 'expl', as a graph.  Every result (the last round's included) gets every change whose outcome is a result of the exploration; outcomes outside it are dropped, so every path in the graph is a sequence of changes. |
+| [reachable_in_graph](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/reach.py#L95) | reachable_in_graph(graph: dict[MState, tuple[MState, ...]], s: MState) | Every node of 'graph' reached from 's' along its edges ('s' included). |
 
 ## state
 
-[code/seventh/state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/state.py)
+[code/seventh/state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/state.py)
 
 ```text
 Counted states without names, and the empty beginning (seventh seed).
@@ -448,9 +448,9 @@ Defined here
 
 | Definition | Signature or fields | Source documentation |
 | --- | --- | --- |
-| [empty](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/state.py#L64) | empty() | What is given: no terms, nothing asserted, no names. |
-| [has_term](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/state.py#L69) | has_term(state: MState) | Does 'state' have at least one term? |
-| [added](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/state.py#L74) | added(state: MState) | How many terms and assertions (counted with multiplicity) 'state' adds to what is given.  Nothing is given, so a state adds all of its terms and all of its assertions; nothing is ever negative. |
-| [written](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/state.py#L83) | written(state: MState) | The state written in the seed's notation; the empty state in words. |
-| [forget_names](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/state.py#L90) | forget_names(state: MState) | A state of the sixth seed read as a state of the seventh: the names dropped. |
-| [name_terms](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventh/state.py#L95) | name_terms(state: MState, c: int) | A state of the seventh seed read as a state of the sixth: both names on the term 'c'. |
+| [empty](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/state.py#L64) | empty() | What is given: no terms, nothing asserted, no names. |
+| [has_term](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/state.py#L69) | has_term(state: MState) | Does 'state' have at least one term? |
+| [added](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/state.py#L74) | added(state: MState) | How many terms and assertions (counted with multiplicity) 'state' adds to what is given.  Nothing is given, so a state adds all of its terms and all of its assertions; nothing is ever negative. |
+| [written](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/state.py#L83) | written(state: MState) | The state written in the seed's notation; the empty state in words. |
+| [forget_names](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/state.py#L90) | forget_names(state: MState) | A state of the sixth seed read as a state of the seventh: the names dropped. |
+| [name_terms](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventh/state.py#L95) | name_terms(state: MState, c: int) | A state of the seventh seed read as a state of the sixth: both names on the term 'c'. |

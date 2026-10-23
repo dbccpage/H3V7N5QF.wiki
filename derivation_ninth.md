@@ -1,6 +1,6 @@
 # Derivation 9: ninth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows from nothing with two relations: counted assertions, four kinds of change, and an empty beginning**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [eighth](derivation_eighth) |
-| Input seed | [prompt/ninth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/ninth/seed_prompt.md) |
-| Task | [prompt/ninth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/ninth/prompt.md) |
-| Findings paper | [paper/ninth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/ninth/paper.md) |
-| Claim ledger | [paper/ninth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/ninth/claim_ledger.md) |
-| Change history | [paper/ninth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/ninth/change_log.md) |
+| Input seed | [prompt/ninth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/ninth/seed_prompt.md) |
+| Task | [prompt/ninth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/ninth/prompt.md) |
+| Findings paper | [paper/ninth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/ninth/paper.md) |
+| Claim ledger | [paper/ninth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/ninth/claim_ledger.md) |
+| Change history | [paper/ninth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/ninth/change_log.md) |
 | Python package | `ninth`; 12 tracked files |
 | Lean package / library | `lean4` / `Ninth`; 8 tracked Lean files |
 | Test files / named definitions | 9 / 46; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/ninth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/ninth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/ninth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/ninth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. The ninth seed is the eighth (a second relation: an assertion is `xry` or
 >    `xsy`) with the seventh's beginning (nothing given: no terms, nothing
@@ -118,78 +118,78 @@ Python package dependencies found in imports: `eighth`, `fifth`, `fourth`, `seve
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/__init__.py) | ninth: the seed of 'prompt/ninth/seed_prompt.md', two relations and nothing given. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/__main__.py) | 'python -m ninth': regenerate the computed files of 'evidence/ninth/'.; Names: run_ok, reach_ok, census_ok, shared_ok, main |
-| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/changes.py) | Changes of the ninth seed: the eighth's four kinds over two relations, from a state that may be empty.; Names: is_addition, first_changes, attempt_counts |
-| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/cost.py) | The fewest changes that reach a result, in closed form, under the ninth seed.; Names: cost, part_costs, cost_eighth, raises_by_one |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/evidence.py) | Writes 'evidence/ninth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, attempt_record, write_given, result_rows, added_rows, frontier_rows, ChangeCheck, check_changes, one_term_binomial, compare_with_seventh, seventh_ok, compare_with_eighth, eighth_ok, write_run, write_census, write_log, write_reach, write_counts, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/explore.py) | Attempting every change of the ninth seed from the empty state, round by round.; Names: order, Attempt, Exit, Exploration, attempt, explore, performed, count_shortest_sequences, sequences_exact |
-| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/follows.py) | Statements about a two-relation state, and witnesses that they do not follow (ninth seed).; Names: nothing_at_all, unchanged_by_exchange, Verdict, verdict, verdicts |
-| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/invariants.py) | What a change of the ninth seed keeps, and what it does not keep.; Names: size_moves_by_one, term_stays |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/leanreport.py) | 'python -m ninth.leanreport': build 'lean4/' and record what the ninth library rests on.; Names: report, main |
-| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/orbits.py) | Counting the results of the ninth seed without listing them.; Names: count_results, layer_counts, counts_within, one_term_count, two_term_count, two_term_round_count, agreeing_count, agreeing_within, one_term_sequences |
-| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/reach.py) | Reachability between results under the ninth seed: a term decides, whatever either relation says.; Names: reachable, reachable_on_part, mutual, reachable_by_search, reach_graph, reachable_in_graph |
-| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/ninth/state.py) | Two-relation states without names, and the empty beginning (ninth seed).; Names: empty, has_term, added, written, forget_names, name_terms, swap, of_s, nothing_in |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/__init__.py) | ninth: the seed of 'prompt/ninth/seed_prompt.md', two relations and nothing given. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/__main__.py) | 'python -m ninth': regenerate the computed files of 'evidence/ninth/'.; Names: run_ok, reach_ok, census_ok, shared_ok, main |
+| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/changes.py) | Changes of the ninth seed: the eighth's four kinds over two relations, from a state that may be empty.; Names: is_addition, first_changes, attempt_counts |
+| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/cost.py) | The fewest changes that reach a result, in closed form, under the ninth seed.; Names: cost, part_costs, cost_eighth, raises_by_one |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/evidence.py) | Writes 'evidence/ninth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, attempt_record, write_given, result_rows, added_rows, frontier_rows, ChangeCheck, check_changes, one_term_binomial, compare_with_seventh, seventh_ok, compare_with_eighth, eighth_ok, write_run, write_census, write_log, write_reach, write_counts, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/explore.py) | Attempting every change of the ninth seed from the empty state, round by round.; Names: order, Attempt, Exit, Exploration, attempt, explore, performed, count_shortest_sequences, sequences_exact |
+| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/follows.py) | Statements about a two-relation state, and witnesses that they do not follow (ninth seed).; Names: nothing_at_all, unchanged_by_exchange, Verdict, verdict, verdicts |
+| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/invariants.py) | What a change of the ninth seed keeps, and what it does not keep.; Names: size_moves_by_one, term_stays |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/leanreport.py) | 'python -m ninth.leanreport': build 'lean4/' and record what the ninth library rests on.; Names: report, main |
+| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/orbits.py) | Counting the results of the ninth seed without listing them.; Names: count_results, layer_counts, counts_within, one_term_count, two_term_count, two_term_round_count, agreeing_count, agreeing_within, one_term_sequences |
+| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/reach.py) | Reachability between results under the ninth seed: a term decides, whatever either relation says.; Names: reachable, reachable_on_part, mutual, reachable_by_search, reach_graph, reachable_in_graph |
+| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/ninth/state.py) | Two-relation states without names, and the empty beginning (ninth seed).; Names: empty, has_term, added, written, forget_names, name_terms, swap, of_s, nothing_in |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/generate_ninth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/generate_ninth.py)
-- [code/lean_report_ninth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_ninth.py)
+- [code/generate_ninth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/generate_ninth.py)
+- [code/lean_report_ninth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_ninth.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/MANIFEST.sha256)
-- [added_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/added_bound2_rounds12.csv)
-- [added_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/added_bound3_rounds9.csv)
-- [added_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/added_bound5_rounds8.csv)
-- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/attempts_bound2_rounds3.jsonl)
-- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/counts.csv)
-- [follows_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/follows_bound2_rounds12.csv)
-- [follows_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/follows_bound3_rounds9.csv)
-- [follows_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/follows_bound5_rounds8.csv)
-- [frontier_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/frontier_bound2_rounds12.csv)
-- [frontier_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/frontier_bound3_rounds9.csv)
-- [frontier_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/frontier_bound5_rounds8.csv)
-- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/given.json)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/lean_axioms.txt)
-- [reach_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/reach_bound3_rounds5.csv)
-- [results_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/results_bound2_rounds12.csv)
-- [results_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/results_bound3_rounds9.csv)
-- [results_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/results_bound5_rounds8.csv)
-- [rounds_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/rounds_bound2_rounds12.csv)
-- [rounds_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/rounds_bound3_rounds9.csv)
-- [rounds_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/rounds_bound5_rounds8.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/ninth/summary.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/MANIFEST.sha256)
+- [added_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/added_bound2_rounds12.csv)
+- [added_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/added_bound3_rounds9.csv)
+- [added_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/added_bound5_rounds8.csv)
+- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/attempts_bound2_rounds3.jsonl)
+- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/counts.csv)
+- [follows_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/follows_bound2_rounds12.csv)
+- [follows_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/follows_bound3_rounds9.csv)
+- [follows_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/follows_bound5_rounds8.csv)
+- [frontier_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/frontier_bound2_rounds12.csv)
+- [frontier_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/frontier_bound3_rounds9.csv)
+- [frontier_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/frontier_bound5_rounds8.csv)
+- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/given.json)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/lean_axioms.txt)
+- [reach_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/reach_bound3_rounds5.csv)
+- [results_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/results_bound2_rounds12.csv)
+- [results_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/results_bound3_rounds9.csv)
+- [results_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/results_bound5_rounds8.csv)
+- [rounds_bound2_rounds12.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/rounds_bound2_rounds12.csv)
+- [rounds_bound3_rounds9.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/rounds_bound3_rounds9.csv)
+- [rounds_bound5_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/rounds_bound5_rounds8.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/ninth/summary.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/Ninth.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth.lean)
-- [lean4/Ninth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth/Axioms.lean)
-- [lean4/Ninth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth/Compare.lean)
-- [lean4/Ninth/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth/Cost.lean)
-- [lean4/Ninth/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth/Reach.lean)
-- [lean4/Ninth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth/Rename.lean)
-- [lean4/Ninth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth/State.lean)
-- [lean4/Ninth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Ninth/Step.lean)
+- [lean4/Ninth.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth.lean)
+- [lean4/Ninth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth/Axioms.lean)
+- [lean4/Ninth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth/Compare.lean)
+- [lean4/Ninth/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth/Cost.lean)
+- [lean4/Ninth/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth/Reach.lean)
+- [lean4/Ninth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth/Rename.lean)
+- [lean4/Ninth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth/State.lean)
+- [lean4/Ninth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Ninth/Step.lean)
 
 ## Test source files
 
-- [tests/test_ninth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_changes.py): 3 statically named test definitions.
-- [tests/test_ninth_cost_reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_cost_reach.py): 4 statically named test definitions.
-- [tests/test_ninth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_evidence.py): 20 statically named test definitions.
-- [tests/test_ninth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_explore.py): 6 statically named test definitions.
-- [tests/test_ninth_follows_invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_follows_invariants.py): 2 statically named test definitions.
-- [tests/test_ninth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_launchers.py): 1 statically named test definitions.
-- [tests/test_ninth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_leanreport.py): 3 statically named test definitions.
-- [tests/test_ninth_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_orbits.py): 3 statically named test definitions.
-- [tests/test_ninth_state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_ninth_state.py): 4 statically named test definitions.
+- [tests/test_ninth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_changes.py): 3 statically named test definitions.
+- [tests/test_ninth_cost_reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_cost_reach.py): 4 statically named test definitions.
+- [tests/test_ninth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_evidence.py): 20 statically named test definitions.
+- [tests/test_ninth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_explore.py): 6 statically named test definitions.
+- [tests/test_ninth_follows_invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_follows_invariants.py): 2 statically named test definitions.
+- [tests/test_ninth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_launchers.py): 1 statically named test definitions.
+- [tests/test_ninth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_leanreport.py): 3 statically named test definitions.
+- [tests/test_ninth_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_orbits.py): 3 statically named test definitions.
+- [tests/test_ninth_state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_ninth_state.py): 4 statically named test definitions.
 
 ## Further source navigation
 
-- [research/ninth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/ninth/reading_the_seed.md)
+- [research/ninth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/ninth/reading_the_seed.md)
 
 Related: [Evidence and provenance](evidence_and_provenance), [Lean verification](lean_verification), [Open obligations](limitations_and_open_obligations).

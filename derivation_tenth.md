@@ -1,6 +1,6 @@
 # Derivation 10: tenth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows once every change records a leftover**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [ninth](derivation_ninth) |
-| Input seed | [prompt/tenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/tenth/seed_prompt.md) |
-| Task | [prompt/tenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/tenth/prompt.md) |
-| Findings paper | [paper/tenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/tenth/paper.md) |
-| Claim ledger | [paper/tenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/tenth/claim_ledger.md) |
-| Change history | [paper/tenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/tenth/change_log.md) |
+| Input seed | [prompt/tenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/tenth/seed_prompt.md) |
+| Task | [prompt/tenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/tenth/prompt.md) |
+| Findings paper | [paper/tenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/tenth/paper.md) |
+| Claim ledger | [paper/tenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/tenth/claim_ledger.md) |
+| Change history | [paper/tenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/tenth/change_log.md) |
 | Python package | `tenth`; 12 tracked files |
 | Lean package / library | `lean4` / `Tenth`; 6 tracked Lean files |
 | Test files / named definitions | 7 / 22; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/tenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/tenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/tenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/tenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. The tenth seed is the ninth (nothing given, two relations, four kinds,
 >    nothing forbidden) with one passage added: after every change, record what
@@ -92,66 +92,66 @@ Python package dependencies found in imports: `ninth`, `xry`. This is syntactic 
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/__init__.py) | tenth: the seed of 'prompt/tenth/seed_prompt.md', leftover outcomes on the ninth's changes. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/__main__.py) | 'python -m tenth': regenerate the computed files of 'evidence/tenth/'.; Names: run_ok, main |
-| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/changes.py) | Changes of the tenth seed: the ninth's four kinds, each with a leftover outcome.; Names: leftover_counts, other_clears, tagged_perform |
-| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/cost.py) | The fewest changes that reach a result, under the tenth seed.; Names: tagged_cost |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/evidence.py) | Writes 'evidence/tenth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, compare_with_ninth, ninth_ok, write_given, write_leftovers, leftover_summary, leftovers_ok, write_run, write_tagged, tagged_ok, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/explore.py) | Attempting every change of the tenth seed, recording leftover, and the unchosen tagged reading.; Names: Attempt, attempt, Exploration, explore, performed, count_shortest_sequences, leftover_performed, TaggedExploration, tagged_order, explore_tagged, tagged_performed |
-| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/follows.py) | Statements about leftover, and witnesses that they do not follow (tenth seed).; Names: leaves_nothing, leaves_clearable, leaves_uncleared, LeftoverVerdict, verdicts, leftover_verdicts |
-| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/invariants.py) | Checks that leftover outcomes split the ninth's changes as declared.; Names: bare, bare_criterion, LeftoverCheck, check_leftovers |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/leanreport.py) | 'python -m tenth.leanreport': build 'lean4/' and record what the tenth library rests on.; Names: report, main |
-| [leftover.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/leftover.py) | Leftover outcomes of a change of the tenth seed.; Names: LeftOver, other_relation, clearing_change, restores_in_one, leftover_of |
-| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/reach.py) | Reachability between results of the tenth seed.; Names: tagged_reachable |
-| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/tenth/state.py) | Two-relation states without names, and the unchosen tagged reading (tenth seed).; Names: Tagged, tagged_start |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/__init__.py) | tenth: the seed of 'prompt/tenth/seed_prompt.md', leftover outcomes on the ninth's changes. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/__main__.py) | 'python -m tenth': regenerate the computed files of 'evidence/tenth/'.; Names: run_ok, main |
+| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/changes.py) | Changes of the tenth seed: the ninth's four kinds, each with a leftover outcome.; Names: leftover_counts, other_clears, tagged_perform |
+| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/cost.py) | The fewest changes that reach a result, under the tenth seed.; Names: tagged_cost |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/evidence.py) | Writes 'evidence/tenth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, compare_with_ninth, ninth_ok, write_given, write_leftovers, leftover_summary, leftovers_ok, write_run, write_tagged, tagged_ok, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/explore.py) | Attempting every change of the tenth seed, recording leftover, and the unchosen tagged reading.; Names: Attempt, attempt, Exploration, explore, performed, count_shortest_sequences, leftover_performed, TaggedExploration, tagged_order, explore_tagged, tagged_performed |
+| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/follows.py) | Statements about leftover, and witnesses that they do not follow (tenth seed).; Names: leaves_nothing, leaves_clearable, leaves_uncleared, LeftoverVerdict, verdicts, leftover_verdicts |
+| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/invariants.py) | Checks that leftover outcomes split the ninth's changes as declared.; Names: bare, bare_criterion, LeftoverCheck, check_leftovers |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/leanreport.py) | 'python -m tenth.leanreport': build 'lean4/' and record what the tenth library rests on.; Names: report, main |
+| [leftover.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/leftover.py) | Leftover outcomes of a change of the tenth seed.; Names: LeftOver, other_relation, clearing_change, restores_in_one, leftover_of |
+| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/reach.py) | Reachability between results of the tenth seed.; Names: tagged_reachable |
+| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/tenth/state.py) | Two-relation states without names, and the unchosen tagged reading (tenth seed).; Names: Tagged, tagged_start |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/generate_tenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/generate_tenth.py)
-- [code/lean_report_tenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_tenth.py)
+- [code/generate_tenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/generate_tenth.py)
+- [code/lean_report_tenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_tenth.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/MANIFEST.sha256)
-- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/attempts_bound2_rounds3.jsonl)
-- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/given.json)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/lean_axioms.txt)
-- [leftovers_bound2_rounds3.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/leftovers_bound2_rounds3.csv)
-- [leftovers_bound2_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/leftovers_bound2_rounds8.csv)
-- [leftovers_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/leftovers_bound3_rounds5.csv)
-- [leftovers_bound3_rounds6.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/leftovers_bound3_rounds6.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/summary.json)
-- [summary_bound2_rounds3.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/summary_bound2_rounds3.json)
-- [summary_bound2_rounds8.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/summary_bound2_rounds8.json)
-- [summary_bound3_rounds5.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/summary_bound3_rounds5.json)
-- [summary_bound3_rounds6.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/summary_bound3_rounds6.json)
-- [tagged.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/tenth/tagged.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/MANIFEST.sha256)
+- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/attempts_bound2_rounds3.jsonl)
+- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/given.json)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/lean_axioms.txt)
+- [leftovers_bound2_rounds3.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/leftovers_bound2_rounds3.csv)
+- [leftovers_bound2_rounds8.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/leftovers_bound2_rounds8.csv)
+- [leftovers_bound3_rounds5.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/leftovers_bound3_rounds5.csv)
+- [leftovers_bound3_rounds6.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/leftovers_bound3_rounds6.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/summary.json)
+- [summary_bound2_rounds3.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/summary_bound2_rounds3.json)
+- [summary_bound2_rounds8.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/summary_bound2_rounds8.json)
+- [summary_bound3_rounds5.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/summary_bound3_rounds5.json)
+- [summary_bound3_rounds6.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/summary_bound3_rounds6.json)
+- [tagged.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/tenth/tagged.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/Tenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Tenth.lean)
-- [lean4/Tenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Tenth/Axioms.lean)
-- [lean4/Tenth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Tenth/Compare.lean)
-- [lean4/Tenth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Tenth/Rename.lean)
-- [lean4/Tenth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Tenth/State.lean)
-- [lean4/Tenth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Tenth/Step.lean)
+- [lean4/Tenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Tenth.lean)
+- [lean4/Tenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Tenth/Axioms.lean)
+- [lean4/Tenth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Tenth/Compare.lean)
+- [lean4/Tenth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Tenth/Rename.lean)
+- [lean4/Tenth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Tenth/State.lean)
+- [lean4/Tenth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Tenth/Step.lean)
 
 ## Test source files
 
-- [tests/test_tenth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_tenth_changes.py): 3 statically named test definitions.
-- [tests/test_tenth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_tenth_evidence.py): 9 statically named test definitions.
-- [tests/test_tenth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_tenth_explore.py): 2 statically named test definitions.
-- [tests/test_tenth_follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_tenth_follows.py): 1 statically named test definitions.
-- [tests/test_tenth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_tenth_launchers.py): 1 statically named test definitions.
-- [tests/test_tenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_tenth_leanreport.py): 3 statically named test definitions.
-- [tests/test_tenth_leftover.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_tenth_leftover.py): 3 statically named test definitions.
+- [tests/test_tenth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_tenth_changes.py): 3 statically named test definitions.
+- [tests/test_tenth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_tenth_evidence.py): 9 statically named test definitions.
+- [tests/test_tenth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_tenth_explore.py): 2 statically named test definitions.
+- [tests/test_tenth_follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_tenth_follows.py): 1 statically named test definitions.
+- [tests/test_tenth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_tenth_launchers.py): 1 statically named test definitions.
+- [tests/test_tenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_tenth_leanreport.py): 3 statically named test definitions.
+- [tests/test_tenth_leftover.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_tenth_leftover.py): 3 statically named test definitions.
 
 ## Further source navigation
 
-- [research/tenth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/tenth/reading_the_seed.md)
+- [research/tenth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/tenth/reading_the_seed.md)
 
 Related: [Evidence and provenance](evidence_and_provenance), [Lean verification](lean_verification), [Open obligations](limitations_and_open_obligations).

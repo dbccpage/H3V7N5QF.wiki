@@ -42,4 +42,4 @@ The blindness record notes prefix-based shell denials do not prevent every possi
 
 Scores use HIT, PARTIAL, and MISS against frozen items. They can expose an assumed reading or an unaddressed subclaim even when much of a prediction holds. A score is not a new theorem, proof of causal learning, or authorization for an unlimited next rung.
 
-Sources: [rulings](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/climbing/rulings.md), [blindness record](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/climbing/blindness.md), [launch protocol](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/meta/climbing/launch.md).
+Sources: [rulings](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/climbing/rulings.md), [blindness record](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/climbing/blindness.md), [launch protocol](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/meta/climbing/launch.md).

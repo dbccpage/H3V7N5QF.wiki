@@ -1,6 +1,6 @@
 # Derivation 18: eighteenth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows when a different writing is a different result**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [first](derivation_first) |
-| Input seed | [prompt/eighteenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/eighteenth/seed_prompt.md) |
-| Task | [prompt/eighteenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/eighteenth/prompt.md) |
-| Findings paper | [paper/eighteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/eighteenth/paper.md) |
-| Claim ledger | [paper/eighteenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/eighteenth/claim_ledger.md) |
-| Change history | [paper/eighteenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/eighteenth/change_log.md) |
+| Input seed | [prompt/eighteenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/eighteenth/seed_prompt.md) |
+| Task | [prompt/eighteenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/eighteenth/prompt.md) |
+| Findings paper | [paper/eighteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/eighteenth/paper.md) |
+| Claim ledger | [paper/eighteenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/eighteenth/claim_ledger.md) |
+| Change history | [paper/eighteenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/eighteenth/change_log.md) |
 | Python package | `eighteenth`; 6 tracked files |
 | Lean package / library | `lean4` / `Eighteenth`; 3 tracked Lean files |
 | Test files / named definitions | 2 / 12; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/eighteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/eighteenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/eighteenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/eighteenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. The seed is the base seed with one sentence reworded. Two results that
 >    differ only in how their terms are written are different results.
@@ -85,38 +85,38 @@ Python package dependencies found in imports: `xry`. This is syntactic dependenc
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/eighteenth/__init__.py) | Eighteenth derivation: a different writing is a different result. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/eighteenth/__main__.py) | 'python -m eighteenth': write 'evidence/eighteenth/' or check it regenerates.; Names: main |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/eighteenth/evidence.py) | Evidence that a different writing is a different result.; Names: WritingCheck, base_count, audit, letter_supply_grows, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/eighteenth/explore.py) | Exploration that does not rewrite a result into another writing.; Names: WrittenAttempt, WrittenExploration, explore_written, answer_other_writing |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/eighteenth/leanreport.py) | Build the eighteenth library and record the axioms of its cited theorems.; Names: report, main |
-| [writing.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/eighteenth/writing.py) | Sameness when a writing is part of the result.; Names: same_written, orbit, orbit_size, aut_size, orbit_splits_factorial, letter_supply |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/eighteenth/__init__.py) | Eighteenth derivation: a different writing is a different result. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/eighteenth/__main__.py) | 'python -m eighteenth': write 'evidence/eighteenth/' or check it regenerates.; Names: main |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/eighteenth/evidence.py) | Evidence that a different writing is a different result.; Names: WritingCheck, base_count, audit, letter_supply_grows, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/eighteenth/explore.py) | Exploration that does not rewrite a result into another writing.; Names: WrittenAttempt, WrittenExploration, explore_written, answer_other_writing |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/eighteenth/leanreport.py) | Build the eighteenth library and record the axioms of its cited theorems.; Names: report, main |
+| [writing.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/eighteenth/writing.py) | Sameness when a writing is part of the result.; Names: same_written, orbit, orbit_size, aut_size, orbit_splits_factorial, letter_supply |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/lean_report_eighteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_eighteenth.py)
-- [code/run_eighteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/run_eighteenth.py)
+- [code/lean_report_eighteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_eighteenth.py)
+- [code/run_eighteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/run_eighteenth.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/eighteenth/MANIFEST.sha256)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/eighteenth/lean_axioms.txt)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/eighteenth/summary.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/eighteenth/MANIFEST.sha256)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/eighteenth/lean_axioms.txt)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/eighteenth/summary.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/Eighteenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Eighteenth.lean)
-- [lean4/Eighteenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Eighteenth/Axioms.lean)
-- [lean4/Eighteenth/Writing.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Eighteenth/Writing.lean)
+- [lean4/Eighteenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Eighteenth.lean)
+- [lean4/Eighteenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Eighteenth/Axioms.lean)
+- [lean4/Eighteenth/Writing.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Eighteenth/Writing.lean)
 
 ## Test source files
 
-- [tests/test_eighteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_eighteenth.py): 9 statically named test definitions.
-- [tests/test_eighteenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_eighteenth_leanreport.py): 3 statically named test definitions.
+- [tests/test_eighteenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_eighteenth.py): 9 statically named test definitions.
+- [tests/test_eighteenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_eighteenth_leanreport.py): 3 statically named test definitions.
 
 ## Further source navigation
 

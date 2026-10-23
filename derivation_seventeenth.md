@@ -1,6 +1,6 @@
 # Derivation 17: seventeenth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows when `xrx` is not forbidden, and is still obstructed**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [first](derivation_first) |
-| Input seed | [prompt/seventeenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/seventeenth/seed_prompt.md) |
-| Task | [prompt/seventeenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/seventeenth/prompt.md) |
-| Findings paper | [paper/seventeenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/seventeenth/paper.md) |
-| Claim ledger | [paper/seventeenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/seventeenth/claim_ledger.md) |
-| Change history | [paper/seventeenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/seventeenth/change_log.md) |
+| Input seed | [prompt/seventeenth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/seventeenth/seed_prompt.md) |
+| Task | [prompt/seventeenth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/seventeenth/prompt.md) |
+| Findings paper | [paper/seventeenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/seventeenth/paper.md) |
+| Claim ledger | [paper/seventeenth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/seventeenth/claim_ledger.md) |
+| Change history | [paper/seventeenth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/seventeenth/change_log.md) |
 | Python package | `seventeenth`; 6 tracked files |
 | Lean package / library | `lean4` / `Seventeenth`; 8 tracked Lean files |
 | Test files / named definitions | 3 / 19; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/seventeenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/seventeenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/seventeenth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/seventeenth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. The seed is the base seed with one sentence struck: "For no term `x` may
 >    `xrx` be asserted." The obstruction paragraph is unchanged. A change that
@@ -96,49 +96,49 @@ Python package dependencies found in imports: `xry`. This is syntactic dependenc
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventeenth/__init__.py) | seventeenth: the base seed with the ban on 'xrx' struck. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventeenth/__main__.py) | 'python -m seventeenth': regenerate 'evidence/seventeenth/'.; Names: main |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventeenth/evidence.py) | Checks and the regenerable files of 'evidence/seventeenth/'.; Names: LoopCheck, disagreements, check_bounds, passes, result_rows, Plan, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventeenth/explore.py) | The two explorations: do not enter an obstructed change, or perform it.; Names: StepRecord, Closure, closure, closure_unobstructed, closure_perform, loopfree_states, by_cost, identified, added_loop, with_loop, with_other_loop, loopy_witness |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventeenth/leanreport.py) | 'python -m seventeenth.leanreport': build 'lean4/' and record what the seventeenth library rests on.; Names: report, main |
-| [loop.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/seventeenth/loop.py) | Whether a state asserts some 'xrx', and the two readings of "makes".; Names: has_xrx, obstructed_m1, outcome_has_xrx, readings_agree |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventeenth/__init__.py) | seventeenth: the base seed with the ban on 'xrx' struck. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventeenth/__main__.py) | 'python -m seventeenth': regenerate 'evidence/seventeenth/'.; Names: main |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventeenth/evidence.py) | Checks and the regenerable files of 'evidence/seventeenth/'.; Names: LoopCheck, disagreements, check_bounds, passes, result_rows, Plan, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventeenth/explore.py) | The two explorations: do not enter an obstructed change, or perform it.; Names: StepRecord, Closure, closure, closure_unobstructed, closure_perform, loopfree_states, by_cost, identified, added_loop, with_loop, with_other_loop, loopy_witness |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventeenth/leanreport.py) | 'python -m seventeenth.leanreport': build 'lean4/' and record what the seventeenth library rests on.; Names: report, main |
+| [loop.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/seventeenth/loop.py) | Whether a state asserts some 'xrx', and the two readings of "makes".; Names: has_xrx, obstructed_m1, outcome_has_xrx, readings_agree |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/lean_report_seventeenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_seventeenth.py)
-- [code/run_seventeenth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/run_seventeenth.py)
+- [code/lean_report_seventeenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_seventeenth.py)
+- [code/run_seventeenth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/run_seventeenth.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/seventeenth/MANIFEST.sha256)
-- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/seventeenth/attempts_bound2_rounds3.jsonl)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/seventeenth/lean_axioms.txt)
-- [results_bound3_rounds6.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/seventeenth/results_bound3_rounds6.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/seventeenth/summary.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/seventeenth/MANIFEST.sha256)
+- [attempts_bound2_rounds3.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/seventeenth/attempts_bound2_rounds3.jsonl)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/seventeenth/lean_axioms.txt)
+- [results_bound3_rounds6.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/seventeenth/results_bound3_rounds6.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/seventeenth/summary.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/Seventeenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth.lean)
-- [lean4/Seventeenth/Answers.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth/Answers.lean)
-- [lean4/Seventeenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth/Axioms.lean)
-- [lean4/Seventeenth/Embed.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth/Embed.lean)
-- [lean4/Seventeenth/Perform.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth/Perform.lean)
-- [lean4/Seventeenth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth/Rename.lean)
-- [lean4/Seventeenth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth/State.lean)
-- [lean4/Seventeenth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Seventeenth/Step.lean)
+- [lean4/Seventeenth.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth.lean)
+- [lean4/Seventeenth/Answers.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth/Answers.lean)
+- [lean4/Seventeenth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth/Axioms.lean)
+- [lean4/Seventeenth/Embed.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth/Embed.lean)
+- [lean4/Seventeenth/Perform.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth/Perform.lean)
+- [lean4/Seventeenth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth/Rename.lean)
+- [lean4/Seventeenth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth/State.lean)
+- [lean4/Seventeenth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Seventeenth/Step.lean)
 
 ## Test source files
 
-- [tests/test_seventeenth_core.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_seventeenth_core.py): 10 statically named test definitions.
-- [tests/test_seventeenth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_seventeenth_evidence.py): 5 statically named test definitions.
-- [tests/test_seventeenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_seventeenth_leanreport.py): 4 statically named test definitions.
+- [tests/test_seventeenth_core.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_seventeenth_core.py): 10 statically named test definitions.
+- [tests/test_seventeenth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_seventeenth_evidence.py): 5 statically named test definitions.
+- [tests/test_seventeenth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_seventeenth_leanreport.py): 4 statically named test definitions.
 
 ## Further source navigation
 
-- [research/seventeenth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/seventeenth/reading_the_seed.md)
+- [research/seventeenth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/seventeenth/reading_the_seed.md)
 
 Related: [Evidence and provenance](evidence_and_provenance), [Lean verification](lean_verification), [Open obligations](limitations_and_open_obligations).

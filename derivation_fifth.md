@@ -1,6 +1,6 @@
 # Derivation 5: fifth
 
-Source edition: [`9da201991011`](https://github.com/dbccpage/H3V7N5QF/commit/9da20199101160aadf0aa3f66ec51e6652cdc008), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
+Source edition: [`e850806c8369`](https://github.com/dbccpage/H3V7N5QF/commit/e850806c83696d298db5c1aa9b2af65d886c0e62), reviewed 2026-10-23. Source inventory, not a fresh proof or full-suite receipt. [Review scope](review_scope_and_findings).
 
 Paper title: **What follows from `arb` once, no `xrx`, counted assertions, and four kinds of change**.
 
@@ -13,11 +13,11 @@ This reference describes a published source record, not a newly executed derivat
 | Item | Snapshot source |
 | --- | --- |
 | Seed parent | [fourth](derivation_fourth) |
-| Input seed | [prompt/fifth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/fifth/seed_prompt.md) |
-| Task | [prompt/fifth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/prompt/fifth/prompt.md) |
-| Findings paper | [paper/fifth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/fifth/paper.md) |
-| Claim ledger | [paper/fifth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/fifth/claim_ledger.md) |
-| Change history | [paper/fifth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/fifth/change_log.md) |
+| Input seed | [prompt/fifth/seed_prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/fifth/seed_prompt.md) |
+| Task | [prompt/fifth/prompt.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/prompt/fifth/prompt.md) |
+| Findings paper | [paper/fifth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/fifth/paper.md) |
+| Claim ledger | [paper/fifth/claim_ledger.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/fifth/claim_ledger.md) |
+| Change history | [paper/fifth/change_log.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/fifth/change_log.md) |
 | Python package | `fifth`; 12 tracked files |
 | Lean package / library | `lean4` / `Fifth`; 9 tracked Lean files |
 | Test files / named definitions | 9 / 62; static, not an execution count |
@@ -26,7 +26,7 @@ The seed parent is not the same concept as a Python import dependency or Lean pa
 
 ## Source-provided findings
 
-Excerpt from [paper/fifth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/paper/fifth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
+Excerpt from [paper/fifth/paper.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/paper/fifth/paper.md). The full section carries additional hypotheses, qualifications, and evidence links.
 
 > 1. The fifth seed is the fourth (assertions counted) with the first seed's
 >    four kinds of change restored: identifying two terms and removing an
@@ -113,130 +113,130 @@ Python package dependencies found in imports: `fourth`, `xry`. This is syntactic
 
 | Module | Source description and public top-level names |
 | --- | --- |
-| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/__init__.py) | fifth: the seed of 'prompt/fifth/seed_prompt.md', four kinds of change on counted states. |
-| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/__main__.py) | 'python -m fifth': regenerate the computed files of 'evidence/fifth/'.; Names: run_ok, reach_ok, census_ok, shared_ok, main |
-| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/changes.py) | Changes of the fifth seed, obstructions, and the answers to an obstructed change.; Names: Change, is_change, changes, attempt_counts, perform, obstruction, obstruction_counted, Answer, answers, is_build_of |
-| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/cost.py) | The fewest changes that reach a result, in closed form, under the fifth seed.; Names: lost, lost_free, cost_anchored, cost_free, cost_free_by_placement, cost, raises_by_one |
-| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/evidence.py) | Writes 'evidence/fifth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, destroyed, attempt_record, write_given, result_rows, added_rows, frontier_rows, ChangeCheck, check_changes, compare_with_fourth, two_term_round_count, write_run, write_census, write_log, write_reach, write_counts, check_free_cost, write_all |
-| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/explore.py) | Attempting every change of the fifth seed on every alternative, round by round.; Names: order, Attempt, Exit, Exploration, attempt, explore, performed, count_shortest_sequences, sequences_exact, cycle, AnswerCheck, check_answers, removal_answers |
-| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/follows.py) | Statements about a counted state, and witnesses that they do not follow (fifth seed).; Names: names_merged, nothing_asserted, Verdict, verdict, verdicts |
-| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/invariants.py) | What a change of the fifth seed keeps, and what it no longer keeps.; Names: cost_rises_by_at_most_one, names_stay_merged, lowered |
-| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/leanreport.py) | 'python -m fifth.leanreport': build 'lean4/' and record what the fifth library rests on.; Names: report, main |
-| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/orbits.py) | Counting the results of the fifth seed without listing them.; Names: lost_of_kind, count_free_all, count_one_way, count_named, counts_by_lost, counts_upto, layer_counts |
-| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/reach.py) | Reachability between results under the fifth seed: the names decide.; Names: reachable, mutual, reachable_by_search, reach_graph, reachable_in_graph |
-| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/fifth/state.py) | Counted states under the fifth seed: the fourth's, plus removal and identification.; Names: remove, identify, names_one_term, forget_canonical_forms |
+| [**init**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/__init__.py) | fifth: the seed of 'prompt/fifth/seed_prompt.md', four kinds of change on counted states. |
+| [**main**.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/__main__.py) | 'python -m fifth': regenerate the computed files of 'evidence/fifth/'.; Names: run_ok, reach_ok, census_ok, shared_ok, main |
+| [changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/changes.py) | Changes of the fifth seed, obstructions, and the answers to an obstructed change.; Names: Change, is_change, changes, attempt_counts, perform, obstruction, obstruction_counted, Answer, answers, is_build_of |
+| [cost.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/cost.py) | The fewest changes that reach a result, in closed form, under the fifth seed.; Names: lost, lost_free, cost_anchored, cost_free, cost_free_by_placement, cost, raises_by_one |
+| [evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/evidence.py) | Writes 'evidence/fifth/': every file is a pure function of the code, so it is regenerable.; Names: Plan, run_tag, destroyed, attempt_record, write_given, result_rows, added_rows, frontier_rows, ChangeCheck, check_changes, compare_with_fourth, two_term_round_count, write_run, write_census, write_log, write_reach, write_counts, check_free_cost, write_all |
+| [explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/explore.py) | Attempting every change of the fifth seed on every alternative, round by round.; Names: order, Attempt, Exit, Exploration, attempt, explore, performed, count_shortest_sequences, sequences_exact, cycle, AnswerCheck, check_answers, removal_answers |
+| [follows.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/follows.py) | Statements about a counted state, and witnesses that they do not follow (fifth seed).; Names: names_merged, nothing_asserted, Verdict, verdict, verdicts |
+| [invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/invariants.py) | What a change of the fifth seed keeps, and what it no longer keeps.; Names: cost_rises_by_at_most_one, names_stay_merged, lowered |
+| [leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/leanreport.py) | 'python -m fifth.leanreport': build 'lean4/' and record what the fifth library rests on.; Names: report, main |
+| [orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/orbits.py) | Counting the results of the fifth seed without listing them.; Names: lost_of_kind, count_free_all, count_one_way, count_named, counts_by_lost, counts_upto, layer_counts |
+| [reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/reach.py) | Reachability between results under the fifth seed: the names decide.; Names: reachable, mutual, reachable_by_search, reach_graph, reachable_in_graph |
+| [state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/fifth/state.py) | Counted states under the fifth seed: the fourth's, plus removal and identification.; Names: remove, identify, names_one_term, forget_canonical_forms |
 
 ## Entry points and evidence
 
 Generation/report programs can write evidence or invoke Lean. Inspect the source argument parser and contract before running one. `--check` evidence regeneration is not a fresh Lean build. No entry point was run merely by indexing it.
 
-- [code/generate_fifth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/generate_fifth.py)
-- [code/lean_report_fifth.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/code/lean_report_fifth.py)
+- [code/generate_fifth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/generate_fifth.py)
+- [code/lean_report_fifth.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/code/lean_report_fifth.py)
 
 ### Tracked evidence
 
-- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/MANIFEST.sha256)
-- [added_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound2_rounds100_anchored_with_bra.csv)
-- [added_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound2_rounds100_anchored_without_bra.csv)
-- [added_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound2_rounds100_free_with_bra.csv)
-- [added_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound2_rounds100_free_without_bra.csv)
-- [added_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound3_rounds12_anchored_with_bra.csv)
-- [added_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound3_rounds12_anchored_without_bra.csv)
-- [added_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound3_rounds12_free_with_bra.csv)
-- [added_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound3_rounds12_free_without_bra.csv)
-- [added_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound4_rounds8_anchored_with_bra.csv)
-- [added_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound4_rounds8_anchored_without_bra.csv)
-- [added_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound5_rounds8_free_with_bra.csv)
-- [added_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/added_bound5_rounds8_free_without_bra.csv)
-- [attempts_bound2_rounds4_anchored_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/attempts_bound2_rounds4_anchored_with_bra.jsonl)
-- [attempts_bound2_rounds4_anchored_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/attempts_bound2_rounds4_anchored_without_bra.jsonl)
-- [attempts_bound2_rounds4_free_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/attempts_bound2_rounds4_free_with_bra.jsonl)
-- [attempts_bound2_rounds4_free_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/attempts_bound2_rounds4_free_without_bra.jsonl)
-- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/counts.csv)
-- [follows_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound2_rounds100_anchored_with_bra.csv)
-- [follows_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound2_rounds100_anchored_without_bra.csv)
-- [follows_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound2_rounds100_free_with_bra.csv)
-- [follows_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound2_rounds100_free_without_bra.csv)
-- [follows_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound3_rounds12_anchored_with_bra.csv)
-- [follows_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound3_rounds12_anchored_without_bra.csv)
-- [follows_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound3_rounds12_free_with_bra.csv)
-- [follows_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound3_rounds12_free_without_bra.csv)
-- [follows_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound4_rounds8_anchored_with_bra.csv)
-- [follows_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound4_rounds8_anchored_without_bra.csv)
-- [follows_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound5_rounds8_free_with_bra.csv)
-- [follows_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/follows_bound5_rounds8_free_without_bra.csv)
-- [frontier_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound2_rounds100_anchored_with_bra.csv)
-- [frontier_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound2_rounds100_anchored_without_bra.csv)
-- [frontier_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound2_rounds100_free_with_bra.csv)
-- [frontier_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound2_rounds100_free_without_bra.csv)
-- [frontier_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound3_rounds12_anchored_with_bra.csv)
-- [frontier_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound3_rounds12_anchored_without_bra.csv)
-- [frontier_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound3_rounds12_free_with_bra.csv)
-- [frontier_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound3_rounds12_free_without_bra.csv)
-- [frontier_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound4_rounds8_anchored_with_bra.csv)
-- [frontier_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound4_rounds8_anchored_without_bra.csv)
-- [frontier_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound5_rounds8_free_with_bra.csv)
-- [frontier_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/frontier_bound5_rounds8_free_without_bra.csv)
-- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/given.json)
-- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/lean_axioms.txt)
-- [reach_bound3_rounds6_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/reach_bound3_rounds6_anchored_with_bra.csv)
-- [reach_bound3_rounds6_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/reach_bound3_rounds6_anchored_without_bra.csv)
-- [reach_bound3_rounds6_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/reach_bound3_rounds6_free_with_bra.csv)
-- [reach_bound3_rounds6_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/reach_bound3_rounds6_free_without_bra.csv)
-- [results_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound2_rounds100_anchored_with_bra.csv)
-- [results_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound2_rounds100_anchored_without_bra.csv)
-- [results_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound2_rounds100_free_with_bra.csv)
-- [results_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound2_rounds100_free_without_bra.csv)
-- [results_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound3_rounds12_anchored_with_bra.csv)
-- [results_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound3_rounds12_anchored_without_bra.csv)
-- [results_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound3_rounds12_free_with_bra.csv)
-- [results_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound3_rounds12_free_without_bra.csv)
-- [results_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound4_rounds8_anchored_with_bra.csv)
-- [results_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound4_rounds8_anchored_without_bra.csv)
-- [results_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound5_rounds8_free_with_bra.csv)
-- [results_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/results_bound5_rounds8_free_without_bra.csv)
-- [rounds_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound2_rounds100_anchored_with_bra.csv)
-- [rounds_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound2_rounds100_anchored_without_bra.csv)
-- [rounds_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound2_rounds100_free_with_bra.csv)
-- [rounds_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound2_rounds100_free_without_bra.csv)
-- [rounds_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound3_rounds12_anchored_with_bra.csv)
-- [rounds_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound3_rounds12_anchored_without_bra.csv)
-- [rounds_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound3_rounds12_free_with_bra.csv)
-- [rounds_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound3_rounds12_free_without_bra.csv)
-- [rounds_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound4_rounds8_anchored_with_bra.csv)
-- [rounds_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound4_rounds8_anchored_without_bra.csv)
-- [rounds_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound5_rounds8_free_with_bra.csv)
-- [rounds_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/rounds_bound5_rounds8_free_without_bra.csv)
-- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/evidence/fifth/summary.json)
+- [MANIFEST.sha256](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/MANIFEST.sha256)
+- [added_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound2_rounds100_anchored_with_bra.csv)
+- [added_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound2_rounds100_anchored_without_bra.csv)
+- [added_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound2_rounds100_free_with_bra.csv)
+- [added_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound2_rounds100_free_without_bra.csv)
+- [added_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound3_rounds12_anchored_with_bra.csv)
+- [added_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound3_rounds12_anchored_without_bra.csv)
+- [added_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound3_rounds12_free_with_bra.csv)
+- [added_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound3_rounds12_free_without_bra.csv)
+- [added_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound4_rounds8_anchored_with_bra.csv)
+- [added_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound4_rounds8_anchored_without_bra.csv)
+- [added_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound5_rounds8_free_with_bra.csv)
+- [added_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/added_bound5_rounds8_free_without_bra.csv)
+- [attempts_bound2_rounds4_anchored_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/attempts_bound2_rounds4_anchored_with_bra.jsonl)
+- [attempts_bound2_rounds4_anchored_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/attempts_bound2_rounds4_anchored_without_bra.jsonl)
+- [attempts_bound2_rounds4_free_with_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/attempts_bound2_rounds4_free_with_bra.jsonl)
+- [attempts_bound2_rounds4_free_without_bra.jsonl](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/attempts_bound2_rounds4_free_without_bra.jsonl)
+- [counts.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/counts.csv)
+- [follows_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound2_rounds100_anchored_with_bra.csv)
+- [follows_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound2_rounds100_anchored_without_bra.csv)
+- [follows_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound2_rounds100_free_with_bra.csv)
+- [follows_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound2_rounds100_free_without_bra.csv)
+- [follows_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound3_rounds12_anchored_with_bra.csv)
+- [follows_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound3_rounds12_anchored_without_bra.csv)
+- [follows_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound3_rounds12_free_with_bra.csv)
+- [follows_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound3_rounds12_free_without_bra.csv)
+- [follows_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound4_rounds8_anchored_with_bra.csv)
+- [follows_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound4_rounds8_anchored_without_bra.csv)
+- [follows_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound5_rounds8_free_with_bra.csv)
+- [follows_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/follows_bound5_rounds8_free_without_bra.csv)
+- [frontier_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound2_rounds100_anchored_with_bra.csv)
+- [frontier_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound2_rounds100_anchored_without_bra.csv)
+- [frontier_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound2_rounds100_free_with_bra.csv)
+- [frontier_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound2_rounds100_free_without_bra.csv)
+- [frontier_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound3_rounds12_anchored_with_bra.csv)
+- [frontier_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound3_rounds12_anchored_without_bra.csv)
+- [frontier_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound3_rounds12_free_with_bra.csv)
+- [frontier_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound3_rounds12_free_without_bra.csv)
+- [frontier_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound4_rounds8_anchored_with_bra.csv)
+- [frontier_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound4_rounds8_anchored_without_bra.csv)
+- [frontier_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound5_rounds8_free_with_bra.csv)
+- [frontier_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/frontier_bound5_rounds8_free_without_bra.csv)
+- [given.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/given.json)
+- [lean_axioms.txt](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/lean_axioms.txt)
+- [reach_bound3_rounds6_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/reach_bound3_rounds6_anchored_with_bra.csv)
+- [reach_bound3_rounds6_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/reach_bound3_rounds6_anchored_without_bra.csv)
+- [reach_bound3_rounds6_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/reach_bound3_rounds6_free_with_bra.csv)
+- [reach_bound3_rounds6_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/reach_bound3_rounds6_free_without_bra.csv)
+- [results_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound2_rounds100_anchored_with_bra.csv)
+- [results_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound2_rounds100_anchored_without_bra.csv)
+- [results_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound2_rounds100_free_with_bra.csv)
+- [results_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound2_rounds100_free_without_bra.csv)
+- [results_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound3_rounds12_anchored_with_bra.csv)
+- [results_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound3_rounds12_anchored_without_bra.csv)
+- [results_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound3_rounds12_free_with_bra.csv)
+- [results_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound3_rounds12_free_without_bra.csv)
+- [results_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound4_rounds8_anchored_with_bra.csv)
+- [results_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound4_rounds8_anchored_without_bra.csv)
+- [results_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound5_rounds8_free_with_bra.csv)
+- [results_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/results_bound5_rounds8_free_without_bra.csv)
+- [rounds_bound2_rounds100_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound2_rounds100_anchored_with_bra.csv)
+- [rounds_bound2_rounds100_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound2_rounds100_anchored_without_bra.csv)
+- [rounds_bound2_rounds100_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound2_rounds100_free_with_bra.csv)
+- [rounds_bound2_rounds100_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound2_rounds100_free_without_bra.csv)
+- [rounds_bound3_rounds12_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound3_rounds12_anchored_with_bra.csv)
+- [rounds_bound3_rounds12_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound3_rounds12_anchored_without_bra.csv)
+- [rounds_bound3_rounds12_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound3_rounds12_free_with_bra.csv)
+- [rounds_bound3_rounds12_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound3_rounds12_free_without_bra.csv)
+- [rounds_bound4_rounds8_anchored_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound4_rounds8_anchored_with_bra.csv)
+- [rounds_bound4_rounds8_anchored_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound4_rounds8_anchored_without_bra.csv)
+- [rounds_bound5_rounds8_free_with_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound5_rounds8_free_with_bra.csv)
+- [rounds_bound5_rounds8_free_without_bra.csv](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/rounds_bound5_rounds8_free_without_bra.csv)
+- [summary.json](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/evidence/fifth/summary.json)
 
 ## Lean files
 
 The local report writer determines the actual printed-name and axiom population. This list is not a new theorem census.
 
-- [lean4/Fifth.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth.lean)
-- [lean4/Fifth/Answers.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/Answers.lean)
-- [lean4/Fifth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/Axioms.lean)
-- [lean4/Fifth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/Compare.lean)
-- [lean4/Fifth/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/Cost.lean)
-- [lean4/Fifth/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/Reach.lean)
-- [lean4/Fifth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/Rename.lean)
-- [lean4/Fifth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/State.lean)
-- [lean4/Fifth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/lean4/Fifth/Step.lean)
+- [lean4/Fifth.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth.lean)
+- [lean4/Fifth/Answers.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/Answers.lean)
+- [lean4/Fifth/Axioms.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/Axioms.lean)
+- [lean4/Fifth/Compare.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/Compare.lean)
+- [lean4/Fifth/Cost.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/Cost.lean)
+- [lean4/Fifth/Reach.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/Reach.lean)
+- [lean4/Fifth/Rename.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/Rename.lean)
+- [lean4/Fifth/State.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/State.lean)
+- [lean4/Fifth/Step.lean](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/lean4/Fifth/Step.lean)
 
 ## Test source files
 
-- [tests/test_fifth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_changes.py): 7 statically named test definitions.
-- [tests/test_fifth_cost_reach.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_cost_reach.py): 7 statically named test definitions.
-- [tests/test_fifth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_evidence.py): 17 statically named test definitions.
-- [tests/test_fifth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_explore.py): 14 statically named test definitions.
-- [tests/test_fifth_follows_invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_follows_invariants.py): 4 statically named test definitions.
-- [tests/test_fifth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_launchers.py): 1 statically named test definitions.
-- [tests/test_fifth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_leanreport.py): 3 statically named test definitions.
-- [tests/test_fifth_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_orbits.py): 5 statically named test definitions.
-- [tests/test_fifth_state.py](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/tests/test_fifth_state.py): 4 statically named test definitions.
+- [tests/test_fifth_changes.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_changes.py): 7 statically named test definitions.
+- [tests/test_fifth_cost_reach.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_cost_reach.py): 7 statically named test definitions.
+- [tests/test_fifth_evidence.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_evidence.py): 17 statically named test definitions.
+- [tests/test_fifth_explore.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_explore.py): 14 statically named test definitions.
+- [tests/test_fifth_follows_invariants.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_follows_invariants.py): 4 statically named test definitions.
+- [tests/test_fifth_launchers.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_launchers.py): 1 statically named test definitions.
+- [tests/test_fifth_leanreport.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_leanreport.py): 3 statically named test definitions.
+- [tests/test_fifth_orbits.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_orbits.py): 5 statically named test definitions.
+- [tests/test_fifth_state.py](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/tests/test_fifth_state.py): 4 statically named test definitions.
 
 ## Further source navigation
 
-- [research/fifth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/research/fifth/reading_the_seed.md)
+- [research/fifth/reading_the_seed.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/research/fifth/reading_the_seed.md)
 
 Related: [Evidence and provenance](evidence_and_provenance), [Lean verification](lean_verification), [Open obligations](limitations_and_open_obligations).

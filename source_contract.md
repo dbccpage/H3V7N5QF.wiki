@@ -1,6 +1,6 @@
 # Source contract and derivational isolation
 
-[AGENTS.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/AGENTS.md) delegates to [CLAUDE.md](https://github.com/dbccpage/H3V7N5QF/blob/9da20199101160aadf0aa3f66ec51e6652cdc008/CLAUDE.md), the append-only sequence of plans, readings, stopping conditions, and operator notes. Read the section for the particular derivation, not just the initial plan.
+[AGENTS.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/AGENTS.md) delegates to [CLAUDE.md](https://github.com/dbccpage/H3V7N5QF/blob/e850806c83696d298db5c1aa9b2af65d886c0e62/CLAUDE.md), the append-only sequence of plans, readings, stopping conditions, and operator notes. Read the section for the particular derivation, not just the initial plan.
 
 ## Inputs and statuses
 
